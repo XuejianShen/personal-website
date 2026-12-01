@@ -106,6 +106,7 @@ class ApiTests(unittest.TestCase):
         def fake_request(path, token, params):
             self.assertEqual(token, "test-token")
             if path.startswith("biblib/"):
+                self.assertEqual(params["sort"], "bibcode asc")
                 start = params["start"]
                 seen_starts.append(start)
                 return {"documents": codes[start:start + params["rows"]],

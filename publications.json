@@ -2,9 +2,79 @@
   "schema_version": 1,
   "selected_library_id": "lRUUPWajQLK3lmzrBoDI2w",
   "author": "Shen, Xuejian",
-  "updated": "2026-11-18",
+  "updated": "2026-12-01",
   "classification_policy": "For this user-curated library only, first-authored papers are first_author and other selected papers are advising_supervision, as explicitly approved by the site owner. Existing per-paper assignments persist through metadata changes.",
   "records": [
+    {
+      "key": "arxiv:2605.24112",
+      "section": "first_author",
+      "aliases": [
+        "arxiv:2605.24112",
+        "bibcode:2026MNRAS.553g2082S",
+        "bibcode:2026MNRAS.tmp.1921S",
+        "bibcode:2026arXiv260524112S",
+        "doi:10.1093/mnras/stag2082",
+        "doi:10.48550/arxiv.2605.24112"
+      ],
+      "metadata": {
+        "bibcode": "2026MNRAS.553g2082S",
+        "alternate_bibcode": [
+          "2026MNRAS.tmp.1921S"
+        ],
+        "author": [
+          "Shen, Xuejian",
+          "Zier, Oliver",
+          "Smith, Aaron",
+          "Liu, Rongrong",
+          "Kannan, Rahul",
+          "Bulichi, Teodora-Elena",
+          "Koehler, Sonja M.",
+          "Springel, Volker",
+          "Vogelsberger, Mark",
+          "Hernquist, Lars",
+          "Naidu, Rohan P.",
+          "de Graaff, Anna",
+          "Pizzati, Elia",
+          "Alexander, David M.",
+          "Ho, Luis C.",
+          "Kokorev, Vasily",
+          "Leung, Gene",
+          "Eilers, Anna-Christina",
+          "Hickox, Ryan C."
+        ],
+        "doctype": "article",
+        "doi": [
+          "10.1093/mnras/stag2082"
+        ],
+        "eid": "stag2082",
+        "identifier": [
+          "10.1093/mnras/stag2082",
+          "2026MNRAS.553g2082S",
+          "arXiv:2605.24112",
+          "2026MNRAS.tmp.1921S"
+        ],
+        "issue": "4",
+        "page": [
+          "stag2082"
+        ],
+        "pub": "Monthly Notices of the Royal Astronomical Society",
+        "pubdate": "2026-12-00",
+        "title": [
+          "The LUMINA project: the demographics of active galactic nuclei from quasars to Little Red Dots at z ⩾ 3"
+        ],
+        "volume": "553",
+        "year": "2026",
+        "publisher": "OUP",
+        "property": [
+          "ARTICLE",
+          "ESOURCE",
+          "OPENACCESS",
+          "PUB_OPENACCESS",
+          "REFEREED"
+        ],
+        "citation_count": 0
+      }
+    },
     {
       "key": "arxiv:2605.15310",
       "section": "advising_supervision",
@@ -67,7 +137,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 17
+        "citation_count": 21
       }
     },
     {
@@ -119,7 +189,7 @@
           "NOT REFEREED",
           "OPENACCESS"
         ],
-        "citation_count": 1
+        "citation_count": 2
       }
     },
     {
@@ -181,7 +251,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 4
+        "citation_count": 6
       }
     },
     {
@@ -220,181 +290,6 @@
         "pubdate": "2026-10-00",
         "title": [
           "NORI: a GPU-accelerated code for simulating self-gravitating and self-interacting dark matter"
-        ],
-        "year": "2026",
-        "property": [
-          "ARTICLE",
-          "EPRINT_OPENACCESS",
-          "ESOURCE",
-          "NOT REFEREED",
-          "OPENACCESS"
-        ],
-        "citation_count": 0
-      }
-    },
-    {
-      "key": "arxiv:2605.24112",
-      "section": "first_author",
-      "aliases": [
-        "arxiv:2605.24112",
-        "bibcode:2026MNRAS.tmp.1921S",
-        "bibcode:2026arXiv260524112S",
-        "doi:10.1093/mnras/stag2082",
-        "doi:10.48550/arxiv.2605.24112"
-      ],
-      "metadata": {
-        "bibcode": "2026MNRAS.tmp.1921S",
-        "alternate_bibcode": [
-          "2026arXiv260524112S"
-        ],
-        "author": [
-          "Shen, Xuejian",
-          "Zier, Oliver",
-          "Smith, Aaron",
-          "Liu, Rongrong",
-          "Kannan, Rahul",
-          "Bulichi, Teodora-Elena",
-          "Koehler, Sonja M.",
-          "Vogelsberger, Volker Springel Mark",
-          "Hernquist, Lars",
-          "Naidu, Rohan P.",
-          "de Graaff, Anna",
-          "Pizzati, Elia",
-          "Alexander, David M.",
-          "Ho, Luis C.",
-          "Kokorev, Vasily",
-          "Leung, Gene",
-          "Eilers, Anna-Christina",
-          "Hickox, Ryan C."
-        ],
-        "doctype": "article",
-        "doi": [
-          "10.1093/mnras/stag2082",
-          "10.48550/arXiv.2605.24112"
-        ],
-        "identifier": [
-          "10.1093/mnras/stag2082",
-          "2026arXiv260524112S",
-          "arXiv:2605.24112",
-          "10.48550/arXiv.2605.24112",
-          "2026MNRAS.tmp.1921S"
-        ],
-        "pub": "Monthly Notices of the Royal Astronomical Society",
-        "pubdate": "2026-10-00",
-        "title": [
-          "The LUMINA Project: The Demographics of Active Galactic Nuclei from Quasars to Little Red Dots at z ≥ 3"
-        ],
-        "year": "2026",
-        "publisher": "OUP",
-        "property": [
-          "ARTICLE",
-          "EPRINT_OPENACCESS",
-          "ESOURCE",
-          "OPENACCESS",
-          "PUB_OPENACCESS",
-          "REFEREED"
-        ],
-        "citation_count": 17
-      }
-    },
-    {
-      "key": "arxiv:2509.19427",
-      "section": "first_author",
-      "aliases": [
-        "arxiv:2509.19427",
-        "bibcode:2025arXiv250919427S",
-        "bibcode:2026MNRAS.550g1227S",
-        "bibcode:2026MNRAS.tmp.1145S",
-        "doi:10.1093/mnras/stag1227",
-        "doi:10.48550/arxiv.2509.19427"
-      ],
-      "metadata": {
-        "bibcode": "2026MNRAS.550g1227S",
-        "alternate_bibcode": [
-          "2026MNRAS.tmp.1145S",
-          "2025arXiv250919427S"
-        ],
-        "author": [
-          "Shen, Xuejian",
-          "Zier, Oliver",
-          "Vogelsberger, Mark",
-          "Boylan-Kolchin, Michael",
-          "Hernquist, Lars",
-          "Tacchella, Sandro",
-          "Naidu, Rohan P."
-        ],
-        "doctype": "article",
-        "doi": [
-          "10.1093/mnras/stag1227",
-          "10.48550/arXiv.2509.19427"
-        ],
-        "eid": "stag1227",
-        "identifier": [
-          "10.48550/arXiv.2509.19427",
-          "2026MNRAS.tmp.1145S",
-          "arXiv:2509.19427",
-          "2026MNRAS.550g1227S",
-          "2025arXiv250919427S",
-          "10.1093/mnras/stag1227"
-        ],
-        "issue": "2",
-        "page": [
-          "stag1227"
-        ],
-        "pub": "Monthly Notices of the Royal Astronomical Society",
-        "pubdate": "2026-08-00",
-        "title": [
-          "The Cosmic Rush Hour: Rapid formation of bright, massive, disky, star-forming galaxies as signatures of early-universe physics"
-        ],
-        "volume": "550",
-        "year": "2026",
-        "publisher": "OUP",
-        "property": [
-          "ARTICLE",
-          "EPRINT_OPENACCESS",
-          "ESOURCE",
-          "OPENACCESS",
-          "PUB_OPENACCESS",
-          "REFEREED"
-        ],
-        "citation_count": 15
-      }
-    },
-    {
-      "key": "arxiv:2609.00113",
-      "section": "advising_supervision",
-      "aliases": [
-        "arxiv:2609.00113",
-        "bibcode:2026arXiv260900113T",
-        "doi:10.48550/arxiv.2609.00113"
-      ],
-      "metadata": {
-        "bibcode": "2026arXiv260900113T",
-        "author": [
-          "Tran, Vinh",
-          "Shen, Xuejian",
-          "Zier, Oliver",
-          "de Graaff, Anna",
-          "Naidu, Rohan P.",
-          "Vogelsberger, Mark"
-        ],
-        "doctype": "eprint",
-        "doi": [
-          "10.48550/arXiv.2609.00113"
-        ],
-        "eid": "arXiv:2609.00113",
-        "identifier": [
-          "10.48550/arXiv.2609.00113",
-          "arXiv:2609.00113",
-          "2026arXiv260900113T"
-        ],
-        "page": [
-          "arXiv:2609.00113"
-        ],
-        "pub": "arXiv e-prints",
-        "pubdate": "2026-08-00",
-        "title": [
-          "Weighing Little Red Dots with Transient Events"
         ],
         "year": "2026",
         "property": [
@@ -460,7 +355,117 @@
           "NOT REFEREED",
           "OPENACCESS"
         ],
-        "citation_count": 2
+        "citation_count": 3
+      }
+    },
+    {
+      "key": "arxiv:2609.00113",
+      "section": "advising_supervision",
+      "aliases": [
+        "arxiv:2609.00113",
+        "bibcode:2026arXiv260900113T",
+        "doi:10.48550/arxiv.2609.00113"
+      ],
+      "metadata": {
+        "bibcode": "2026arXiv260900113T",
+        "author": [
+          "Tran, Vinh",
+          "Shen, Xuejian",
+          "Zier, Oliver",
+          "de Graaff, Anna",
+          "Naidu, Rohan P.",
+          "Vogelsberger, Mark"
+        ],
+        "doctype": "eprint",
+        "doi": [
+          "10.48550/arXiv.2609.00113"
+        ],
+        "eid": "arXiv:2609.00113",
+        "identifier": [
+          "10.48550/arXiv.2609.00113",
+          "arXiv:2609.00113",
+          "2026arXiv260900113T"
+        ],
+        "page": [
+          "arXiv:2609.00113"
+        ],
+        "pub": "arXiv e-prints",
+        "pubdate": "2026-08-00",
+        "title": [
+          "Weighing Little Red Dots with Transient Events"
+        ],
+        "year": "2026",
+        "property": [
+          "ARTICLE",
+          "EPRINT_OPENACCESS",
+          "ESOURCE",
+          "NOT REFEREED",
+          "OPENACCESS"
+        ],
+        "citation_count": 0
+      }
+    },
+    {
+      "key": "arxiv:2509.19427",
+      "section": "first_author",
+      "aliases": [
+        "arxiv:2509.19427",
+        "bibcode:2025arXiv250919427S",
+        "bibcode:2026MNRAS.550g1227S",
+        "bibcode:2026MNRAS.tmp.1145S",
+        "doi:10.1093/mnras/stag1227",
+        "doi:10.48550/arxiv.2509.19427"
+      ],
+      "metadata": {
+        "bibcode": "2026MNRAS.550g1227S",
+        "alternate_bibcode": [
+          "2026MNRAS.tmp.1145S",
+          "2025arXiv250919427S"
+        ],
+        "author": [
+          "Shen, Xuejian",
+          "Zier, Oliver",
+          "Vogelsberger, Mark",
+          "Boylan-Kolchin, Michael",
+          "Hernquist, Lars",
+          "Tacchella, Sandro",
+          "Naidu, Rohan P."
+        ],
+        "doctype": "article",
+        "doi": [
+          "10.1093/mnras/stag1227",
+          "10.48550/arXiv.2509.19427"
+        ],
+        "eid": "stag1227",
+        "identifier": [
+          "10.48550/arXiv.2509.19427",
+          "2026MNRAS.tmp.1145S",
+          "arXiv:2509.19427",
+          "2026MNRAS.550g1227S",
+          "2025arXiv250919427S",
+          "10.1093/mnras/stag1227"
+        ],
+        "issue": "2",
+        "page": [
+          "stag1227"
+        ],
+        "pub": "Monthly Notices of the Royal Astronomical Society",
+        "pubdate": "2026-08-00",
+        "title": [
+          "The Cosmic Rush Hour: Rapid formation of bright, massive, disky, star-forming galaxies as signatures of early-universe physics"
+        ],
+        "volume": "550",
+        "year": "2026",
+        "publisher": "OUP",
+        "property": [
+          "ARTICLE",
+          "EPRINT_OPENACCESS",
+          "ESOURCE",
+          "OPENACCESS",
+          "PUB_OPENACCESS",
+          "REFEREED"
+        ],
+        "citation_count": 16
       }
     },
     {
@@ -579,7 +584,7 @@
           "OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 31
+        "citation_count": 33
       }
     },
     {
@@ -777,7 +782,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 45
+        "citation_count": 48
       }
     },
     {
@@ -899,6 +904,7 @@
         ],
         "volume": "8",
         "year": "2025",
+        "publisher": "Maynooth",
         "property": [
           "ARTICLE",
           "EPRINT_OPENACCESS",
@@ -967,7 +973,7 @@
           "OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 16
+        "citation_count": 17
       }
     },
     {
@@ -1083,7 +1089,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 24
+        "citation_count": 27
       }
     },
     {
@@ -1181,7 +1187,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 84
+        "citation_count": 86
       }
     },
     {
@@ -1197,6 +1203,16 @@
       ],
       "metadata": {
         "bibcode": "2024MNRAS.534.1433S",
+        "property": [
+          "ARTICLE",
+          "DATA",
+          "EPRINT_OPENACCESS",
+          "ESOURCE",
+          "OPENACCESS",
+          "PUB_OPENACCESS",
+          "REFEREED"
+        ],
+        "citation_count": 49,
         "alternate_bibcode": [
           "2024arXiv240208717S",
           "2024MNRAS.tmp.2115S"
@@ -1242,17 +1258,7 @@
         ],
         "volume": "534",
         "year": "2024",
-        "publisher": "OUP",
-        "property": [
-          "ARTICLE",
-          "DATA",
-          "EPRINT_OPENACCESS",
-          "ESOURCE",
-          "OPENACCESS",
-          "PUB_OPENACCESS",
-          "REFEREED"
-        ],
-        "citation_count": 49
+        "publisher": "OUP"
       }
     },
     {
@@ -1268,6 +1274,16 @@
       ],
       "metadata": {
         "bibcode": "2024MNRAS.531.1440L",
+        "property": [
+          "ARTICLE",
+          "DATA",
+          "EPRINT_OPENACCESS",
+          "ESOURCE",
+          "OPENACCESS",
+          "PUB_OPENACCESS",
+          "REFEREED"
+        ],
+        "citation_count": 10,
         "alternate_bibcode": [
           "2024arXiv240113727L",
           "2024MNRAS.tmp.1295L"
@@ -1306,17 +1322,7 @@
         ],
         "volume": "531",
         "year": "2024",
-        "publisher": "OUP",
-        "property": [
-          "ARTICLE",
-          "DATA",
-          "EPRINT_OPENACCESS",
-          "ESOURCE",
-          "OPENACCESS",
-          "PUB_OPENACCESS",
-          "REFEREED"
-        ],
-        "citation_count": 10
+        "publisher": "OUP"
       }
     },
     {
@@ -1377,7 +1383,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 37
+        "citation_count": 40
       }
     },
     {
@@ -1439,7 +1445,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 34
+        "citation_count": 35
       }
     },
     {
@@ -1512,6 +1518,17 @@
       ],
       "metadata": {
         "bibcode": "2024MNRAS.527.2835S",
+        "property": [
+          "ARTICLE",
+          "ASSOCIATED",
+          "DATA",
+          "EPRINT_OPENACCESS",
+          "ESOURCE",
+          "OPENACCESS",
+          "PUB_OPENACCESS",
+          "REFEREED"
+        ],
+        "citation_count": 38,
         "alternate_bibcode": [
           "2023MNRAS.tmp.3284S",
           "2023arXiv230406742S"
@@ -1553,18 +1570,7 @@
         ],
         "volume": "527",
         "year": "2024",
-        "publisher": "OUP",
-        "property": [
-          "ARTICLE",
-          "ASSOCIATED",
-          "DATA",
-          "EPRINT_OPENACCESS",
-          "ESOURCE",
-          "OPENACCESS",
-          "PUB_OPENACCESS",
-          "REFEREED"
-        ],
-        "citation_count": 38
+        "publisher": "OUP"
       }
     },
     {
@@ -1626,7 +1632,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 221
+        "citation_count": 229
       }
     },
     {
@@ -1703,7 +1709,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 134
+        "citation_count": 135
       }
     },
     {
@@ -1762,7 +1768,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 50
+        "citation_count": 52
       }
     },
     {
@@ -1951,7 +1957,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 55
+        "citation_count": 57
       }
     },
     {
@@ -2010,7 +2016,7 @@
           "OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 46
+        "citation_count": 47
       }
     },
     {
@@ -2075,7 +2081,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 60
+        "citation_count": 61
       }
     },
     {
@@ -2143,7 +2149,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 186
+        "citation_count": 189
       }
     },
     {
@@ -2206,7 +2212,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 409
+        "citation_count": 413
       }
     }
   ]

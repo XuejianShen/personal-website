@@ -62,6 +62,26 @@ class TranslationTests(unittest.TestCase):
                 self.assertEqual(text.count('<main '),1)
                 self.assertEqual(text.count('<h1'),1)
 
+    def test_theme_control_and_early_script_on_every_page(self):
+        for english, chinese in translations.PAGE_PAIRS.items():
+            for relative, label in ((english, 'Dark mode'), (chinese, '深色模式')):
+                with self.subTest(page=relative):
+                    path = translations.ROOT / relative
+                    parser = Inventory()
+                    parser.feed(self.outputs[path].decode())
+                    buttons = [a for tag, a in parser.tags
+                               if tag == 'button' and 'theme-toggle' in a.get('class', '').split()]
+                    self.assertEqual([(a.get('aria-label'), a.get('aria-pressed')) for a in buttons],
+                                     [(label, 'false')])
+                    scripts = [(i, a['src']) for i, (tag, a) in enumerate(parser.tags)
+                               if tag == 'script' and a.get('src', '').endswith('/theme.js')]
+                    self.assertEqual(len(scripts), 1)
+                    position, src = scripts[0]
+                    self.assertEqual((path.parent / src).resolve(), translations.ROOT / 'assets/js/theme.js')
+                    first_stylesheet = next(i for i, (tag, a) in enumerate(parser.tags)
+                                            if tag == 'link' and a.get('rel') == 'stylesheet')
+                    self.assertLess(position, first_stylesheet)
+
     def test_rebased_assets_and_links_exist(self):
         for relative in translations.PAGE_PAIRS.values():
             parser=Inventory();parser.feed(self.outputs[translations.ROOT/relative].decode())

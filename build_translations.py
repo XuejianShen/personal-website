@@ -52,7 +52,9 @@ def language_controls(source, english, chinese_page, chinese):
         classes = 'language-option' + (' is-active' if active else '')
         current = ' aria-current="true"' if active else ''
         options.append('<a class="' + classes + '" data-language-option data-language-switch translate="no" href="' + href + '" hreflang="' + language + '" lang="' + language + '" aria-label="' + aria + '"' + current + '>' + text + '</a>')
-    return '<li class="language-item">' + badge + '<span class="language-choices" role="group" aria-label="' + label + '" translate="no">' + ''.join(options) + '</span></li>'
+    theme_label = '深色模式' if chinese else 'Dark mode'
+    theme_button = f'<button type="button" class="theme-toggle" aria-label="{theme_label}" aria-pressed="false"></button>'
+    return '<li class="language-item">' + badge + '<span class="language-choices" role="group" aria-label="' + label + '" translate="no">' + ''.join(options) + '</span>' + theme_button + '</li>'
 
 
 def configure_language(text, source, english, chinese_page, chinese=False):

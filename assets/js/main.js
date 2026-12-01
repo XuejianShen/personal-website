@@ -76,7 +76,10 @@
 	if (languageChoices) {
 		var mobileLanguageChoices = languageChoices.cloneNode(true);
 		mobileLanguageChoices.classList.add('mobile-language-choices');
-		document.getElementById('titleBar').appendChild(mobileLanguageChoices);
+		var titleBar = document.getElementById('titleBar');
+		titleBar.appendChild(mobileLanguageChoices);
+		var themeButton = document.querySelector('#nav .theme-toggle');
+		if (themeButton) titleBar.appendChild(themeButton.cloneNode(true));
 		var languageSources = languageChoices.querySelectorAll('[data-language-option]');
 		document.querySelectorAll('#navPanel a').forEach(function(link) {
 			languageSources.forEach(function(source) {

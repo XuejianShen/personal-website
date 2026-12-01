@@ -142,8 +142,9 @@ def fetch_library(token, library_id):
     bibcodes = []
     total = None
     for start in range(0, 100000, 100):
+        # A unique sort key prevents tied records from shifting between pages.
         payload = request_json("biblib/libraries/" + library_id, token,
-                               {"start": start, "rows": 100})
+                               {"start": start, "rows": 100, "sort": "bibcode asc"})
         response = payload.get("solr", {}).get("response", {})
         count = response.get("numFound", payload.get("metadata", {}).get("num_documents"))
         if not isinstance(count, int) or count < 0 or (total is not None and count != total):

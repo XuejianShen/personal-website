@@ -119,7 +119,7 @@ html[lang^="zh"] .inner #main-content :is(h1,h2,.press-story-title,.student h3,.
 .inner .about-hero-grid { grid-template-columns: minmax(186px,23%) 1fr; gap: 7%; }
 .inner .about-hero-side { flex-direction: column; align-items: stretch; gap: 14px; }
 .inner .about-photo { width: 100%; border-radius: 0; box-shadow: none; }
-.inner .about-hero-text h1 span { display: block; }
+.inner .about-hero-text h1 > span { display: block; }
 .inner .about-hero-text h1 [lang="en"] { letter-spacing: -.035em; }
 .inner .about-hero-text p + p { margin-top: 1em; }
 .inner .name-han { font-size: .43em; letter-spacing: .12em; color: var(--gold); margin-bottom: .7em; }

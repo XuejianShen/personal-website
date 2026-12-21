@@ -39,7 +39,7 @@
 	// Nav.
 
 		// Bar.
-			var logoText = chinese ? '沈学简 · AI 译文' : ($('#logo').length ? $('#logo').html() : 'Xuejian(Jacob) Shen');
+			var logoText = chinese ? '沈学简 · AI 译文' : ($('#logo').length ? $('#logo').html() : 'Xuejian<span class="name-open">(</span>Jacob) Shen');
 			$(
 				'<div id="titleBar">' +
 					'<a href="#navPanel" class="toggle" aria-label="' + menuOpenLabel + '" aria-controls="navPanel" aria-expanded="false"></a>' +

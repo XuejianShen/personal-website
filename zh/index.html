@@ -31,6 +31,9 @@
 		<link rel="license" href="../LICENSE.txt" />
 		<script src="../assets/js/theme.js"></script>
 		<link rel="stylesheet" href="../assets/css/main.css" />
+		<link rel="stylesheet" href="../assets/css/night.css" />
+		<link rel="stylesheet" href="../assets/css/home.css" />
+		<link rel="stylesheet" href="../assets/css/journey.css" />
 		<script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -67,7 +70,7 @@
 }
 		</script>
 	</head>
-	<body class="is-preload">
+	<body class="night home is-preload">
 		<a class="skip-link" href="#main-content">跳转到主要内容</a>
 		<div id="page-wrapper">
 
@@ -75,7 +78,11 @@
 				<div id="header" role="banner">
 
 					<!-- Logo -->
-					<h3 style="display: none;"><a href="index.html" id="logo">Xuejian Shen</a></h3>
+					<a class="home-mark" href="#main-content" aria-label="首页">
+							<svg viewbox="0 0 44 44" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true">
+								<path d="M3 14h26v26H3zM10 21h11v11H10zM26 3h15v15H26zM10 21 26 3M21 32l20-14" />
+							</svg>
+						</a>
 
 					<!-- Nav -->
 						<nav id="nav" aria-label="主导航">
@@ -97,56 +104,93 @@
 
 			<main id="main-content" tabindex="-1">
 
-			<!-- Banner -->
-			<!--	<section id="banner">
-					<header>
-						<h2>Arcana: <em>A responsive site template freebie by <a href="http://html5up.net">HTML5 UP</a></em></h2>
-						<a href="#" class="button">Learn More</a>
-					</header>
-				</section>
-			-->
+				<section class="cover" aria-labelledby="cover-name">
+					<div class="cover-scenes" aria-hidden="true">
+						<img class="scene current" src="../images/lumina_200cMpc_hero.jpg" alt="" width="2400" height="2400" fetchpriority="high">
+						<video class="scene" muted playsinline loop preload="none" poster="../images/home/tilt.jpg" data-src="../videos/lumina_tilt.mp4"></video>
+						<video class="scene" muted playsinline loop preload="none" poster="../images/home/latte.jpg" data-src="../videos/latte_turn.mp4"></video>
+					</div>
 
-			<!-- Gigantic Heading and Highlights -->
-				<section class="wrapper style2" style="background-image: linear-gradient(rgba(0, 0, 0, 0.30), rgba(0, 0, 0, 0.30)), url(&#x27;../images/lumina_200cMpc_hero.jpg&#x27;); background-size: cover; background-position: center; width: 100%">
-					<div class="container">
-						<header align="center" style="padding-top: 3%; color: white; text-shadow: 0 1px 14px rgba(0, 0, 0, 0.7);">
-							<h1 style="color: white;">沈学简（Jacob Shen）</h1>
-							<p style="color: white; padding-bottom: 0%; padding-top: 0%">哈佛大学天体物理中心（CfA）理论与计算天体物理学家</p>
-						</header>
-						<div class="row gtr-200">
-							<section class="col-6 col-12-narrower" style="padding-top: 10%">
-								<div class="box highlight">
-									<!-- <i class="icon solid major fa-pencil-alt"></i> -->
-									<h2>关于我</h2>
-									<p align="left"> 我目前是 哈佛大学 天体物理中心的 ITC 研究员。 </p>
-									<ul style="margin-bottom: 0;">
-										<li align="left">2023 年，我在 <a href="https://www.caltech.edu/">加州理工学院</a>获得物理学博士学位，导师是 <a href="http://www.tapir.caltech.edu/~phopkins/Site/">Philip F. Hopkins 教授</a>。 </li>
-										<li align="left">2018 年，我获得物理学学士学位，毕业于 <a href="https://english.pku.edu.cn/">北京大学</a>。 </li>
-										<li align="left">我是 <a href="https://fire.northwestern.edu/">Feedback In Realistic Environments</a> （FIRE）、 <a href="https://www.thesan-project.com/">THESAN</a>和 <a href="https://lumina-simulation.com/">Lumina</a> 合作组的成员。 </li>
-									</ul>
-								</div>
-							</section>
-							<section class="col-6 col-12-narrower" style="padding-top: 10%">
-								<div class="box highlight">
-									<!-- <i class="icon solid major fa-wrench"></i> -->
-									<h2>研究</h2>
-									<p align="left">我关注与宇宙有关的多种问题，尤其是星系的形成与演化以及暗物质的本质。目前关注的研究方向包括： </p>
-									<ul style="margin-bottom: 0;"><li align="left"> 早期宇宙中的星系形成与演化</li>
-									<li align="left"> 利用超级计算机进行宇宙结构形成的数值模拟</li>
-									<li align="left"> 通过星系形成研究暗物质的本质</li>
-									<li align="left"> 超大质量黑洞在宇宙历史中的种子形成、演化与族群统计</li></ul>
-								</div>
-							</section>
+					<div class="cover-intro">
+						<h1 id="cover-name"><span lang="zh-CN">沈学简</span><span lang="en" translate="no">Xuejian(Jacob) Shen</span></h1>
+						<p>我是哈佛–史密森天体物理中心的天体物理学家。我研究暗物质的本质，以及星系和超大质量黑洞如何形成与演化。</p>
+						<a id="explore-universe" href="../videos/lumina_journey_1080p.mp4" aria-haspopup="dialog">
+							<span class="play-symbol"><svg viewbox="0 0 20 20" aria-hidden="true"><path d="M5 2.5 17 10 5 17.5Z" fill="currentColor" /></svg></span>
+							探索宇宙
+						</a>
+					</div>
+
+					<div class="cover-foot">
+						<div class="cover-caption" aria-live="polite" aria-atomic="true">
+							<span class="scene-number">01 / 03</span>
+							<span>宇宙网 · Lumina</span>
+							<span hidden>早期盘状星系 · Lumina</span>
+							<span hidden>Latte 星系 · FIRE</span>
+						</div>
+						<a class="scroll-cue" href="#about" aria-label="滚动至个人简介">
+							<svg viewbox="0 0 24 32" aria-hidden="true"><path d="M12 2v26m-7-7 7 7 7-7" /></svg>
+						</a>
+						<div class="scene-controls" hidden>
+							<button type="button" class="motion" aria-label="暂停动画">
+								<svg viewbox="0 0 24 24" aria-hidden="true"><path d="M9 5v14m6-14v14" /></svg>
+							</button>
+							<button type="button" class="previous" aria-label="上一幅画面">
+								<svg viewbox="0 0 24 24" aria-hidden="true"><path d="M22 12H2m8-8-8 8 8 8" /></svg>
+							</button>
+							<button type="button" class="next" aria-label="下一幅画面">
+								<svg viewbox="0 0 24 24" aria-hidden="true"><path d="M2 12h20m-8-8 8 8-8 8" /></svg>
+							</button>
 						</div>
 					</div>
 				</section>
 
+				<section class="home-bio home-width" id="about" aria-labelledby="intro-title">
+					<img class="portrait" src="../images/headshot2026.JPG" alt="Xuejian (Jacob) Shen" width="2156" height="2007" loading="lazy" decoding="async">
+					<div>
+						<h2 class="kicker" id="intro-title">关于我</h2>
+						<p class="intro-line">宇宙是如何形成今天这般模样的？</p>
+						<p>我是哈佛–史密森天体物理中心的 ITC 研究员。我用超级计算机追踪星系和黑洞的成长过程，检验有关暗物质本性的不同假说。</p>
+						<div class="bio-actions">
+							<a class="inline-link" href="about_me.html">个人简介</a>
+							<a class="inline-link" href="../documents/CV_of_Xuejian_Shen__astro_.pdf" target="_blank" rel="noopener">简历</a>
+							<a class="inline-link" href="mailto:xuejianshen@fas.harvard.edu">给我发邮件</a>
+						</div>
+					</div>
+				</section>
+
+				<section class="home-work home-width" id="work" aria-labelledby="work-title">
+					<div class="work-title">
+						<h2 id="work-title">研究精选</h2>
+						<a class="inline-link" href="publications.html">全部论文</a>
+					</div>
+					<div class="stories">
+						<a class="story" href="research3.html#uv-variability">
+							<figure><img src="../images/JWST-first-field_960.webp" alt="韦布空间望远镜的首张深场图像" loading="lazy"><figcaption>NASA · ESA · CSA · STScI</figcaption></figure>
+							<span class="kicker">宇宙黎明</span>
+							<h3>刹那的光芒</h3>
+							<p>短时间内大量恒星的诞生，或许能解释为什么韦布空间望远镜在早期宇宙中看到了这么多明亮的星系。</p>
+						</a>
+						<a class="story" href="research1.html#sidm-dissipative">
+							<figure><img class="dwarf-halo" src="../images/dSIDM_dark.png" alt="模拟中的暗物质分布" loading="lazy"></figure>
+							<span class="kicker">暗物质</span>
+							<h3>当暗物质冷却时</h3>
+							<p>我们的模拟显示，如果暗物质在碰撞中损失能量，它在星系中心的密度就会更高。</p>
+						</a>
+						<a class="story" href="research3.html#lumina">
+							<figure><img src="../images/home/lumina-heiii.jpg" alt="Lumina 模拟中，暖色标出了类星体使氦发生二次电离的区域。" loading="lazy"></figure>
+							<span class="kicker">Lumina · 活动星系核</span>
+							<h3>黑洞普查</h3>
+							<p>同一个模型能否解释早期宇宙中明亮类星体和韦布望远镜发现的“小红点”各有多少？</p>
+						</a>
+					</div>
+				</section>
+
 			<!-- Research Highlights -->
-				<section class="wrapper style3 highlights-section">
+				<section class="wrapper style3 highlights-section" id="publications" aria-labelledby="publications-title">
 					<div class="container">
 						<div class="highlights-row">
 							<div class="highlights-intro">
-								<h2>研究概览</h2>
+								<h2 id="publications-title">论文</h2>
 								<p>论文与引用统计来自 <a href="https://scixplorer.org/public-libraries/2hvI1lT2Txm315CD1U2fUg">SciX</a>。更新于 <time id="publication-metrics-updated" datetime="2026-12-01">2026年12月1日</time>。</p>
 							</div>
 							<!-- PUBLICATION_METRICS:START -->
@@ -173,24 +217,24 @@
 				</section>
 
 			<!-- Gallery -->
-				<section class="wrapper style1 gallery-section">
+				<section class="wrapper style1 gallery-section" id="gallery">
 					<div class="container">
 						<header class="gallery-header">
-							<h2>图像与视频</h2>
-							<p>来自我的数值模拟的可视化作品。点击图片或视频可放大查看，浏览窗口中提供全分辨率文件链接。</p>
+							<h2>模拟影像集</h2>
+							<p>打开视频或图片，查看完整画面和制作信息。</p>
 						</header>
-						<div class="gallery-grid">
+						<div class="gallery-grid" data-preview-on-hover>
 
 							<figure class="gallery-item" data-type="video">
 								<a class="gallery-tile" href="https://images.lumina-simulation.com/Lumina_zoom_fullbox_4k_60fps.mp4" data-full-label="4K 60 帧/秒原始视频（542 MB）" target="_blank" rel="noopener noreferrer">
-									<video class="gallery-video-lazy" muted loop playsinline preload="none" poster="../images/posters/lumina_z4_zoom_fullbox_synthstar.jpg">
+									<video class="gallery-video-lazy" muted loop playsinline preload="none" poster="../images/home/tilt.jpg">
 										<source data-src="../videos/lumina_z4_zoom_fullbox_synthstar_preview.mp4" type="video/mp4">
 									</video>
 									<span class="gallery-badge" aria-hidden="true">视频</span>
-									<span class="gallery-tile-title">从整个 Lumina 模拟区域逐级放大至 z = 4 的单个星系</span>
+									<span class="gallery-tile-title">从宇宙网到星系</span>
 								</a>
 								<figcaption class="gallery-meta" hidden>
-									<span class="gallery-meta-title">从整个 Lumina 模拟区域逐级放大至 z = 4 的单个星系</span>
+									<span class="gallery-meta-title">从整个 Lumina 模拟区域逐级放大至单个星系，红移 <span class="redshift"><var>z</var> ≈ 4</span></span>
 									<span class="gallery-meta-credit">版权所有： <a href="https://lumina-simulation.com/">Lumina 合作组</a></span>
 								</figcaption>
 							</figure>
@@ -201,10 +245,10 @@
 										<source data-src="../videos/lumina_z4_manyfields_scrolling_preview.mp4" type="video/mp4">
 									</video>
 									<span class="gallery-badge" aria-hidden="true">视频</span>
-									<span class="gallery-tile-title">在 z = 4 时，逐层浏览 Lumina 模拟区域中的不同物理场</span>
+									<span class="gallery-tile-title">Lumina 的九重视角</span>
 								</a>
 								<figcaption class="gallery-meta" hidden>
-									<span class="gallery-meta-title">在 z = 4 时，逐层浏览 Lumina 模拟区域中的不同物理场</span>
+									<span class="gallery-meta-title">浏览 Lumina 模拟中红移 <span class="redshift"><var>z</var> ≈ 4</span> 时的不同物理场</span>
 									<span class="gallery-meta-credit">版权所有： <a href="https://lumina-simulation.com/">Lumina 合作组</a></span>
 								</figcaption>
 							</figure>
@@ -215,7 +259,7 @@
 										<source data-src="../videos/Lumina_z_3_fly_through_preview.mp4" type="video/mp4">
 									</video>
 									<span class="gallery-badge" aria-hidden="true">视频</span>
-									<span class="gallery-tile-title">穿行于 Lumina 模拟中的一个大质量盘状星系</span>
+									<span class="gallery-tile-title">穿越星系盘</span>
 								</a>
 								<figcaption class="gallery-meta" hidden>
 									<span class="gallery-meta-title">穿行于 Lumina 模拟中的一个大质量盘状星系</span>
@@ -226,7 +270,7 @@
 							<figure class="gallery-item" data-type="image">
 								<a class="gallery-tile" href="../images/whole_with_zoom_callout-highres.png" data-full-label="全分辨率图像（50 MB）" target="_blank" rel="noopener noreferrer">
 									<img src="../images/whole_with_zoom_callout.png" alt="Lumina 模拟中宇宙结构的多尺度视图" loading="lazy">
-									<span class="gallery-tile-title">Lumina 模拟中宇宙结构的多尺度视图</span>
+									<span class="gallery-tile-title">不同尺度的宇宙</span>
 								</a>
 								<figcaption class="gallery-meta" hidden>
 									<span class="gallery-meta-title">Lumina 模拟中宇宙结构的多尺度视图</span>
@@ -240,7 +284,7 @@
 										<source data-src="../videos/m12i_m7_cdm_1080p_caption.mp4" type="video/mp4">
 									</video>
 									<span class="gallery-badge" aria-hidden="true">视频</span>
-									<span class="gallery-tile-title">一个银河系质量星系的演化历程</span>
+									<span class="gallery-tile-title">星系的形成</span>
 								</a>
 								<figcaption class="gallery-meta" hidden>
 									<span class="gallery-meta-title">一个银河系质量星系的演化历程</span>
@@ -254,7 +298,7 @@
 										<source data-src="../videos/m12i_z0_spin1_full_hicontra.mp4" type="video/mp4">
 									</video>
 									<span class="gallery-badge" aria-hidden="true">视频</span>
-									<span class="gallery-tile-title">Latte 模拟中的银河系质量星系</span>
+									<span class="gallery-tile-title">旋转的 Latte 星系</span>
 								</a>
 								<figcaption class="gallery-meta" hidden>
 									<span class="gallery-meta-title">Latte 模拟中的银河系质量星系</span>
@@ -265,7 +309,7 @@
 							<figure class="gallery-item" data-type="image">
 								<a class="gallery-tile" href="../images/AltDM-demo-gas-highres.png" data-full-label="全分辨率图像（9 MB）" target="_blank" rel="noopener noreferrer">
 									<img src="../images/AltDM-demo-gas.jpg" alt="THESAN-HR 模拟中 CDM、WDM、FDM 和 sDAO 暗物质模型下的中性氢柱密度与气体温度" loading="lazy">
-									<span class="gallery-tile-title">THESAN-HR 模拟中的宇宙结构：CDM 与非标准暗物质的比较</span>
+									<span class="gallery-tile-title">暗物质模型</span>
 								</a>
 								<figcaption class="gallery-meta" hidden>
 									<span class="gallery-meta-title">THESAN-HR 模拟中的宇宙结构：CDM 与非标准暗物质模型（WDM、FDM、sDAO）的比较</span>
@@ -276,7 +320,7 @@
 							<figure class="gallery-item" data-type="image">
 								<a class="gallery-tile" href="../images/TNG_protocluster.png" data-full-label="全分辨率图像（2.7 MB）" target="_blank" rel="noopener noreferrer">
 									<img src="../images/TNG_protocluster_50.png" alt="IllustrisTNG 模拟中的一个原星系团" loading="lazy">
-									<span class="gallery-tile-title">IllustrisTNG 模拟中的一个原星系团</span>
+									<span class="gallery-tile-title">形成中的星系团</span>
 								</a>
 								<figcaption class="gallery-meta" hidden>
 									<span class="gallery-meta-title">IllustrisTNG 模拟中的一个原星系团（使用 SKIRT 进行后处理）</span>
@@ -287,17 +331,6 @@
 						</div>
 					</div>
 				</section>
-
-			<!-- CTA -->
-			<!--	<section id="cta" class="wrapper style3">
-					<div class="container">
-						<header>
-							<h2>Are you ready to continue your quest?</h2>
-							<a href="#" class="button">Insert Coin</a>
-						</header>
-					</div>
-				</section>
-			-->
 
 			</main>
 
@@ -341,6 +374,63 @@
 
 		</div>
 
+		<dialog id="journey" aria-label="探索宇宙">
+			<div class="journey-screen">
+				<video muted playsinline preload="none" data-src="../images/home/journey.jpg" aria-label="Lumina 模拟中红移 z ≈ 4 时的两个区域，从宇宙网到一个质量与银河系相当的盘状星系。"></video>
+				<div class="journey-bar">
+					<span class="journey-brand">Lumina</span>
+					<div class="journey-chapters" role="group" aria-label="影片章节">
+						<button type="button" data-chapter="0" aria-current="true">物理场</button>
+						<button type="button" data-chapter="1">拉近镜头</button>
+						<button type="button" data-chapter="2">一个星系</button>
+					</div>
+					<div class="journey-tools">
+						<label class="journey-quality">
+							<select id="journey-quality" aria-label="视频清晰度" title="视频清晰度">
+								<option value="1620" data-src="../videos/lumina_journey_1620p.mp4">1620p</option>
+								<option value="1080">1080p</option>
+							</select>
+						</label>
+						<button type="button" id="journey-info">版权与致谢</button>
+						<button type="button" id="journey-exit" aria-label="关闭" autofocus>
+							<svg viewbox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"></path></svg>
+						</button>
+					</div>
+				</div>
+				<input type="range" id="journey-tilt" aria-label="将星系从正面视角转到侧面视角" min="0" max="102" value="0" hidden>
+				<div class="journey-status" role="status" hidden></div>
+				<div class="journey-panel">
+					<div class="journey-caption">
+						<div>
+							<p class="journey-meta">
+								<span id="journey-label"></span>
+								<span>红移 <span class="redshift"><var>z</var> ≈ 4</span></span>
+							</p>
+							<h2 id="journey-title"></h2>
+							<p class="journey-age">那时宇宙的年龄约为 15 亿年，今天约为 138 亿年。</p>
+						</div>
+						<span id="journey-hint"></span>
+					</div>
+					<div class="journey-controls">
+						<button type="button" id="journey-play" aria-label="播放">
+							<svg viewbox="0 0 24 24" aria-hidden="true"><path d="M6 3 21 12 6 21Z"></path></svg>
+						</button>
+						<div class="journey-line">
+							<input id="journey-position" type="range" aria-label="播放进度" min="0" max="1580" step="1" value="0">
+						</div>
+						<span id="journey-clock"></span>
+					</div>
+				</div>
+			</div>
+			<dialog id="journey-credits" aria-label="Lumina 制作信息">
+				<img data-src="../images/home/credits.jpg" alt="可视化制作：沈学简。Lumina 团队成员包括 Oliver Zier（项目负责人）、Aaron Smith、沈学简、Rongrong Liu、Rahul Kannan、Sonja Koehler、Volker Springel、Ruediger Pakmor、Mark Vogelsberger、Teodora Bulichi 和 Lars Hernquist。">
+				<div class="journey-credits-footer">
+					<a href="https://lumina-simulation.com/" target="_blank" rel="noopener noreferrer">Lumina 项目</a>
+					<button type="button" id="journey-back">关闭</button>
+				</div>
+			</dialog>
+		</dialog>
+
 		<!-- Scripts -->
 			<script src="../assets/js/jquery.min.js"></script>
 			<script src="../assets/js/jquery.dropotron.min.js"></script>
@@ -348,6 +438,8 @@
 			<script src="../assets/js/breakpoints.min.js"></script>
 			<script src="../assets/js/util.js"></script>
 			<script src="../assets/js/main.js"></script>
+			<script src="../assets/js/home.js"></script>
+			<script src="../assets/js/journey.js"></script>
 
 	</body>
 </html>

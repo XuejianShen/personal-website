@@ -30,6 +30,9 @@
 		<link rel="license" href="LICENSE.txt" />
 		<script src="assets/js/theme.js"></script>
 		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/night.css" />
+		<link rel="stylesheet" href="assets/css/home.css" />
+		<link rel="stylesheet" href="assets/css/journey.css" />
 		<script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -66,7 +69,7 @@
 }
 		</script>
 	</head>
-	<body class="is-preload">
+	<body class="night home is-preload">
 		<a class="skip-link" href="#main-content">Skip to main content</a>
 		<div id="page-wrapper">
 
@@ -74,7 +77,11 @@
 				<div id="header" role="banner">
 
 					<!-- Logo -->
-					<h3 style="display: none;"><a href="index.html" id="logo">Xuejian Shen</a></h3>
+					<a class="home-mark" href="#main-content" aria-label="Home">
+							<svg viewBox="0 0 44 44" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true">
+								<path d="M3 14h26v26H3zM10 21h11v11H10zM26 3h15v15H26zM10 21 26 3M21 32l20-14"/>
+							</svg>
+						</a>
 
 					<!-- Nav -->
 						<nav id="nav" aria-label="Main navigation">
@@ -94,56 +101,93 @@
 
 			<main id="main-content" tabindex="-1">
 
-			<!-- Banner -->
-			<!--	<section id="banner">
-					<header>
-						<h2>Arcana: <em>A responsive site template freebie by <a href="http://html5up.net">HTML5 UP</a></em></h2>
-						<a href="#" class="button">Learn More</a>
-					</header>
-				</section>
-			-->
+				<section class="cover" aria-labelledby="cover-name">
+					<div class="cover-scenes" aria-hidden="true">
+						<img class="scene current" src="images/lumina_200cMpc_hero.jpg" alt="" width="2400" height="2400" fetchpriority="high">
+						<video class="scene" muted playsinline loop preload="none" poster="images/home/tilt.jpg" data-src="videos/lumina_tilt.mp4"></video>
+						<video class="scene" muted playsinline loop preload="none" poster="images/home/latte.jpg" data-src="videos/latte_turn.mp4"></video>
+					</div>
 
-			<!-- Gigantic Heading and Highlights -->
-				<section class="wrapper style2" style="background-image: linear-gradient(rgba(0, 0, 0, 0.30), rgba(0, 0, 0, 0.30)), url('images/lumina_200cMpc_hero.jpg'); background-size: cover; background-position: center; width: 100%">
-					<div class="container">
-						<header align='center' style="padding-top: 3%; color: white; text-shadow: 0 1px 14px rgba(0, 0, 0, 0.7);"> 
-							<h1 style="color: white;">Xuejian(Jacob) Shen</h1>
-							<p style="color: white; padding-bottom: 0%; padding-top: 0%">Theoretical and Computational Astrophysicist at Harvard CfA</p>
-						</header>
-						<div class="row gtr-200">
-							<section class="col-6 col-12-narrower" style="padding-top: 10%">
-								<div class="box highlight">
-									<!-- <i class="icon solid major fa-pencil-alt"></i> -->
-									<h2>About Me</h2>
-									<p align='left'> I am currently an ITC fellow at the Center for Astrophysics at Harvard University. </p>
-									<ul style="margin-bottom: 0;">
-										<li align='left'>In 2023, I received Ph.D. in Physics at <a href="https://www.caltech.edu/">California Institute of Technology</a>, supervised by <a href="http://www.tapir.caltech.edu/~phopkins/Site/">Prof. Philip F. Hopkins</a>. </li>
-										<li align='left'>In 2018, I received Bachelor's degree in Physics from <a href="https://english.pku.edu.cn/">Peking University</a>. </li>
-										<li align='left'>I'm a member of the <a href="https://fire.northwestern.edu/">Feedback In Realistic Environments</a> (FIRE), the <a href="https://www.thesan-project.com/">THESAN</a>, and the <a href="https://lumina-simulation.com/">Lumina</a> collaboration. </li>
-									</ul>
-								</div>
-							</section>
-							<section class="col-6 col-12-narrower" style="padding-top: 10%">
-								<div class="box highlight">
-									<!-- <i class="icon solid major fa-wrench"></i> -->
-									<h2>Research</h2>
-									<p align='left'>I am interested in a diverse array of questions regarding our Universe, with a special focus on the formation & evolution of galaxies and the nature of dark matter. Several topics on my radar are: </p>
-									<ul style="margin-bottom: 0;"><li align='left'> Galaxy formation & evolution in the early universe</li>
-									<li align='left'> Numerical simulations for cosmic structure formation on supercomputers</li>
-									<li align='left'> The nature of dark matter in the context of galaxy formation</li>
-									<li align='left'> Seeding, evolution & demography of supermassive black holes across cosmic time</li></ul>
-								</div>
-							</section>
+					<div class="cover-intro">
+						<h1 id="cover-name"><span lang="zh-CN">沈学简</span><span lang="en" translate="no">Xuejian(Jacob) Shen</span></h1>
+						<p>I’m an astrophysicist at Harvard&nbsp;CfA. I study the nature of dark matter and how galaxies and supermassive black holes form and evolve.</p>
+						<a id="explore-universe" href="videos/lumina_journey_1080p.mp4" aria-haspopup="dialog">
+							<span class="play-symbol"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5 17 10 5 17.5Z" fill="currentColor"/></svg></span>
+							Explore the Universe
+						</a>
+					</div>
+
+					<div class="cover-foot">
+						<div class="cover-caption" aria-live="polite" aria-atomic="true">
+							<span class="scene-number">01 / 03</span>
+							<span>The cosmic web · Lumina</span>
+							<span hidden>An early disk galaxy · Lumina</span>
+							<span hidden>The Latte galaxy · FIRE</span>
+						</div>
+						<a class="scroll-cue" href="#about" aria-label="Scroll to biography">
+							<svg viewBox="0 0 24 32" aria-hidden="true"><path d="M12 2v26m-7-7 7 7 7-7"/></svg>
+						</a>
+						<div class="scene-controls" hidden>
+							<button type="button" class="motion" aria-label="Pause movement">
+								<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14m6-14v14"/></svg>
+							</button>
+							<button type="button" class="previous" aria-label="Previous view">
+								<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12H2m8-8-8 8 8 8"/></svg>
+							</button>
+							<button type="button" class="next" aria-label="Next view">
+								<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h20m-8-8 8 8-8 8"/></svg>
+							</button>
 						</div>
 					</div>
 				</section>
 
+				<section class="home-bio home-width" id="about" aria-labelledby="intro-title">
+					<img class="portrait" src="images/headshot2026.JPG" alt="Xuejian (Jacob) Shen" width="2156" height="2007" loading="lazy" decoding="async">
+					<div>
+						<h2 class="kicker" id="intro-title">About me</h2>
+						<p class="intro-line">How does the universe take shape?</p>
+						<p>I’m an ITC Fellow at the Center for Astrophysics | Harvard &amp; Smithsonian. I use supercomputers to follow the growth of galaxies and black holes, and to test ideas about the nature of dark matter.</p>
+						<div class="bio-actions">
+							<a class="inline-link" href="pages/about_me.html">Biography</a>
+							<a class="inline-link" href="documents/CV_of_Xuejian_Shen__astro_.pdf" target="_blank" rel="noopener">CV</a>
+							<a class="inline-link" href="mailto:xuejianshen@fas.harvard.edu">Email me</a>
+						</div>
+					</div>
+				</section>
+
+				<section class="home-work home-width" id="work" aria-labelledby="work-title">
+					<div class="work-title">
+						<h2 id="work-title">Selected research</h2>
+						<a class="inline-link" href="pages/publications.html">All publications</a>
+					</div>
+					<div class="stories">
+						<a class="story" href="pages/research3.html#uv-variability">
+							<figure><img src="images/JWST-first-field_960.webp" alt="Webb’s First Deep Field" loading="lazy"><figcaption>NASA · ESA · CSA · STScI</figcaption></figure>
+							<span class="kicker">Cosmic dawn</span>
+							<h3>A burst of light</h3>
+							<p>Brief bursts of star formation could explain why Webb sees so many bright galaxies in the early universe.</p>
+						</a>
+						<a class="story" href="pages/research1.html#sidm-dissipative">
+							<figure><img class="dwarf-halo" src="images/dSIDM_dark.png" alt="Simulated dark matter distribution" loading="lazy"></figure>
+							<span class="kicker">Dark matter</span>
+							<h3>When dark matter cools</h3>
+							<p>In our simulations, dark matter that loses energy in collisions gathers more densely at the centers of galaxies.</p>
+						</a>
+						<a class="story" href="pages/research3.html#lumina">
+							<figure><img src="images/home/lumina-heiii.jpg" alt="Warm colors trace regions where quasars have doubly ionized helium in the Lumina simulation." loading="lazy"></figure>
+							<span class="kicker">Lumina · AGN</span>
+							<h3>A black hole census</h3>
+							<p>Can a single model explain how common bright quasars and Webb’s Little Red Dots were in the early universe?</p>
+						</a>
+					</div>
+				</section>
+
 			<!-- Research Highlights -->
-				<section class="wrapper style3 highlights-section">
+				<section class="wrapper style3 highlights-section" id="publications" aria-labelledby="publications-title">
 					<div class="container">
 						<div class="highlights-row">
 							<div class="highlights-intro">
-								<h2>Research Highlights</h2>
+								<h2 id="publications-title">Publications</h2>
 								<p>Publication and citation metrics from <a href="https://scixplorer.org/public-libraries/2hvI1lT2Txm315CD1U2fUg">SciX</a>. Updated <time id="publication-metrics-updated" datetime="2026-12-01">December 1, 2026</time>.</p>
 							</div>
 							<!-- PUBLICATION_METRICS:START -->
@@ -170,24 +214,24 @@
 				</section>
 
 			<!-- Gallery -->
-				<section class="wrapper style1 gallery-section">
+				<section class="wrapper style1 gallery-section" id="gallery">
 					<div class="container">
 						<header class="gallery-header">
-							<h2>Gallery</h2>
-							<p>Visualizations from my simulations. Click a tile to enlarge it. Full-resolution files are linked inside the viewer.</p>
+							<h2>Simulation gallery</h2>
+							<p>Open a film or image to see the full view and credits.</p>
 						</header>
-						<div class="gallery-grid">
+						<div class="gallery-grid" data-preview-on-hover>
 
 							<figure class="gallery-item" data-type="video">
 								<a class="gallery-tile" href="https://images.lumina-simulation.com/Lumina_zoom_fullbox_4k_60fps.mp4" data-full-label="4K 60 fps original (542 MB)" target="_blank" rel="noopener noreferrer">
-									<video class="gallery-video-lazy" muted loop playsinline preload="none" poster="./images/posters/lumina_z4_zoom_fullbox_synthstar.jpg">
+									<video class="gallery-video-lazy" muted loop playsinline preload="none" poster="./images/home/tilt.jpg">
 										<source data-src="./videos/lumina_z4_zoom_fullbox_synthstar_preview.mp4" type="video/mp4">
 									</video>
 									<span class="gallery-badge" aria-hidden="true">Video</span>
-									<span class="gallery-tile-title">Zooming from the full Lumina box into a single galaxy at z = 4</span>
+									<span class="gallery-tile-title">From web to galaxy</span>
 								</a>
 								<figcaption class="gallery-meta" hidden>
-									<span class="gallery-meta-title">Zooming from the full Lumina box into a single galaxy at z = 4</span>
+									<span class="gallery-meta-title">Zooming from the full Lumina box into a single galaxy at <span class="redshift"><var>z</var> ≈ 4</span></span>
 									<span class="gallery-meta-credit">Copyright @the <a href="https://lumina-simulation.com/">Lumina collaboration</a></span>
 								</figcaption>
 							</figure>
@@ -198,10 +242,10 @@
 										<source data-src="./videos/lumina_z4_manyfields_scrolling_preview.mp4" type="video/mp4">
 									</video>
 									<span class="gallery-badge" aria-hidden="true">Video</span>
-									<span class="gallery-tile-title">Scrolling through the Lumina box at z = 4 in different physical fields</span>
+									<span class="gallery-tile-title">Nine views of Lumina</span>
 								</a>
 								<figcaption class="gallery-meta" hidden>
-									<span class="gallery-meta-title">Scrolling through the Lumina box at z = 4 in different physical fields</span>
+									<span class="gallery-meta-title">Scrolling through the Lumina box at <span class="redshift"><var>z</var> ≈ 4</span> in different physical fields</span>
 									<span class="gallery-meta-credit">Copyright @the <a href="https://lumina-simulation.com/">Lumina collaboration</a></span>
 								</figcaption>
 							</figure>
@@ -212,7 +256,7 @@
 										<source data-src="./videos/Lumina_z_3_fly_through_preview.mp4" type="video/mp4">
 									</video>
 									<span class="gallery-badge" aria-hidden="true">Video</span>
-									<span class="gallery-tile-title">Fly through a massive disky galaxy in the Lumina simulation</span>
+									<span class="gallery-tile-title">Through a galactic disk</span>
 								</a>
 								<figcaption class="gallery-meta" hidden>
 									<span class="gallery-meta-title">Fly through a massive disky galaxy in the Lumina simulation</span>
@@ -223,7 +267,7 @@
 							<figure class="gallery-item" data-type="image">
 								<a class="gallery-tile" href="./images/whole_with_zoom_callout-highres.png" data-full-label="Full-resolution image (50 MB)" target="_blank" rel="noopener noreferrer">
 									<img src="./images/whole_with_zoom_callout.png" alt="A multi-scale view of cosmic structures in the Lumina simulation" loading="lazy">
-									<span class="gallery-tile-title">A multi-scale view of cosmic structures in the Lumina simulation</span>
+									<span class="gallery-tile-title">The universe at every scale</span>
 								</a>
 								<figcaption class="gallery-meta" hidden>
 									<span class="gallery-meta-title">A multi-scale view of cosmic structures in the Lumina simulation</span>
@@ -237,7 +281,7 @@
 										<source data-src="./videos/m12i_m7_cdm_1080p_caption.mp4" type="video/mp4">
 									</video>
 									<span class="gallery-badge" aria-hidden="true">Video</span>
-									<span class="gallery-tile-title">The life of a Milky Way-mass galaxy</span>
+									<span class="gallery-tile-title">A galaxy takes shape</span>
 								</a>
 								<figcaption class="gallery-meta" hidden>
 									<span class="gallery-meta-title">The life of a Milky Way-mass galaxy</span>
@@ -251,7 +295,7 @@
 										<source data-src="./videos/m12i_z0_spin1_full_hicontra.mp4" type="video/mp4">
 									</video>
 									<span class="gallery-badge" aria-hidden="true">Video</span>
-									<span class="gallery-tile-title">The Milky Way-mass galaxy in the Latte simulation</span>
+									<span class="gallery-tile-title">Turning the Latte galaxy</span>
 								</a>
 								<figcaption class="gallery-meta" hidden>
 									<span class="gallery-meta-title">The Milky Way-mass galaxy in the Latte simulation</span>
@@ -262,7 +306,7 @@
 							<figure class="gallery-item" data-type="image">
 								<a class="gallery-tile" href="./images/AltDM-demo-gas-highres.png" data-full-label="Full-resolution image (9 MB)" target="_blank" rel="noopener noreferrer">
 									<img src="./images/AltDM-demo-gas.jpg" alt="Neutral hydrogen column density and gas temperature in the THESAN-HR simulations for CDM, WDM, FDM and sDAO dark matter" loading="lazy">
-									<span class="gallery-tile-title">Cosmic structure in the THESAN-HR simulations: CDM versus alternative dark matter</span>
+									<span class="gallery-tile-title">Models of dark matter</span>
 								</a>
 								<figcaption class="gallery-meta" hidden>
 									<span class="gallery-meta-title">Cosmic structure in the THESAN-HR simulations: CDM versus alternative dark matter models (WDM, FDM, sDAO)</span>
@@ -273,7 +317,7 @@
 							<figure class="gallery-item" data-type="image">
 								<a class="gallery-tile" href="./images/TNG_protocluster.png" data-full-label="Full-resolution image (2.7 MB)" target="_blank" rel="noopener noreferrer">
 									<img src="./images/TNG_protocluster_50.png" alt="A proto-cluster in the IllustrisTNG simulation" loading="lazy">
-									<span class="gallery-tile-title">A proto-cluster in the IllustrisTNG simulation</span>
+									<span class="gallery-tile-title">A cluster in the making</span>
 								</a>
 								<figcaption class="gallery-meta" hidden>
 									<span class="gallery-meta-title">A proto-cluster in the IllustrisTNG simulation (post-processed with SKIRT)</span>
@@ -284,17 +328,6 @@
 						</div>
 					</div>
 				</section>
-
-			<!-- CTA -->
-			<!--	<section id="cta" class="wrapper style3">
-					<div class="container">
-						<header>
-							<h2>Are you ready to continue your quest?</h2>
-							<a href="#" class="button">Insert Coin</a>
-						</header>
-					</div>
-				</section>
-			-->
 
 			</main>
 
@@ -338,6 +371,63 @@
 
 		</div>
 
+		<dialog id="journey" aria-label="Explore the Universe">
+			<div class="journey-screen">
+				<video muted playsinline preload="none" data-src="images/home/journey.jpg" aria-label="Two regions of the Lumina simulation at z ≈ 4, from the cosmic web to a Milky Way–mass disk galaxy."></video>
+				<div class="journey-bar">
+					<span class="journey-brand">Lumina</span>
+					<div class="journey-chapters" role="group" aria-label="Film chapters">
+						<button type="button" data-chapter="0" aria-current="true">Fields</button>
+						<button type="button" data-chapter="1">Zoom in</button>
+						<button type="button" data-chapter="2">A galaxy</button>
+					</div>
+					<div class="journey-tools">
+						<label class="journey-quality">
+							<select id="journey-quality" aria-label="Video quality" title="Video quality">
+								<option value="1620" data-src="videos/lumina_journey_1620p.mp4">1620p</option>
+								<option value="1080">1080p</option>
+							</select>
+						</label>
+						<button type="button" id="journey-info">Credits</button>
+						<button type="button" id="journey-exit" aria-label="Close" autofocus>
+							<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"></path></svg>
+						</button>
+					</div>
+				</div>
+				<input type="range" id="journey-tilt" aria-label="Tilt galaxy from face-on to edge-on" min="0" max="102" value="0" hidden>
+				<div class="journey-status" role="status" hidden></div>
+				<div class="journey-panel">
+					<div class="journey-caption">
+						<div>
+							<p class="journey-meta">
+								<span id="journey-label"></span>
+								<span>Redshift <span class="redshift"><var>z</var> ≈ 4</span></span>
+							</p>
+							<h2 id="journey-title"></h2>
+							<p class="journey-age">The universe was about 1.5 billion years old, compared with 13.8 billion today.</p>
+						</div>
+						<span id="journey-hint"></span>
+					</div>
+					<div class="journey-controls">
+						<button type="button" id="journey-play" aria-label="Play">
+							<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3 21 12 6 21Z"></path></svg>
+						</button>
+						<div class="journey-line">
+							<input id="journey-position" type="range" aria-label="Film position" min="0" max="1580" step="1" value="0">
+						</div>
+						<span id="journey-clock"></span>
+					</div>
+				</div>
+			</div>
+			<dialog id="journey-credits" aria-label="Lumina credits">
+				<img data-src="images/home/credits.jpg" alt="Visualization by Xuejian Shen. Lumina team members include Oliver Zier (PI), Aaron Smith, Xuejian Shen, Rongrong Liu, Rahul Kannan, Sonja Koehler, Volker Springel, Ruediger Pakmor, Mark Vogelsberger, Teodora Bulichi and Lars Hernquist.">
+				<div class="journey-credits-footer">
+					<a href="https://lumina-simulation.com/" target="_blank" rel="noopener noreferrer">Lumina project</a>
+					<button type="button" id="journey-back">Close</button>
+				</div>
+			</dialog>
+		</dialog>
+
 		<!-- Scripts -->
 			<script src="assets/js/jquery.min.js"></script>
 			<script src="assets/js/jquery.dropotron.min.js"></script>
@@ -345,6 +435,8 @@
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+			<script src="assets/js/home.js"></script>
+			<script src="assets/js/journey.js"></script>
 
 	</body>
 </html>

@@ -39,7 +39,7 @@
 	// Nav.
 
 		// Bar.
-			var logoText = chinese ? '沈学简 · AI 译文' : ($('#logo').length ? $('#logo').html() : 'Xuejian Shen');
+			var logoText = chinese ? '沈学简 · AI 译文' : ($('#logo').length ? $('#logo').html() : 'Xuejian(Jacob) Shen');
 			$(
 				'<div id="titleBar">' +
 					'<a href="#navPanel" class="toggle" aria-label="' + menuOpenLabel + '" aria-controls="navPanel" aria-expanded="false"></a>' +
@@ -143,6 +143,9 @@
 	var videos = document.querySelectorAll('.gallery-video-lazy');
 	if (!videos.length) return;
 
+	// Only the hovered film should fetch its preview in the curated gallery.
+	var onHover = document.querySelector('.gallery-grid[data-preview-on-hover]');
+
 	function loadVideo(video) {
 		if (video.dataset.loaded) return;
 		var source = video.querySelector('source[data-src]');
@@ -158,6 +161,24 @@
 			|| (navigator.connection && navigator.connection.saveData)) return;
 		loadVideo(video);
 		video.play().catch(function() {});
+	}
+
+	if (onHover) {
+		videos.forEach(function(video) {
+			var tile = video.closest('.gallery-tile');
+			var timer;
+			tile.addEventListener('pointerenter', function(event) {
+				if (event.pointerType !== 'mouse') return;
+				timer = setTimeout(function() {
+					if (!document.body.classList.contains('gallery-lightbox-open')) playVideo(video);
+				}, 220);
+			});
+			tile.addEventListener('pointerleave', function() {
+				clearTimeout(timer);
+				video.pause();
+			});
+		});
+		return;
 	}
 
 	if (!('IntersectionObserver' in window)) {
@@ -261,6 +282,13 @@
 			video.preload = 'auto';
 			var poster = item.querySelector('video');
 			if (poster && poster.getAttribute('poster')) video.poster = poster.getAttribute('poster');
+			video.addEventListener('error', function () {
+				if (!video.poster || !video.isConnected) return;
+				var fallback = document.createElement('img');
+				fallback.src = video.poster;
+				fallback.alt = (chinese ? '视频预览暂不可用，请打开原视频。' : 'Preview unavailable. Open the full video.') + ' ' + titleEl.textContent;
+				video.replaceWith(fallback);
+			});
 			video.src = src;
 			mediaBox.appendChild(video);
 			video.play().catch(function() {});
@@ -299,7 +327,7 @@
 		current = -1;
 		// Resume in-page autoplay for tiles that were already loaded.
 		tileVideos.forEach(function(v) {
-			if (v.dataset.loaded) v.play().catch(function() {});
+			if (v.dataset.loaded && !v.closest('[data-preview-on-hover]')) v.play().catch(function() {});
 		});
 		if (lastFocus && lastFocus.focus) lastFocus.focus();
 	}

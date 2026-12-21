@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-21",
   "source": "SciX / NASA ADS",
   "full_library_id": "2hvI1lT2Txm315CD1U2fUg",
   "selected_library_id": "lRUUPWajQLK3lmzrBoDI2w",
-  "publication_count": 108,
-  "citation_count": 4044,
+  "publication_count": 113,
+  "citation_count": 4086,
   "h_index": 35,
   "selected_publication_count": 36,
-  "selected_citation_count": 1790
+  "selected_citation_count": 1809
 }

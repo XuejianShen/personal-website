@@ -2,7 +2,7 @@
   "schema_version": 1,
   "selected_library_id": "lRUUPWajQLK3lmzrBoDI2w",
   "author": "Shen, Xuejian",
-  "updated": "2026-12-01",
+  "updated": "2026-12-21",
   "classification_policy": "For this user-curated library only, first-authored papers are first_author and other selected papers are advising_supervision, as explicitly approved by the site owner. Existing per-paper assignments persist through metadata changes.",
   "records": [
     {
@@ -72,7 +72,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 0
+        "citation_count": 18
       }
     },
     {
@@ -137,7 +137,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 21
+        "citation_count": 20
       }
     },
     {
@@ -465,7 +465,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 16
+        "citation_count": 15
       }
     },
     {
@@ -584,7 +584,7 @@
           "OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 33
+        "citation_count": 32
       }
     },
     {
@@ -1383,7 +1383,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 40
+        "citation_count": 41
       }
     },
     {
@@ -1445,7 +1445,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 35
+        "citation_count": 36
       }
     },
     {
@@ -1632,7 +1632,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 229
+        "citation_count": 227
       }
     },
     {
@@ -1709,7 +1709,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 135
+        "citation_count": 136
       }
     },
     {
@@ -1957,7 +1957,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 57
+        "citation_count": 58
       }
     },
     {
@@ -2016,7 +2016,7 @@
           "OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 47
+        "citation_count": 46
       }
     },
     {
@@ -2081,7 +2081,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 61
+        "citation_count": 60
       }
     },
     {
@@ -2149,7 +2149,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 189
+        "citation_count": 190
       }
     },
     {
@@ -2212,7 +2212,7 @@
           "PUB_OPENACCESS",
           "REFEREED"
         ],
-        "citation_count": 413
+        "citation_count": 416
       }
     }
   ]

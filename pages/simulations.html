@@ -1,0 +1,525 @@
+<!DOCTYPE HTML>
+<!--
+	Arcana by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html lang="en">
+	<head>
+		<title>A Tour of Cosmological Simulations | Xuejian (Jacob) Shen</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="See how astronomers build a universe in a computer, in eight stops, with films and images from Millennium, Extreme Horizon, IllustrisTNG, STARFORGE and COLIBRE." />
+		<link rel="canonical" href="https://shenxuejian.com/pages/simulations.html" />
+		<!-- LANGUAGES:START -->
+		<link rel="alternate" hreflang="en" href="https://shenxuejian.com/pages/simulations.html" />
+		<link rel="alternate" hreflang="zh-CN" href="https://shenxuejian.com/zh/simulations.html" />
+		<link rel="alternate" hreflang="x-default" href="https://shenxuejian.com/pages/simulations.html" />
+		<meta property="og:locale" content="en_US" />
+		<meta property="og:locale:alternate" content="zh_CN" />
+		<!-- LANGUAGES:END -->
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="Xuejian (Jacob) Shen" />
+		<meta property="og:title" content="A Tour of Cosmological Simulations | Xuejian (Jacob) Shen" />
+		<meta property="og:description" content="See how astronomers build a universe in a computer, in eight stops, with films and images from Millennium, Extreme Horizon, IllustrisTNG, STARFORGE and COLIBRE." />
+		<meta property="og:url" content="https://shenxuejian.com/pages/simulations.html" />
+		<meta property="og:image" content="https://shenxuejian.com/images/lumina_200cMpc_hero.jpg" />
+		<meta property="og:image:width" content="2400" />
+		<meta property="og:image:height" content="2400" />
+		<meta property="og:image:alt" content="Cosmic structure in the Lumina simulation" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content="A Tour of Cosmological Simulations | Xuejian (Jacob) Shen" />
+		<meta name="twitter:description" content="See how astronomers build a universe in a computer, in eight stops, with films and images from Millennium, Extreme Horizon, IllustrisTNG, STARFORGE and COLIBRE." />
+		<meta name="twitter:image" content="https://shenxuejian.com/images/lumina_200cMpc_hero.jpg" />
+		<meta name="twitter:image:alt" content="Cosmic structure in the Lumina simulation" />
+		<link rel="license" href="../LICENSE.txt" />
+		<script src="../assets/js/theme.js"></script>
+		<link rel="stylesheet" href="../assets/css/main.css" />
+		<link rel="stylesheet" href="../assets/css/night.css" />
+		<link rel="stylesheet" href="../assets/css/inner.css" />
+		<link rel="stylesheet" href="../assets/css/tour.css" />
+	</head>
+	<body class="night inner simulations is-preload">
+		<a class="skip-link" href="#main-content">Skip to main content</a>
+		<div id="page-wrapper">
+
+			<!-- Header -->
+				<div id="header" role="banner">
+					<!-- Logo -->
+					<a class="home-mark" href="../index.html" aria-label="Home">
+							<svg viewBox="0 0 44 44" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true">
+								<path d="M3 14h26v26H3zM10 21h11v11H10zM26 3h15v15H26zM10 21 26 3M21 32l20-14"/>
+							</svg>
+						</a>
+
+					<!-- Nav -->
+						<nav id="nav" aria-label="Main navigation">
+							<ul>
+								<li><a href="../index.html">Home</a></li>
+								<li><a href="about_me.html">About me</a></li>
+								<li class="current"><a aria-current="page" href="research1.html">Research</a></li>
+								<li><a href="group.html">Group</a></li>
+								<li><a href="publications.html">Publications</a></li>
+								<li><a href="data.html">Data</a></li>
+								<li><a href="press.html">Press</a></li>
+								<li class="language-item"><span class="language-choices" role="group" aria-label="Language" translate="no"><a class="language-option is-active" data-language-option data-language-switch translate="no" href="simulations.html" hreflang="en" lang="en" aria-label="English" aria-current="true">English</a><a class="language-option" data-language-option data-language-switch translate="no" href="../zh/simulations.html" hreflang="zh-CN" lang="zh-CN" aria-label="中文（AI 翻译）">中文</a></span><button type="button" class="theme-toggle" aria-label="Dark mode" aria-pressed="false"></button></li>
+							</ul>
+						</nav>
+
+				</div>
+
+			<main id="main-content" tabindex="-1">
+
+			<!-- Tour -->
+			<div class="tour">
+				<section class="entrance">
+					<div class="film">
+						<video controls muted loop playsinline preload="none" width="1600" height="900" poster="../images/tour/birth.webp" aria-label="A galaxy forms in TNG50, first as gas, then as stars">
+							<source src="../videos/tour/birth.mp4" type="video/mp4">
+						</video>
+					</div>
+					<div class="container">
+						<nav class="research-switch" aria-label="Research topics">
+							<a href="research1.html">Alternative Dark Matter</a>
+							<a href="research3.html">High-Redshift Galaxies &amp; AGN</a>
+							<a class="is-active" aria-current="page" href="simulations.html">Cosmological Simulations</a>
+						</nav>
+						<div class="entrance-text">
+							<h1>How do you build a universe in a computer?</h1>
+							<p>Take the oldest light in the sky, add gravity, gas and stars, and let more than thirteen billion years run on a supercomputer. This tour follows the work in eight stops and ends with a test against the real sky.</p>
+						</div>
+						<div class="wall-label">
+							<p><cite>One galaxy, first as gas, then as stars</cite> 10 billion dark matter particles and 10 billion gas cells on a moving mesh, 130 million core hours on the Hazel Hen supercomputer in Stuttgart, 2019</p>
+							<p>Film: Dylan Nelson, <a href="https://www.tng-project.org/media/">TNG Collaboration</a>, shortened for this page</p>
+						</div>
+					</div>
+				</section>
+
+				<nav class="route" aria-label="Stops on the tour">
+					<div class="container">
+						<p class="route-note">Every work here has a wall label. Where a museum would write oil on canvas, these give the particles, the code and the computer.</p>
+						<ol>
+							<li><a href="#seeds">Start from the baby picture</a></li>
+							<li><a href="#gravity">Let gravity pull</a></li>
+							<li><a href="#gas">Divide the gas</a></li>
+							<li><a href="#recipes">Teach it what it cannot see</a></li>
+							<li><a href="#scale">Choose a box or a zoom</a></li>
+							<li><a href="#machine">Hand it to the machine</a></li>
+							<li><a href="#light">Turn matter into light</a></li>
+							<li><a href="#sky">Hold it up to the sky</a></li>
+						</ol>
+					</div>
+				</nav>
+
+				<section class="room" id="seeds">
+					<div class="container split">
+						<div class="room-text">
+							<h2><span class="stop">1</span> <span>Start from the baby picture</span></h2>
+							<p>This is the whole sky in microwaves, lit by the oldest light there is. It set out about 380,000 years after the Big Bang, when the Universe was almost perfectly smooth. The patches differ by about one part in 100,000, and every galaxy grew from ripples like these.</p>
+							<p>A simulation does not copy this map. It borrows the statistics of the ripples and draws a new universe of the same kind, the way two coastlines can share a style but not a shape. The Illustris team drew 100 of them before choosing one that was not unusual.</p>
+							<p>The ripples are pressed into an even spread of particles. One way to make that spread is to run gravity backwards, so that the particles push each other apart until the forces between them all but vanish. The result is called a glass.</p>
+						</div>
+						<figure>
+							<img src="../images/tour/cmb.webp" width="2048" height="1024" alt="Oval map of the whole sky covered in small gold and blue patches, the temperature ripples of the cosmic microwave background" loading="lazy" decoding="async">
+							<figcaption class="wall-label">
+								<p><cite>The oldest light in the Universe</cite> Nine years of measurements by the WMAP satellite, 2012. Recolored for this page, gold where the sky is slightly warmer and blue where it is slightly cooler</p>
+								<p>Image: <a href="https://map.gsfc.nasa.gov/media/121238/index.html">NASA / WMAP Science Team</a></p>
+							</figcaption>
+						</figure>
+					</div>
+				</section>
+
+				<section class="room room--flush" id="gravity">
+					<figure class="span">
+						<div class="film">
+							<video controls muted loop playsinline preload="none" width="1024" height="576" poster="../images/tour/web.webp" aria-label="Zoom into the cosmic web of the Millennium simulation">
+								<source src="../videos/tour/web.mp4" type="video/mp4">
+							</video>
+						</div>
+						<figcaption class="wall-label">
+							<p><cite>The cosmic web</cite> 10,077,696,000 dark matter particles, GADGET-2, 2005. None of this is light. Brighter means more dark matter. The bar gives the scale as the camera closes in on a cluster of galaxies</p>
+							<p>Film: <a href="https://wwwmpa.mpa-garching.mpg.de/galform/virgo/millennium/">Springel et al. (2005)</a>, Virgo Consortium</p>
+						</figcaption>
+					</figure>
+					<div class="container columns">
+						<h2><span class="stop">2</span> <span>Let gravity pull</span></h2>
+						<div class="room-text">
+							<p>Most of the matter in the Universe is dark. It gives off no light and feels little but gravity, which makes it the simplest thing to simulate and the scaffolding for everything else.</p>
+							<p>Simple does not mean cheap. The ten billion particles of the Millennium simulation all pull on one another, which makes fifty billion billion pairs. Volker Springel’s GADGET code avoids counting them all. It treats a distant crowd of particles as a single heavy one, and hands the longest distances to a grid.</p>
+							<p>What comes out is the cosmic web. Matter drains from the voids into threads, and gathers where the threads cross. Galaxies form along them like dew.</p>
+						</div>
+					</div>
+				</section>
+
+				<section class="room" id="gas">
+					<div class="container">
+						<div class="room-head">
+							<h2><span class="stop">3</span> <span>Divide the gas</span></h2>
+							<p>Gas is harder than dark matter. It has pressure, it shocks and it swirls, and a computer can only follow it in pieces. How to cut it up is the choice that sets the codes apart. Here one galaxy is divided four ways, a quarter for each.</p>
+						</div>
+						<div class="quarters">
+							<div class="film">
+								<video controls muted loop playsinline preload="none" width="1080" height="1080" poster="../images/tour/four-ways.webp" aria-label="One turning galaxy, with each quarter divided by a different method">
+									<source src="../videos/tour/four-ways.mp4" type="video/mp4">
+								</video>
+							</div>
+							<section class="quarter">
+								<h3>Smoothed particles</h3>
+								<p>Parcels of gas move freely, and each one is blurred over its neighbors. The circles show how far the blur reaches.</p>
+								<p>GADGET, by <a href="https://ui.adsabs.harvard.edu/abs/2005MNRAS.364.1105S/abstract">Volker Springel</a></p>
+							</section>
+							<section class="quarter">
+								<h3>Adaptive grid</h3>
+								<p>Space is cut into boxes that stay put while the gas flows through. Where more detail is needed, a box splits into smaller ones.</p>
+								<p>RAMSES, by <a href="https://ui.adsabs.harvard.edu/abs/2002A%26A...385..337T/abstract">Romain Teyssier</a></p>
+							</section>
+							<section class="quarter">
+								<h3>Moving mesh</h3>
+								<p>Each point claims the space nearest to it. The points drift with the gas, so the cells bend and change neighbors but never tangle.</p>
+								<p>AREPO, by <a href="https://ui.adsabs.harvard.edu/abs/2010MNRAS.401..791S/abstract">Volker Springel</a></p>
+							</section>
+							<section class="quarter">
+								<h3>Mesh-free</h3>
+								<p>Particles carry the gas, but they push on each other across soft shared borders, as cells would. There is no mesh to build.</p>
+								<p>GIZMO, by <a href="https://ui.adsabs.harvard.edu/abs/2015MNRAS.450...53H/abstract">Philip Hopkins</a></p>
+							</section>
+						</div>
+						<div class="wall-label">
+							<p><cite>One galaxy, four ways</cite> An illustration made for this page from a picture of one simulated galaxy. It shows how each method divides space, and is not output from the four codes</p>
+							<p>Film: Xuejian Shen</p>
+						</div>
+						<div class="pair pair--wide pair--next">
+							<figure>
+								<img src="../images/tour/horizon.webp" width="1950" height="1125" alt="Orange and green bubbles of hot gas strung along a web of thin gray threads on black" loading="lazy" decoding="async">
+								<figcaption class="wall-label">
+									<p><cite>Extreme Horizon</cite> Gas on an adaptive grid, RAMSES, 25,000 cores of the Joliot-Curie supercomputer near Paris, 2020. Gray shows where gas is dense, red where it has been heated, and green where stars have enriched it</p>
+									<p>Image: <a href="https://ui.adsabs.harvard.edu/abs/2020A%26A...643L...8C/abstract">Chabanier et al. (2020)</a>, from the <a href="http://www.galactica-simulations.eu/db/COSMOLOGY/EXTREME_HORIZONS/">Galactica database</a>, <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a>, cropped</p>
+								</figcaption>
+							</figure>
+							<figure>
+								<img src="../images/tour/horizon-grid.webp" width="1200" height="1200" alt="Close view of the rim of one orange bubble. Its edge climbs in square steps, while small green galaxies nearby are drawn smoothly" loading="lazy" decoding="async">
+								<figcaption class="wall-label">
+									<p><cite>The grid shows itself</cite> The edge of the large bubble at the far left of the wide map, seen up close. The steps are the grid’s largest boxes. Around the small galaxies the boxes have split until they are too fine to see</p>
+									<p>Image: from the same map, cropped</p>
+								</figcaption>
+							</figure>
+						</div>
+					</div>
+				</section>
+
+				<section class="room" id="recipes">
+					<div class="container split split--art-first">
+						<figure>
+							<div class="film">
+								<video controls muted loop playsinline preload="none" width="1080" height="1080" poster="../images/tour/cluster.webp" aria-label="A turn around a newborn star cluster in STARFORGE">
+									<source src="../videos/tour/cluster.mp4" type="video/mp4">
+								</video>
+							</div>
+							<figcaption class="wall-label">
+								<p><cite>Birth of a star cluster</cite> A cloud of gas with the mass of 20,000 suns, followed star by star with GIZMO</p>
+								<p>Film: Dávid Guszejnov, Mike Grudić, and the <a href="https://starforge.space/">STARFORGE Project</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, resized</p>
+							</figcaption>
+						</figure>
+						<div class="room-text">
+							<h2><span class="stop">4</span> <span>Teach it what it cannot see</span></h2>
+							<p>In a simulation of whole galaxies, single stars are far too small to appear. One star particle in TNG50 stands for about 85,000 suns’ worth of stars born together. So the code carries recipes for the net effect of what it cannot resolve. They are called subgrid models.</p>
+							<p>The recipes decide how galaxies look. Young stars and supernovae blow gas back out, and black holes heat or push the gas around the largest galaxies. Leave that out, and gas turns into stars far too easily. When the <a href="https://ui.adsabs.harvard.edu/abs/2018MNRAS.480..800H/abstract">FIRE team</a> switched off supernovae in one small galaxy, it made more than 100 times too many stars.</p>
+							<p>They can matter more than the way the gas is divided. When <a href="https://ui.adsabs.harvard.edu/abs/2016ApJ...833..202K/abstract">nine codes ran the same isolated galaxy</a> with shared recipes, the results depended more on the recipes than on the code.</p>
+							<p>Some groups come at the problem from below. STARFORGE follows a single cloud in which stars form one by one, to learn what the recipes ought to say.</p>
+						</div>
+					</div>
+					<div class="container">
+						<figure>
+							<div class="strip"><img src="../images/tour/outflow.webp" width="2032" height="400" alt="Five views of gas around a galaxy. Two dark cavities open on either side of it, grow, and break up" loading="lazy" decoding="async"></div>
+							<figcaption class="wall-label">
+								<p><cite>A black hole clears its surroundings</cite> Gas around one TNG50 galaxy at the start and after 100, 170, 270 and 370 million years. Brighter means more gas</p>
+								<p>Image: Dylan Nelson, <a href="https://www.tng-project.org/media/">TNG Collaboration</a>, cropped</p>
+							</figcaption>
+						</figure>
+					</div>
+				</section>
+
+				<section class="room" id="scale">
+					<div class="container">
+						<div class="room-head">
+							<h2><span class="stop">5</span> <span>Choose a box or a zoom</span></h2>
+							<p>A big box holds thousands of galaxies and shows what is typical. A zoom spends the whole budget on one galaxy and shows how it works. To make one, run the box cheaply, pick a galaxy, trace its matter back to the beginning, and fill that patch with far finer particles.</p>
+						</div>
+						<div class="pair pair--wide">
+							<figure>
+								<img src="../images/tour/three-boxes.webp" width="1920" height="1080" alt="Three square maps of dark matter of growing size, labeled TNG50, TNG100 and TNG300" loading="lazy" decoding="async">
+								<figcaption class="wall-label">
+									<p><cite>Three boxes</cite> Dark matter in cubes about 50, 100 and 300 megaparsecs wide. The smallest has the finest detail and still holds about 20,000 galaxies. One megaparsec is 3.26 million light-years</p>
+									<p>Image: Annalisa Pillepich and Dylan Nelson, <a href="https://www.tng-project.org/media/">TNG Collaboration</a></p>
+								</figcaption>
+							</figure>
+							<figure>
+								<div class="film">
+									<video controls muted loop playsinline preload="none" width="900" height="900" poster="../images/tour/plunge.webp" aria-label="Zoom from the cosmic web down to the disk of gas around a black hole">
+										<source src="../videos/tour/plunge.mp4" type="video/mp4">
+									</video>
+								</div>
+								<figcaption class="wall-label">
+									<p><cite>The plunge</cite> A single run with GIZMO, 2024, from the cosmic web down to the disk that feeds a black hole. The scale bar shrinks a hundred million times. The dark center is where the simulation stops, about 80 times farther from the black hole than the Earth is from the Sun</p>
+									<p>Film: made for this page from nine pictures in <a href="https://ui.adsabs.harvard.edu/abs/2024OJAp....7E..18H/abstract">Hopkins et al. (2024)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, recolored to join them</p>
+								</figcaption>
+							</figure>
+						</div>
+					</div>
+				</section>
+
+				<section class="room room--flush" id="machine">
+					<figure class="span">
+						<img src="../images/tour/frontier.webp" srcset="../images/tour/frontier-1000.webp 1000w, ../images/tour/frontier.webp 2000w" sizes="100vw" width="2000" height="1000" alt="Long rows of black cabinets with blue and red cooling pipes in the Frontier computer hall" loading="lazy" decoding="async">
+						<figcaption class="wall-label">
+							<p><cite>Frontier</cite> The supercomputer at Oak Ridge National Laboratory in Tennessee that ran Frontier-E and Lumina</p>
+							<p>Photograph: <a href="https://www.flickr.com/photos/olcf/52117623798/">OLCF at ORNL</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped</p>
+						</figcaption>
+					</figure>
+					<div class="container columns">
+						<h2><span class="stop">6</span> <span>Hand it to the machine</span></h2>
+						<div class="room-text">
+							<p>Then it runs, for anything from a week to many months. Space is shared out among thousands of processors, and time moves in uneven steps. Gas in a crowded place needs steps far shorter than gas in a void.</p>
+							<p>MillenniumTNG kept 122,880 cores busy for 57 days and needed 180 terabytes of memory to hold its universe. Frontier-E took nearly all of Frontier for just over a week, and wrote more than 100 petabytes of data along the way.</p>
+						</div>
+					</div>
+					<div class="container runs">
+						<table>
+							<caption>Six runs from 2005 to 2026. Widths are what each box would measure today. A core hour in 2005 bought far less computing than one does now, and a node hour on Frontier covers 64 cores and four graphics processors.</caption>
+							<thead><tr><th scope="col">Simulation</th><th scope="col">Year</th><th scope="col">Particles and cells</th><th scope="col">Width</th><th scope="col">Computer</th><th scope="col">Core hours</th></tr></thead>
+							<tbody>
+								<tr><th scope="row">Millennium</th><td data-name="Year">2005</td><td data-name="Particles and cells">10 billion</td><td data-name="Width">685 Mpc</td><td data-name="Computer">IBM p690, Garching</td><td data-name="Core hours">0.35 million</td></tr>
+								<tr><th scope="row">Illustris</th><td data-name="Year">2014</td><td data-name="Particles and cells">12 billion</td><td data-name="Width">107 Mpc</td><td data-name="Computer">CURIE and SuperMUC</td><td data-name="Core hours">19 million</td></tr>
+								<tr><th scope="row">TNG50</th><td data-name="Year">2019</td><td data-name="Particles and cells">20 billion</td><td data-name="Width">52 Mpc</td><td data-name="Computer">Hazel Hen, Stuttgart</td><td data-name="Core hours">130 million</td></tr>
+								<tr><th scope="row">MillenniumTNG</th><td data-name="Year">2023</td><td data-name="Particles and cells">161 billion</td><td data-name="Width">738 Mpc</td><td data-name="Computer">SuperMUC-NG, Garching</td><td data-name="Core hours">170 million</td></tr>
+								<tr><th scope="row">Frontier-E</th><td data-name="Year">2025</td><td data-name="Particles and cells">4 trillion</td><td data-name="Width">4,656 Mpc</td><td data-name="Computer">Frontier, Oak Ridge</td><td data-name="Core hours">1.7 million node hours</td></tr>
+								<tr><th scope="row">Lumina</th><td data-name="Year">2026</td><td data-name="Particles and cells">432 billion</td><td data-name="Width">500 Mpc</td><td data-name="Computer">Frontier, Oak Ridge</td><td data-name="Core hours">Not published</td></tr>
+							</tbody>
+						</table>
+					</div>
+				</section>
+
+				<section class="room" id="light">
+					<div class="container split">
+						<div class="room-text">
+							<h2><span class="stop">7</span> <span>Turn matter into light</span></h2>
+							<p>A finished run is a list of positions, masses and temperatures. To see it as a telescope would, each star particle is given the light of stars of its age. A second program then follows that light as dust scatters and absorbs it on the way to a camera.</p>
+							<p>The brown lanes in these galaxies are dust, and the blue patches are young stars. Nobody painted them. They sit where the simulation put them.</p>
+						</div>
+						<figure>
+							<div class="film">
+								<video controls muted loop playsinline preload="none" width="1080" height="1080" poster="../images/tour/starlight.webp" aria-label="Two simulated galaxies collide and settle into one spiral">
+									<source src="../videos/tour/starlight.mp4" type="video/mp4">
+								</video>
+							</div>
+							<figcaption class="wall-label">
+								<p><cite>A collision in starlight</cite> Two galaxies merge and settle into one spiral, about a billion and a half years in 24 seconds. Smoothed particles, SWIFT code, 2026</p>
+								<p>Film: Filip Huško and James Trayford, <a href="https://colibre.strw.leidenuniv.nl/videos.html">the COLIBRE Team (Schaye et al. 2026)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped and shortened</p>
+							</figcaption>
+						</figure>
+					</div>
+					<figure class="span wall">
+						<img src="../images/tour/galaxy-wall.webp" srcset="../images/tour/galaxy-wall-1000.webp 1000w, ../images/tour/galaxy-wall.webp 2000w" sizes="100vw" width="2000" height="888" alt="A grid of hundreds of simulated galaxies, some round, some spiral, some seen edge-on" loading="lazy" decoding="async">
+						<figcaption class="wall-label">
+							<p><cite>A wall of galaxies</cite> A few hundred of the galaxies in TNG50 as they would look today, with dust included</p>
+							<p>Image: Dylan Nelson and Vicente Rodriguez-Gomez, <a href="https://www.tng-project.org/media/">TNG Collaboration</a>, cropped</p>
+						</figcaption>
+					</figure>
+				</section>
+
+				<section class="room" id="sky">
+					<div class="container split split--art-first">
+						<figure>
+							<p class="compare-names"><span>Hubble</span> <span>Illustris</span></p>
+							<div class="compare" data-label="Move the line between the real sky and the simulated sky">
+								<img src="../images/tour/sky-illustris.webp" width="954" height="954" alt="Simulated deep field full of small galaxies on black" loading="lazy" decoding="async">
+								<img class="compare-top" src="../images/tour/sky-hubble.webp" width="954" height="954" alt="Real deep field from the Hubble Space Telescope, full of small galaxies on black" loading="lazy" decoding="async">
+							</div>
+							<figcaption class="wall-label">
+								<p><cite>Two skies</cite> The Hubble eXtreme Deep Field, and a field of the same kind made from Illustris</p>
+								<p>Images: NASA, ESA, STScI, Illingworth et al. (2013), and the <a href="https://www.illustris-project.org/media/">Illustris Collaboration</a></p>
+							</figcaption>
+						</figure>
+						<div class="room-text">
+							<h2><span class="stop">8</span> <span>Hold it up to the sky</span></h2>
+							<p>Drag the line across. One side is a photograph of the real Universe, and the other came out of a computer. They are different patches of sky, so compare their character and don’t look for the same galaxy twice.</p>
+							<p>The Illustris team found the two strikingly similar in number, color, size and shape. The mismatches taught them more. Small galaxies in Illustris had stars two to three times too old, a sign that they had formed too early.</p>
+							<p>That is how the field moves forward. A model is tuned on a short list of facts, tested on everything else, and rebuilt where it fails.</p>
+						</div>
+					</div>
+				</section>
+
+				<section class="room" id="next">
+					<div class="container">
+						<div class="room-head">
+							<h2>Where the field stands</h2>
+							<p>Every simulation strikes a bargain. A wide box catches rare giants and gives a fair average. Fine detail shows how each galaxy works. No computer can yet afford both, so one corner of this chart is empty.</p>
+						</div>
+						<figure class="field">
+							<ul class="keys">
+								<li><span class="key"></span>Runs to the present day</li>
+								<li><span class="key key--early"></span>Stops while the Universe is young</li>
+								<li><span class="key key--ours"></span>THESAN and Lumina, which I work on</li>
+							</ul>
+							<div class="chart" tabindex="0" role="group" aria-label="Chart of simulated boxes">
+								<svg viewBox="0 0 1100 640" role="img" aria-label="Chart of sixteen simulated boxes by width and by the mass of one parcel of gas. Wider boxes tend to have heavier parcels. The corner that is both wide and finely detailed is empty.">
+									<g class="grid">
+										<path d="M100 92H1080"/>
+										<path d="M100 196H1080"/>
+										<path d="M100 300H1080"/>
+										<path d="M100 404H1080"/>
+										<path d="M100 508H1080"/>
+										<path d="M100 40V560"/>
+										<path d="M427 40V560"/>
+										<path d="M753 40V560"/>
+										<path d="M1080 40V560"/>
+									</g>
+									<g class="ticks">
+										<text x="88" y="97" text-anchor="end">100,000</text>
+										<text x="88" y="201" text-anchor="end">1 million</text>
+										<text x="88" y="305" text-anchor="end">10 million</text>
+										<text x="88" y="409" text-anchor="end">100 million</text>
+										<text x="88" y="513" text-anchor="end">1 billion</text>
+										<text x="100" y="586" text-anchor="middle">10</text>
+										<text x="427" y="586" text-anchor="middle">100</text>
+										<text x="753" y="586" text-anchor="middle">1,000</text>
+										<text x="1100" y="586" text-anchor="end">10,000</text>
+									</g>
+									<text class="axis" x="0" y="18">Mass of one parcel of gas, in suns. Finer detail is higher up</text>
+									<text class="axis" x="1080" y="622" text-anchor="end">Width of the box, in megaparsecs</text>
+									<text class="corner" x="1064" y="82" text-anchor="end">No one has reached this corner yet</text>
+									<g class="points">
+										<g><circle cx="212.5" cy="71.1" r="6"/><text x="226" y="76" text-anchor="start">FIREbox</text></g>
+										<g><circle cx="230.0" cy="129.6" r="6"/><text x="243" y="135" text-anchor="start">COLIBRE</text></g>
+										<g><circle cx="333.1" cy="84.7" r="6"/><text x="346" y="90" text-anchor="start">TNG50</text></g>
+										<g><circle cx="426.7" cy="222.8" r="6"/><text x="414" y="228" text-anchor="end">EAGLE</text></g>
+										<g><circle cx="481.3" cy="327.0" r="6"/><text x="468" y="332" text-anchor="end">SIMBA</text></g>
+										<g><circle cx="525.0" cy="223.5" r="6"/><text x="525" y="211" text-anchor="middle">COLIBRE</text></g>
+										<g><circle cx="583.8" cy="304.3" r="6"/><text x="571" y="309" text-anchor="end">TNG300</text></g>
+										<g><circle cx="611.9" cy="224.3" r="6"/><text x="612" y="211" text-anchor="middle">ASTRID</text></g>
+										<g><circle cx="623.3" cy="317.4" r="6"/><text x="636" y="322" text-anchor="start">COLIBRE</text></g>
+										<g class="early"><circle cx="674.6" cy="251.1" r="6"/><text x="688" y="256" text-anchor="start">BlueTides</text></g>
+										<g><circle cx="710.2" cy="351.1" r="6"/><text x="723" y="356" text-anchor="start">MillenniumTNG</text></g>
+										<g><circle cx="753.3" cy="417.2" r="6"/><text x="766" y="422" text-anchor="start">FLAMINGO</text></g>
+										<g><circle cx="899.4" cy="511.1" r="6"/><text x="912" y="516" text-anchor="start">FLAMINGO</text></g>
+										<g><circle cx="971.6" cy="455.5" r="6"/><text x="985" y="461" text-anchor="start">Frontier-E</text></g>
+										<g class="ours early"><circle cx="420.1" cy="171.4" r="8"/><text x="405" y="176" text-anchor="end">THESAN</text></g>
+										<g class="ours early"><circle cx="655.0" cy="253.9" r="8"/><text x="655" y="282" text-anchor="middle">Lumina</text></g>
+									</g>
+								</svg>
+							</div>
+							<figcaption class="wall-label">
+								<p><cite>Sixteen boxes</cite> A selection of simulations with gas, from 2015 to 2026. Grid codes such as RAMSES are missing because they fix the size of a cell and not its mass</p>
+								<p>Chart: drawn for this page from the papers in the table below</p>
+							</figcaption>
+							<details class="runs">
+								<summary>See the numbers behind the chart</summary>
+								<table>
+									<thead><tr><th scope="col">Simulation</th><th scope="col">Year</th><th scope="col">Width</th><th scope="col">One parcel of gas</th><th scope="col">Runs until</th></tr></thead>
+									<tbody>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2023MNRAS.522.3831F/abstract">FIREbox</a></th><td data-name="Year">2023</td><td data-name="Width">22 Mpc</td><td data-name="One parcel of gas">63,000 suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag375S/abstract">COLIBRE, smallest</a></th><td data-name="Year">2026</td><td data-name="Width">25 Mpc</td><td data-name="One parcel of gas">230,000 suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2019MNRAS.490.3196P/abstract">TNG50</a></th><td data-name="Year">2019</td><td data-name="Width">52 Mpc</td><td data-name="One parcel of gas">85,000 suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.511.4005K/abstract">THESAN</a></th><td data-name="Year">2022</td><td data-name="Width">96 Mpc</td><td data-name="One parcel of gas">580,000 suns</td><td data-name="Runs until">1 billion years</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2015MNRAS.446..521S/abstract">EAGLE</a></th><td data-name="Year">2015</td><td data-name="Width">100 Mpc</td><td data-name="One parcel of gas">1.8 million suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2019MNRAS.486.2827D/abstract">SIMBA</a></th><td data-name="Year">2019</td><td data-name="Width">147 Mpc</td><td data-name="One parcel of gas">18 million suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag375S/abstract">COLIBRE, middle</a></th><td data-name="Year">2026</td><td data-name="Width">200 Mpc</td><td data-name="One parcel of gas">1.8 million suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2019MNRAS.490.3196P/abstract">TNG300</a></th><td data-name="Year">2018</td><td data-name="Width">303 Mpc</td><td data-name="One parcel of gas">11 million suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.512.3703B/abstract">ASTRID</a></th><td data-name="Year">2022</td><td data-name="Width">369 Mpc</td><td data-name="One parcel of gas">1.9 million suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag375S/abstract">COLIBRE, widest</a></th><td data-name="Year">2026</td><td data-name="Width">400 Mpc</td><td data-name="One parcel of gas">15 million suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.552g1469Z/abstract">Lumina</a></th><td data-name="Year">2026</td><td data-name="Width">500 Mpc</td><td data-name="One parcel of gas">3.6 million suns</td><td data-name="Runs until">2.1 billion years</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2016MNRAS.455.2778F/abstract">BlueTides</a></th><td data-name="Year">2016</td><td data-name="Width">574 Mpc</td><td data-name="One parcel of gas">3.4 million suns</td><td data-name="Runs until">0.6 billion years</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2023MNRAS.524.2539P/abstract">MillenniumTNG</a></th><td data-name="Year">2023</td><td data-name="Width">738 Mpc</td><td data-name="One parcel of gas">31 million suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2023MNRAS.526.4978S/abstract">FLAMINGO, finer</a></th><td data-name="Year">2023</td><td data-name="Width">1,000 Mpc</td><td data-name="One parcel of gas">130 million suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2023MNRAS.526.4978S/abstract">FLAMINGO, wider</a></th><td data-name="Year">2023</td><td data-name="Width">2,800 Mpc</td><td data-name="One parcel of gas">1.1 billion suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2025hpcn.conf...25F/abstract">Frontier-E</a></th><td data-name="Year">2025</td><td data-name="Width">4,656 Mpc</td><td data-name="One parcel of gas">310 million suns</td><td data-name="Runs until">Today</td></tr>
+									</tbody>
+								</table>
+								<p>Times are counted from the Big Bang. ASTRID first stopped early and <a href="https://ui.adsabs.harvard.edu/abs/2025ApJ...991L..19C/abstract">has since been continued</a> to the present day.</p>
+							</details>
+						</figure>
+					</div>
+					<div class="container columns">
+						<h2>Two ways past the bargain</h2>
+						<div class="room-text">
+							<p>One way is to stop early. The first galaxies and black holes lit up and changed the gas between them, and to follow that, light has to travel through the simulation while it runs. <a href="https://ui.adsabs.harvard.edu/abs/2018MNRAS.479..994R/abstract">SPHINX</a> does this with RAMSES in small boxes with fine detail. <a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.516.3389L/abstract">Cosmic Dawn III</a> fills a box about as wide as THESAN’s. Lumina gives up some detail for a volume about 144 times that of THESAN.</p>
+							<p>The other way is to zoom, which is why <a href="https://ui.adsabs.harvard.edu/abs/2018MNRAS.480..800H/abstract">FIRE</a>, <a href="https://ui.adsabs.harvard.edu/abs/2021MNRAS.503.5826A/abstract">VINTERGATAN</a> and <a href="https://ui.adsabs.harvard.edu/abs/2025OJAp....8E.153K/abstract">THESAN-ZOOM</a> are not on the chart. They give up the full box for a few chosen galaxies. The finest THESAN-ZOOM run has parcels of 142 suns, and <a href="https://ui.adsabs.harvard.edu/abs/2019MNRAS.490.4447W/abstract">one set of FIRE dwarf galaxies</a> gets down to 30.</p>
+							<p>The early galaxies that these runs describe are now being seen by the James Webb Space Telescope. <a href="research3.html">Read more about that research</a></p>
+						</div>
+					</div>
+				</section>
+			</div>
+
+				<section class="wrapper style1 reading">
+					<div class="container">
+						<h2>Further reading</h2>
+						<ul>
+							<li><a href="https://ui.adsabs.harvard.edu/abs/2020NatRP...2...42V/abstract">Cosmological simulations of galaxy formation</a>, a review by Vogelsberger, Marinacci, Torrey and Puchwein (2020)</li>
+							<li><a href="https://ui.adsabs.harvard.edu/abs/2005Natur.435..629S/abstract">The Millennium simulation</a>, Springel et al. (2005)</li>
+							<li><a href="https://ui.adsabs.harvard.edu/abs/2005MNRAS.364.1105S/abstract">GADGET-2</a>, Springel (2005)</li>
+							<li><a href="https://ui.adsabs.harvard.edu/abs/2002A%26A...385..337T/abstract">RAMSES</a>, Teyssier (2002)</li>
+							<li><a href="https://ui.adsabs.harvard.edu/abs/2010MNRAS.401..791S/abstract">AREPO</a>, Springel (2010)</li>
+							<li><a href="https://ui.adsabs.harvard.edu/abs/2015MNRAS.450...53H/abstract">GIZMO</a>, Hopkins (2015)</li>
+							<li><a href="https://ui.adsabs.harvard.edu/abs/2014Natur.509..177V/abstract">Illustris</a>, Vogelsberger et al. (2014)</li>
+							<li><a href="https://ui.adsabs.harvard.edu/abs/2018MNRAS.480..800H/abstract">FIRE-2</a>, Hopkins et al. (2018)</li>
+							<li><a href="https://ui.adsabs.harvard.edu/abs/2019MNRAS.490.3196P/abstract">TNG50</a>, Pillepich et al. (2019)</li>
+							<li><a href="https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.2199G/abstract">STARFORGE</a>, Grudić et al. (2021)</li>
+							<li><a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.511.4005K/abstract">THESAN</a>, Kannan et al. (2022)</li>
+							<li><a href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.552g1469Z/abstract">Lumina</a>, Zier et al. (2026)</li>
+						</ul>
+					</div>
+				</section>
+
+			</main>
+
+			<!-- Footer -->
+				<div id="footer" role="contentinfo">
+					<div class="container">
+						<div class="row">
+							<section class="col-2 col-6-narrower col-12-mobilep">
+								<h3>Social Media</h3>
+								<ul class="icons social-icons">
+									<li><a href="https://github.com/XuejianShen" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+									<li><a href="https://bitbucket.org/ShenXuejian/" class="icon brands fa-bitbucket"><span class="label">Bitbucket</span></a></li>
+									<li><a href="https://www.linkedin.com/in/xuejianshen/" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://www.facebook.com/profile.php?id=100024860763176" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
+								</ul>
+								</section>
+							<section class="col-5 col-6-narrower col-12-mobilep">
+								<h3>Research Pages</h3>
+								<ul class="links">
+									<li><a href="https://scholar.google.com/citations?user=eYZzfMQAAAAJ&hl=en">My Google Scholar Page</a></li>
+									<li><a href="https://scixplorer.org/public-libraries/2hvI1lT2Txm315CD1U2fUg">My SciX publication list</a></li>
+									<li><a href="https://orcid.org/0000-0002-6196-823X">ORCID</a></li>
+								</ul>
+							</section>
+							<section class="col-5 col-6-narrower col-12-mobilep">
+								<h3>Get In Touch</h3>
+								<p> Email: <a href="mailto:xuejianshen@fas.harvard.edu">xuejianshen@fas.harvard.edu</a> <br/> Email: <a href="mailto:jacob.shen@cfa.harvard.edu">jacob.shen@cfa.harvard.edu</a> </p>
+							</section>
+						</div>
+					</div>
+
+					
+					<!-- Copyright -->
+					<div class="copyright">
+							<ul class="menu">
+								<li>&copy; Shen Xuejian 2022-2026. All rights reserved</li><li><a href="credits.html">Credits</a></li>
+							</ul>
+						</div>
+
+				</div>
+
+		</div>
+
+		<!-- Scripts -->
+			<script src="../assets/js/jquery.min.js"></script>
+			<script src="../assets/js/jquery.dropotron.min.js"></script>
+			<script src="../assets/js/browser.min.js"></script>
+			<script src="../assets/js/breakpoints.min.js"></script>
+			<script src="../assets/js/util.js"></script>
+		<script src="../assets/js/main.js"></script>
+		<script src="../assets/js/tour.js"></script>
+
+	</body>
+</html>

@@ -1,0 +1,225 @@
+/* A tour of cosmological simulations. The rooms stay dark in both themes, and every work has a wall label. */
+.simulations .tour {
+	--paper: #040815;
+	--ink: #fffaf3;
+	--note: #c9d0dc;
+	--detail: var(--gold);
+	--line: #fff3;
+	--room: clamp(72px, 9vw, 160px);
+	background: var(--paper);
+	color: var(--note);
+	font-size: clamp(16px, 1.25vw, 19px);
+	line-height: 1.68;
+	overflow: clip;
+}
+.simulations .tour figure, .simulations .tour p, .simulations .tour ol, .simulations .tour dl, .simulations .tour dd { margin: 0; }
+.simulations .tour p + p { margin-top: 1em; }
+.simulations .tour a { color: var(--gold); text-decoration: underline; text-underline-offset: 4px; }
+.simulations .tour a:hover { color: #fff; }
+.simulations .tour img, .simulations .tour video { display: block; width: 100%; height: auto; }
+.simulations .tour :focus-visible { outline-color: var(--gold); }
+.simulations .tour .research-switch a { text-decoration: none; }
+.simulations .tour .research-switch a:not(.is-active, :hover) { color: #f0f0f6; }
+
+/* Entrance: one galaxy forms beside the question. */
+.simulations .entrance {
+	position: relative;
+	isolation: isolate;
+	display: flex;
+	flex-direction: column;
+	min-height: max(600px, 100svh - var(--bar));
+	padding: clamp(28px, 4vw, 60px) 0 clamp(28px, 3.4vw, 52px);
+}
+.entrance .film { position: absolute; inset: 0 0 0 auto; width: 84%; z-index: -1; }
+.entrance .film:after {
+	content: ""; position: absolute; inset: 0; pointer-events: none;
+	background: linear-gradient(90deg, #040815 2%, #040815c4 24%, #04081500 58%), linear-gradient(0deg, #040815 1%, #04081500 22%);
+}
+.simulations .tour .entrance video { height: 100%; object-fit: cover; }
+.entrance .container { flex: 1; display: flex; flex-direction: column; }
+.entrance-text { margin-block: auto; max-width: 35em; padding-block: 24px 40px; }
+.entrance-text p { max-width: min(35em, 40vw); }
+.inner #main-content .entrance h1 { font-size: var(--display); line-height: 1.07; max-width: 9.4em; margin-bottom: .5em; }
+.entrance-foot { display: flex; align-items: end; justify-content: space-between; gap: 32px; }
+.entrance .film-toggle { z-index: 2; }
+
+/* The route is a real sequence, so the stops are numbered. */
+.route { border-top: 1px solid var(--line); padding-block: clamp(26px, 2.6vw, 42px); }
+.route-note { color: var(--ink); max-width: 44em; margin-bottom: 1.6em !important; }
+.simulations .route ol { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px clamp(20px, 3vw, 48px); counter-reset: stop; }
+.simulations .route li { counter-increment: stop; padding: 0; }
+.simulations .tour .route a { display: flex; gap: .8em; align-items: baseline; min-height: 44px; padding-block: 8px; text-decoration: none; color: var(--ink); }
+.route a:before { content: counter(stop); font: 400 1.3em/1 var(--serif); color: var(--gold); min-width: .7em; }
+.simulations .tour .route a:hover { color: var(--gold); }
+
+/* Rooms */
+.room { padding-block: var(--room); border-top: 1px solid var(--line); }
+.room--flush { padding-top: 0; }
+.simulations #main-content .room h2 { display: flex; gap: .55em; font-size: clamp(34px, 4vw, 64px); line-height: 1.08; margin-bottom: .7em; }
+.room .stop { color: var(--gold); flex: none; }
+.room-text { max-width: 35em; }
+.room-head { max-width: 47em; margin-bottom: clamp(32px, 4vw, 64px); }
+.room-head > p { max-width: 38em; }
+.split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 5.5vw, 96px); align-items: center; }
+.split--art-first { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+.split + .split, .room .container + .container { margin-top: var(--room); }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(20px, 3vw, 52px); align-items: start; }
+.pair--wide { grid-template-columns: minmax(0, 16fr) minmax(0, 9fr); }
+.pair--next { margin-top: clamp(48px, 7vw, 104px); }
+.span { position: relative; }
+.room--flush { border-top: 0; }
+.wall { margin-top: var(--room) !important; }
+#light { padding-bottom: calc(var(--room) * 1.2); }
+.strip { overflow-x: auto; }
+.simulations .tour .span :is(img, video) { height: clamp(300px, 78vh, 900px); object-fit: cover; }
+.span + .container { margin-top: clamp(76px, 8vw, 136px); }
+#gravity video { object-position: 50% 0; }
+#machine img { filter: brightness(.88); }
+.columns { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(24px, 5.5vw, 96px); }
+
+/* Wall labels: the card beside each work. Its medium is the computation. */
+.wall-label {
+	display: block;
+	box-sizing: border-box;
+	width: fit-content;
+	max-width: 31em;
+	margin-top: 16px;
+	padding: 1.05em 1.3em 1.1em;
+	background: #f9f8f4;
+	color: #454e60;
+	font-size: 14px;
+	line-height: 1.5;
+	text-align: left;
+}
+.wall-label cite { display: block; font: 400 1.35em/1.25 var(--serif); font-style: normal; color: #161e2b; margin-bottom: .32em; }
+.simulations .tour .wall-label p + p { margin-top: .4em; }
+.simulations .tour .wall-label a { color: #774613; text-underline-offset: 2px; }
+.simulations .tour .wall-label a:hover { color: #161e2b; }
+.simulations .tour .wall-label :focus-visible { outline-color: #774613; }
+.span .wall-label { position: absolute; right: 7vw; bottom: 0; transform: translateY(50%); max-width: 27em; margin: 0; }
+
+/* Films */
+.film { position: relative; background: #000; }
+.film-toggle {
+	position: absolute; right: 14px; bottom: 14px;
+	display: grid; place-items: center; width: 46px; height: 46px; min-width: 0; padding: 0;
+	color: #fff; background: #040815a6; border: 1px solid #fff9; border-radius: 50%;
+	transition: color .25s, border-color .25s;
+}
+.film-toggle:hover { color: var(--gold); border-color: var(--gold); background: #040815; }
+.film-toggle svg { width: 19px; fill: none; stroke: currentColor; stroke-width: 2.3; }
+.film-toggle.is-waiting { width: 58px; height: 58px; }
+.film-toggle.is-waiting svg { fill: currentColor; stroke: none; width: 23px; }
+
+/* Four ways to divide gas: each explanation sits beside its own quarter of the picture. */
+.quarters { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.15fr) minmax(0, 1fr); gap: 0 clamp(20px, 2.6vw, 44px); }
+.quarters .film { grid-area: 1 / 2 / 3 / 3; align-self: start; }
+.quarter { padding-top: .7em; border-top: 1px solid var(--gold); }
+.quarter:nth-of-type(1) { grid-area: 1 / 1; }
+.quarter:nth-of-type(2) { grid-area: 1 / 3; }
+.quarter:nth-of-type(3) { grid-area: 2 / 1; }
+.quarter:nth-of-type(4) { grid-area: 2 / 3; }
+.simulations #main-content .quarter h3 { font: 400 clamp(21px, 1.8vw, 29px)/1.2 var(--serif); color: var(--ink); margin-bottom: .45em; }
+.quarter p { font-size: .9em; line-height: 1.58; }
+.quarters + .wall-label { margin-inline: auto; margin-top: 28px; }
+
+/* The machines, as a plain table */
+.runs { overflow-x: auto; }
+.runs table { width: 100%; border-collapse: collapse; font-size: .92em; line-height: 1.45; margin: 0; }
+.runs caption { text-align: left; color: var(--ink); padding-bottom: 1em; font-size: 1.05em; }
+.runs :is(th, td) { text-align: left; vertical-align: top; padding: .95em 1.4em .95em 0; border-top: 1px solid var(--line); font-weight: 400; }
+.runs thead th { color: var(--gold); border-top: 0; padding-bottom: .6em; }
+.runs tbody th { font: 400 1.3em/1.2 var(--serif); color: var(--ink); white-space: nowrap; }
+.runs .num { white-space: nowrap; }
+
+/* One frame, two skies */
+.compare { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; position: relative; }
+.compare.is-ready { display: block; --split: 50%; overflow: hidden; }
+.compare.is-ready .compare-top { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--split)) 0 0); }
+.compare.is-ready:after {
+	content: ""; position: absolute; inset-block: 0; left: var(--split); width: 2px; margin-left: -1px;
+	background: var(--gold); pointer-events: none;
+}
+.compare-slider {
+	position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; padding: 0;
+	appearance: none; -webkit-appearance: none; background: none; cursor: ew-resize; touch-action: pan-y;
+}
+.compare-slider::-webkit-slider-runnable-track { height: 100%; background: none; }
+.compare-slider::-webkit-slider-thumb {
+	-webkit-appearance: none; width: 48px; height: 48px; margin-top: calc(50% - 24px);
+	border: 2px solid var(--gold); border-radius: 50%; background: #040815b8;
+}
+.compare-slider::-moz-range-track { height: 100%; background: none; }
+.compare-slider::-moz-range-thumb { width: 44px; height: 44px; border: 2px solid var(--gold); border-radius: 50%; background: #040815b8; }
+.simulations .tour .compare-slider:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.compare-names { display: flex; justify-content: space-between; gap: 1em; margin-bottom: 10px; color: var(--ink); }
+
+/* The field on one chart: gold for THESAN and Lumina, hollow for runs that stop early. The table below it holds the same numbers. */
+.simulations .keys { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 32px; margin: 0 0 1.6em; padding: 0; color: var(--ink); font-size: .92em; }
+.simulations .keys li { display: flex; align-items: center; gap: .7em; padding: 0; }
+.key { box-sizing: border-box; width: 13px; height: 13px; border-radius: 50%; background: #8c9ab0; flex: none; }
+.key--early { background: none; border: 2.5px solid #8c9ab0; }
+.key--ours { background: none; border: 3px solid var(--gold); }
+.chart { overflow-x: auto; }
+.chart svg { display: block; width: 100%; min-width: 860px; height: auto; font-family: inherit; }
+.chart .grid path { stroke: #ffffff1f; fill: none; }
+.chart text { fill: var(--note); font-size: 15px; }
+.chart .axis { fill: var(--ink); }
+.chart .corner { font: 400 21px var(--serif); fill: var(--ink); }
+.chart circle { fill: #8c9ab0; stroke: var(--paper); stroke-width: 2; }
+.chart .early circle { fill: var(--paper); stroke: #8c9ab0; stroke-width: 2.5; }
+.chart .ours circle { fill: var(--gold); }
+.chart .ours.early circle { fill: var(--paper); stroke: var(--gold); stroke-width: 3; }
+.chart .ours text { fill: var(--ink); font-weight: 600; }
+.field details { margin-top: 32px; }
+.field summary { width: fit-content; min-height: 44px; display: list-item; padding-block: 10px; color: var(--gold); cursor: pointer; }
+.field summary:hover { color: #fff; }
+.field details > p { margin-top: 1.2em; font-size: .92em; }
+.field tbody th { white-space: normal; }
+
+/* Reading list, back on the site's paper */
+.simulations .reading h2 { margin-bottom: .6em; }
+.simulations .reading .container { max-width: 1090px; }
+.simulations .reading ul { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: clamp(28px, 5vw, 80px); }
+.simulations .reading li { break-inside: avoid; padding: .85em 0; border-top: 1px solid var(--line); line-height: 1.5; color: var(--note); }
+.simulations .reading a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 1100px) {
+	.quarters { grid-template-columns: 1fr 1fr; gap: 28px clamp(20px, 4vw, 40px); }
+	.quarters .film { grid-area: 1 / 1 / 2 / 3; }
+	.quarter:nth-of-type(1) { grid-area: 2 / 1; }
+	.quarter:nth-of-type(2) { grid-area: 2 / 2; }
+	.quarter:nth-of-type(3) { grid-area: 3 / 1; }
+	.quarter:nth-of-type(4) { grid-area: 3 / 2; }
+}
+@media (max-width: 840px) {
+	.route-note { color: var(--ink); max-width: 44em; margin-bottom: 1.6em !important; }
+.simulations .route ol { grid-template-columns: 1fr 1fr; }
+	.split, .split--art-first, .columns { grid-template-columns: 100%; }
+	.split:not(.split--art-first) > figure { order: 2; }
+	.entrance .film { width: 100%; }
+}
+@media (max-width: 736px) {
+	.simulations .tour { font-size: 16px; }
+	.simulations .entrance { min-height: 0; padding-top: 18px; }
+	.entrance .film { position: relative; inset: auto; width: 100%; order: -1; aspect-ratio: 4 / 3; }
+	.entrance .film:after { background: linear-gradient(0deg, #040815 0, #04081500 30%); }
+	.entrance-text { padding-block: 0 26px; }
+	.entrance-text p { max-width: none; }
+	.entrance-foot { flex-direction: column; align-items: start; }
+	.pair, .pair--wide { grid-template-columns: 100%; gap: 44px; }
+	.simulations .tour .strip img { width: 860px; max-width: none; }
+	.span + .container { margin-top: 40px; }
+	.span .wall-label { position: static; transform: none; margin: 16px 6vw 0; }
+	.simulations .tour .span :is(img, video) { height: 62vw; }
+	.simulations .reading ul { columns: 1; }
+	.runs table, .runs caption, .runs tbody, .runs tr, .runs td, .runs tbody th { display: block; }
+	.runs thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+	.runs tr { border-top: 1px solid var(--line); padding-block: 1em; }
+	.runs :is(tbody th, td) { border: 0; padding: .15em 0; }
+	.runs td:before { content: attr(data-name) " "; color: var(--gold); }
+}
+@media (max-width: 480px) {
+	.simulations .route ol, .quarters { grid-template-columns: 100%; }
+	.quarters .film, .quarter:nth-of-type(n) { grid-area: auto; }
+}

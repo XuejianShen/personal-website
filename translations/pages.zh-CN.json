@@ -563,7 +563,7 @@
   "10,077,696,000 dark matter particles, GADGET-2, 2005. None of this is light. Brighter means more dark matter. The bar gives the scale as the camera closes in on a cluster of galaxies": "10,077,696,000 个暗物质粒子，GADGET-2，2005 年。画面显示的不是光，越亮的地方暗物质越多。镜头向一个星系团推进时，标尺给出当前的尺度",
   "Film:": "影片：",
   "Springel et al. (2005)": "Springel 等（2005）",
-  ", Virgo Consortium": "，Virgo 联盟",
+  ", Virgo Consortium, shortened, sped up and cropped": "，Virgo 联盟，经截短、加速和裁剪",
   "Most of the matter in the Universe is dark. It gives off no light and feels little but gravity, which makes it the simplest thing to simulate and the scaffolding for everything else.": "宇宙中的大部分物质是暗物质。它不发光，除了引力几乎不受其他作用，因此最容易模拟，也是其他一切结构的骨架。",
   "Simple does not mean cheap. The ten billion particles of the Millennium simulation all pull on one another, which makes fifty billion billion pairs. Volker Springel’s GADGET code avoids counting them all. It treats a distant crowd of particles as a single heavy one, and hands the longest distances to a grid.": "容易不等于便宜。Millennium 模拟中的一百亿个粒子两两相吸，共有约五千亿亿对。Volker Springel 编写的 GADGET 程序不必逐对计算。它把远处的一群粒子当作一个更重的粒子，再把最远距离的引力交给网格处理。",
   "What comes out is the cosmic web. Matter drains from the voids into threads, and gathers where the threads cross. Galaxies form along them like dew.": "最终出现的就是宇宙网。物质从空洞流向细丝，在细丝交汇处聚集，星系像露珠一样沿着细丝形成。",

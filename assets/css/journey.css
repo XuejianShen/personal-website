@@ -128,6 +128,7 @@
 
 #journey .journey-tools { display: flex; justify-content: end; align-items: center; gap: 20px; font-size: 14px; }
 #journey .journey-quality { position: relative; display: inline-flex; align-items: center; margin: 0; color: var(--gold); }
+#journey .journey-quality[hidden] { display: none; }
 #journey .journey-quality::after {
 	content: "";
 	position: absolute;

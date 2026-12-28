@@ -139,7 +139,9 @@
 				alignScroll();
 			}
 			if (frame === end || video.ended) {
+				// The hosted film goes on to a credits card, which stays out of view here.
 				pause();
+				sync();
 				return;
 			}
 			animation = requestAnimationFrame(step);

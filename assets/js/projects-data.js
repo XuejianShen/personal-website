@@ -112,7 +112,7 @@ var RESEARCH_PROJECTS = [
     "title": "Axion Miniclusters",
     "category": "axions",
     "order": 1,
-    "description": "In the post-inflationary scenario, the axion field can take different values within patches that are initially out of causal contact, but that today populate the volume enclosed by our Hubble horizon. In this scenario, isocurvature fluctuations in the PQ field sourced in this way will lead to the formation of Earth-mass miniclusters. We aim at building a semi-analytical model to predict the relic abundance of these objects in the Milky Way environment and simulating potential observables.",
+    "description": "In the post-inflationary scenario, the axion field can take different values within patches that are initially out of causal contact, but that today populate the volume enclosed by our Hubble horizon. In this scenario, isocurvature fluctuations in the PQ field sourced in this way will lead to the formation of (sub-)Earth-mass miniclusters. We aim at building a semi-analytical model to predict the relic abundance of these objects in the Milky Way environment and simulating potential observables.",
     "paperLinks": [
       {
         "label": "Shen+2024",
@@ -180,7 +180,7 @@ var RESEARCH_PROJECTS = [
     "title": "High-redshift Predictions from IllustrisTNG",
     "category": "highz_galaxies",
     "order": 2,
-    "description": "A series of papers on high-redshift galaxies, based on the IllustrisTNG simulation, the dust radiative transfer calculation using SKIRT and a dust model calibrated with compiled UV luminosity function data at z=4&ndash;10. In Paper I, we presented this framework for mock JWST predictions from simulations, and made predictions on the UV luminosity functions and the JWST NIRCam apparent band luminosity functions. In Paper II, we made predictions on the emission line luminosity functions (H&alpha;, O[III]), spectral indices (D4000) and dust attenuation curves of high-redshift galaxies. In Paper III, we extended the prediction to FIR wavelengths, with a more realistic treatment of dust grain size distribution and non-local thermal effects.",
+    "description": "A series of papers on high-redshift galaxies, based on the IllustrisTNG simulation, the dust radiative transfer calculation using SKIRT and a dust model calibrated with compiled UV luminosity function data at z=4&ndash;10. In Paper I, we presented this framework for mock JWST predictions from simulations, and made predictions on the UV luminosity functions and the JWST NIRCam apparent band luminosity functions. In Paper II, we made predictions on the emission line luminosity functions (H&alpha; and H&beta; + [O&nbsp;III]), spectral indices (D4000) and dust attenuation curves of high-redshift galaxies. In Paper III, we extended the prediction to FIR wavelengths, with a more realistic treatment of dust grain size distribution and non-local thermal effects.",
     "paperLinks": [
       {
         "label": "Vogelsberger, Shen+2020)",
@@ -242,7 +242,7 @@ var RESEARCH_PROJECTS = [
     "title": "The Lumina Campaign",
     "category": "highz_galaxies",
     "order": 5,
-    "description": "Lumina is a large-volume cosmological radiation-hydrodynamic simulation of our universe spanning the epoch of hydrogen and helium reionization with more than half a trillion resolution elements. It is one of the largest hydrodynamic simulation ever achieved and is the first to self-consistently model hundreds of millions of galaxies and supermassive black holes (SMBHs) along with their impact on the intergalactic medium. In one of the first release papers of Lumina, I present an semi-empirical model to explain the demographics of active galactic nuclei (AGN) at z>=3, including the mysterious Little Red Dots uncovered by JWST.",
+    "description": "Lumina is a large-volume cosmological radiation-hydrodynamic simulation of our universe spanning the epoch of hydrogen and helium reionization with 432 billion resolution elements. It is one of the largest hydrodynamic simulation ever achieved and is the first to self-consistently model hundreds of millions of galaxies and supermassive black holes (SMBHs) along with their impact on the intergalactic medium. In one of the first release papers of Lumina, I present an semi-empirical model to explain the demographics of active galactic nuclei (AGN) at z>=3, including the mysterious Little Red Dots uncovered by JWST.",
     "paperLinks": [
       {
         "label": "Intro Paper (Zier+2026)",

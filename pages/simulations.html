@@ -75,9 +75,10 @@
 			<!-- Tour -->
 			<div class="tour">
 				<section class="entrance">
-					<div class="film">
-						<video controls muted loop playsinline preload="none" width="1600" height="900" poster="../images/tour/birth.webp" aria-label="A galaxy forms in TNG50, first as gas, then as stars">
-							<source data-src="../videos/tour/birth.mp4" type="video/mp4">
+					<div class="film" data-from="0.6" data-until="37.8">
+						<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/approach.webp" aria-label="Gas streams along the threads of the cosmic web into one growing galaxy">
+							<source data-src="../videos/tour/phone/approach.mp4" media="(max-width: 736px), (max-height: 480px)" type="video/mp4">
+							<source data-src="../videos/tour/approach.mp4" type="video/mp4">
 						</video>
 					</div>
 					<div class="container">
@@ -87,8 +88,8 @@
 							<p>Take the oldest light in the sky, add gravity, gas and stars, and let more than thirteen billion years run on a supercomputer. This tour follows the work in eight stops and ends with a test against the real sky.</p>
 						</div>
 						<div class="wall-label">
-							<p><cite>One galaxy, first as gas, then as stars</cite> 10 billion dark matter particles and 10 billion gas cells on a moving mesh, 130 million core hours on the Hazel Hen supercomputer in Stuttgart, 2019</p>
-							<p>Film: Dylan Nelson, <a href="https://www.tng-project.org/media/">TNG Collaboration</a>, shortened for this page</p>
+							<p><cite>From the cosmic web to one galaxy</cite> Gas and stars in a zoom from THESAN-ZOOM, from 250 million to 2.1 billion years after the Big Bang. Blue gas is cold, and orange and red gas is hot. AREPO-RT, on SuperMUC-NG, 2025. Motion between the saved snapshots is filled in</p>
+							<p>Film: Xuejian Shen and the <a href="https://www.thesan-project.com/thesan-zoom/">THESAN-ZOOM team</a></p>
 						</div>
 					</div>
 				</section>
@@ -406,11 +407,22 @@
 					</div>
 				</section>
 
-				<section class="room" id="scale">
+				<section class="room room--flush" id="scale">
+					<figure class="span">
+						<div class="film" data-clock="0.00:2141 1.23:2141 2.47:2081 3.70:1976 4.93:1845 6.17:1693 7.40:1526 8.63:1350 9.87:1170 11.10:992 12.33:821 13.57:662 14.80:522 16.03:406 17.27:319 17.50:306" data-credits="26">
+							<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/birthplaces.webp" aria-label="The stars of a round galaxy fly apart into a long golden stream with blue branches as time runs backwards">
+								<source data-src="../videos/tour/birthplaces.mp4" type="video/mp4">
+							</video>
+						</div>
+						<figcaption class="wall-label">
+							<p><cite>Where the stars were born</cite> Time runs backwards, and the stars of one galaxy in THESAN-ZOOM return to their birthplaces. Gold stars were born in the main galaxy. Blue ones were born in smaller galaxies that fell in later. Each point stands for a group of stars, about 12,000 suns in all</p>
+							<p>Film: Xuejian Shen and the <a href="https://www.thesan-project.com/thesan-zoom/">THESAN-ZOOM team</a></p>
+						</figcaption>
+					</figure>
 					<div class="container">
 						<div class="room-head">
 							<h2><span class="stop">5</span> <span>Choose a box or a zoom</span></h2>
-							<p>A big box holds millions of galaxies and shows what is typical. A zoom spends the whole budget on one small region, often around a single galaxy, and shows how that galaxy forms and evolves. Everything around the region stays coarse, but its gravity still counts. Some zooms go much further. They keep splitting the gas as it falls toward the center, so detail is added only where it is needed. <a href="https://arxiv.org/abs/2309.13115">One such run</a>, shown below, reaches from the cosmic web down to the accretion disk of gas around a single black hole. On the way, it has to switch subgrid physics recipes.</p>
+							<p>A big box holds millions of galaxies and shows what is typical. A zoom spends the whole budget on one small region, often around a single galaxy, and shows how that galaxy forms and evolves. In the film above, the stars of one such galaxy are traced back to the places where they were born. Everything around the region stays coarse, but its gravity still counts. Some zooms go much further. They keep splitting the gas as it falls toward the center, so detail is added only where it is needed. <a href="https://arxiv.org/abs/2309.13115">One such run</a>, shown below, reaches from the cosmic web down to the accretion disk of gas around a single black hole. On the way, it has to switch subgrid physics recipes.</p>
 						</div>
 						<div class="pair pair--wide">
 							<figure>

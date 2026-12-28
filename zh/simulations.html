@@ -38,6 +38,7 @@
 		<link rel="stylesheet" href="../assets/css/main.css" />
 		<link rel="stylesheet" href="../assets/css/night.css" />
 		<link rel="stylesheet" href="../assets/css/inner.css" />
+		<link rel="stylesheet" href="../assets/css/works.css" />
 		<link rel="stylesheet" href="../assets/css/tour.css" />
 	</head>
 	<body class="night inner simulations is-preload">
@@ -58,11 +59,12 @@
 							<ul>
 								<li><a href="index.html">首页</a></li>
 								<li><a href="about_me.html">关于我</a></li>
-								<li class="current"><a aria-current="page" href="research1.html">研究</a></li>
+								<li><a href="research1.html">研究</a></li>
 								<li><a href="group.html">学生与指导</a></li>
 								<li><a href="publications.html">论文</a></li>
 								<li><a href="data.html">数据</a></li>
 								<li><a href="press.html">媒体报道</a></li>
+								<li class="current"><a aria-current="page" href="simulations.html">模拟之旅</a></li>
 								<li class="language-item"><span class="translation-badge">AI 译文</span><span class="language-choices" role="group" aria-label="语言" translate="no"><a class="language-option" data-language-option data-language-switch translate="no" href="../pages/simulations.html" hreflang="en" lang="en" aria-label="English">English</a><a class="language-option is-active" data-language-option data-language-switch translate="no" href="simulations.html" hreflang="zh-CN" lang="zh-CN" aria-label="中文（AI 翻译）" aria-current="true">中文</a></span><button type="button" class="theme-toggle" aria-label="深色模式" aria-pressed="false"></button></li>
 							</ul>
 						</nav>
@@ -78,33 +80,29 @@
 				<section class="entrance">
 					<div class="film">
 						<video controls muted loop playsinline preload="none" width="1600" height="900" poster="../images/tour/birth.webp" aria-label="TNG50 中一个星系的形成过程，先显示气体，再显示恒星">
-							<source src="../videos/tour/birth.mp4" type="video/mp4">
+							<source data-src="../videos/tour/birth.mp4" type="video/mp4">
 						</video>
 					</div>
 					<div class="container">
-						<nav class="research-switch" aria-label="研究主题">
-							<a href="research1.html">非标准暗物质</a>
-							<a href="research3.html">高红移星系与活动星系核</a>
-							<a class="is-active" aria-current="page" href="simulations.html">宇宙学模拟</a>
-						</nav>
+						<p class="kicker">人人都能看<span class="keep">懂的导览</span></p>
 						<div class="entrance-text">
-							<h1>怎样在计算机里建造一个宇宙？</h1>
-							<p>从天空中最古老的光出发，加入引力、气体和恒星，再让超级计算机推演一百三十多亿年。这趟旅程共有八站，最后一站是与真实天空的对照。</p>
+							<h1>怎样在计算机里<wbr/>建造一个宇宙？</h1>
+							<p>从天空中最古老的光出发，加入引力、气体和恒星，再让超级计算机推演一百三十多亿年。这趟旅程共有八站，最后一站是与真实天<span class="keep">空的对照。</span></p>
 						</div>
 						<div class="wall-label">
-							<p><cite>同一个星系，先看气体，再看恒星</cite> 100 亿个暗物质粒子，加上移动网格上的 100 亿个气体单元，斯图加特 Hazel Hen 超级计算机，1.3 亿核时，2019 年</p>
-							<p>影片：Dylan Nelson， <a href="https://www.tng-project.org/media/">TNG 合作组</a>，为本页剪短</p>
+							<p><cite>同一个星系，先看气体，再看恒星</cite> 100 亿个暗物质粒子，加上移动网格上的 100 亿个气体单元，斯图加特 Hazel Hen 超级计算机，1.3 亿核时，20<span class="keep">19 年</span></p>
+							<p>影片：Dylan Nelson，<a href="https://www.tng-project.org/media/"><span class="keep">TNG 合作组</span></a>，为<span class="keep">本页剪短</span></p>
 						</div>
 					</div>
 				</section>
 
 				<nav class="route" aria-label="旅程各站">
 					<div class="container">
-						<p class="route-note">这里的每件作品都配有一张展签。美术馆的展签会写“布面油画”，这里写的是粒子、程序和计算机。</p>
+						<p class="route-note">这里的每部影片、每张图片都配有一张小展签，就像博物馆里那样。博物馆的展签可能写着“布面油画”，我们的展签写的是用了多少粒子、由哪个程序计算、在哪台计算<span class="keep">机上运行。</span></p>
 						<ol>
 							<li><a href="#seeds">从宇宙的婴儿照开始</a></li>
 							<li><a href="#gravity">让引力发挥作用</a></li>
-							<li><a href="#gas">把气体切分开来</a></li>
+							<li><a href="#gas">追踪气体</a></li>
 							<li><a href="#recipes">教它看不见的事</a></li>
 							<li><a href="#scale">选大盒子，还是放大一处</a></li>
 							<li><a href="#machine">交给超级计算机</a></li>
@@ -115,18 +113,24 @@
 				</nav>
 
 				<section class="room" id="seeds">
-					<div class="container split">
+					<div class="container columns">
+						<h2><span class="stop">1</span> <span>从宇宙的<wbr/>婴儿照开始</span></h2>
 						<div class="room-text">
-							<h2><span class="stop">1</span> <span>从宇宙的婴儿照开始</span></h2>
-							<p>这是微波波段的全天图像，照亮它的是宇宙中最古老的光。这些光在大爆炸后约 38 万年启程，当时的宇宙几乎完全均匀。图中斑块之间的差别只有十万分之一左右，所有星系都由这样的涟漪生长而来。</p>
-							<p>模拟并不照搬这张图，而是借用涟漪的统计规律，画出一个同类的新宇宙。就像两条海岸线可以风格相同，形状却不同。Illustris 团队画了 100 个这样的宇宙，才选定一个并不特殊的。</p>
-							<p>接下来，要把涟漪印到一片均匀分布的粒子上。得到均匀分布的一种办法是让引力反向，粒子互相推开，直到彼此之间的作用力几乎消失。这样得到的分布叫作“玻璃”。</p>
+							<p>这是宇宙中最古老的光。它在大爆炸后约 38 万年启程，从四面八方来到我们这里。1965 年它被发现时，整个天空看上去完全一样。后来更敏锐的仪器看到了淡淡的斑块，有的稍暖，有的稍冷，相差只有十万分<span class="keep">之一左右。</span></p>
+							<p>这些斑块是万物的种子。物质稍密的地方，引力会拉来更多物质，久而久之，这些地方便长<span class="keep">成了星系。</span></p>
+							<p>模拟就从这样的种子开始。天文学家从图中得知大大小小的涟漪各有多强。计算机随机生成同样强度的涟漪，再把数十亿个均匀排列的粒子按涟漪稍稍挪动。这样得到的并不完全是我们所在的这片宇宙，而是一个本来也有可能出<span class="keep">现的宇宙。</span></p>
 						</div>
+					</div>
+					<div class="container">
 						<figure>
-							<img src="../images/tour/cmb.webp" width="2048" height="1024" alt="椭圆形的全天图，布满金色和蓝色的小斑块，即宇宙微波背景的温度涟漪" loading="lazy" decoding="async">
+							<div class="film" data-names="0.0:1965 年，彭齐亚斯与威尔逊|3.6:1992 年，COBE|7.6:2003 年，WMAP|11.6:2013 年，普朗克卫星">
+								<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/cmb.webp" aria-label="全天最古老的光，起初是一片均匀的光，随后每一代卫星都把斑块看得更细">
+									<source data-src="../videos/tour/cmb.mp4" type="video/mp4">
+								</video>
+							</div>
 							<figcaption class="wall-label">
-								<p><cite>宇宙中最古老的光</cite> WMAP 卫星九年的观测结果，2012 年。本页重新上色，金色处温度略高，蓝色处温度略低</p>
-								<p>图像： <a href="https://map.gsfc.nasa.gov/media/121238/index.html">NASA / WMAP 科学团队</a></p>
+								<p><cite>婴儿照<wbr/>渐渐清晰</cite>微波波段的全天图像，展开成椭圆形。金色处温度略高，蓝色处温度略低。圆圈放大了其中一小块。年份是各项观测首次公布结果的时间，图像则采用后来数据更<span class="keep">多的版本</span></p>
+								<p>影片：为本页制作，所用公开数据来自 <a href="https://lambda.gsfc.nasa.gov/product/cobe/">NASA / COBE</a>、<a href="https://lambda.gsfc.nasa.gov/product/wmap/dr5/ilc_map_info.html">NASA / WMAP 科学团队</a>和<a href="https://www.cosmos.esa.int/web/planck">欧洲空间局与普朗<span class="keep">克合作组</span></a></p>
 							</figcaption>
 						</figure>
 					</div>
@@ -134,22 +138,124 @@
 
 				<section class="room room--flush" id="gravity">
 					<figure class="span">
-						<div class="film">
-							<video controls muted loop playsinline preload="none" width="1024" height="576" poster="../images/tour/web.webp" aria-label="镜头推进 Millennium 模拟中的宇宙网">
-								<source src="../videos/tour/web.mp4" type="video/mp4">
+						<div class="film" data-width="0.00:500 0.80:500 1.53:484 2.27:439.2 2.97:376.9 10.00:60.82 16.67:10.8 17.40:9.264 18.10:8.502 18.80:8.277 19.97:8.277" data-credits="21.5">
+							<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/descent.webp" aria-label="镜头穿过暗物质细丝，推进到一个星系团">
+								<source data-src="../videos/tour/phone/descent.mp4" media="(max-width: 736px), (max-height: 480px)" type="video/mp4">
+								<source data-src="../videos/tour/descent.mp4" type="video/mp4">
 							</video>
 						</div>
 						<figcaption class="wall-label">
-							<p><cite>宇宙网</cite> 10,077,696,000 个暗物质粒子，GADGET-2，2005 年。画面显示的不是光，越亮的地方暗物质越多。镜头向一个星系团推进时，标尺给出当前的尺度</p>
-							<p>影片： <a href="https://wwwmpa.mpa-garching.mpg.de/galform/virgo/millennium/">Springel 等（2005）</a>，Virgo 联盟，经截短、加速和裁剪</p>
+							<p><cite>深入宇宙网</cite> 270 亿个暗物质粒子，GADGET-4，2025 年。镜头推进到盒子里最重的星系团，呈现它今天的样子。暗物质不发光，颜色只表示那里有多少暗物质：颜色最浅的<span class="keep">地方最多</span></p>
+							<p>影片：Xuejian Shen 与 <a href="https://lumina-simulation.com/"><span class="keep">Lumina 合作组</span></a></p>
 						</figcaption>
 					</figure>
 					<div class="container columns">
-						<h2><span class="stop">2</span> <span>让引力发挥作用</span></h2>
+						<h2><span class="stop">2</span> <span>让引力<wbr/>发挥作用</span></h2>
 						<div class="room-text">
-							<p>宇宙中的大部分物质是暗物质。它不发光，除了引力几乎不受其他作用，因此最容易模拟，也是其他一切结构的骨架。</p>
-							<p>容易不等于便宜。Millennium 模拟中的一百亿个粒子两两相吸，共有约五千亿亿对。Volker Springel 编写的 GADGET 程序不必逐对计算。它把远处的一群粒子当作一个更重的粒子，再把最远距离的引力交给网格处理。</p>
-							<p>最终出现的就是宇宙网。物质从空洞流向细丝，在细丝交汇处聚集，星系像露珠一样沿着细丝形成。</p>
+							<p>宇宙中的大部分物质是看不见的（我们称之为“暗物质”）。它不发光，除了引力几乎不受其他作用，因此最容易模拟，也是其他一切结<span class="keep">构的骨架。</span></p>
+							<p>容易不等于便宜。每个粒子都受到其他所有粒子的吸引。一百亿个粒子共有约五千亿亿对，每一步都把它们全部加起来，实在太费时间。因此程序要走捷径，下面展示其中两条。正是靠着它们，拥有一百亿个粒子的 Millennium 模拟才得以在 2005 年完成。它的程序是 Volker Springel 编写的 GADGET。</p>
+							<p>最终出现的就是宇宙网。物质离开较空旷的区域，汇集成长长的细丝，称为纤维结构，再沿着细丝流动，在交汇处堆积起来。星系像露珠一样沿着<span class="keep">细丝形成。</span></p>
+						</div>
+					</div>
+					<div class="container">
+						<div class="room-head">
+							<h2>引力怎么加总</h2>
+							<p>白点是 24,000 个粒子中的一个。它受到多大的引力，朝哪个方向？移动白点，看看每种方法需要加<span class="keep">总些什么。</span></p>
+						</div>
+						<figure class="pulls">
+							<div class="pulls-stage" data-src="../assets/data/pulls.bin">
+								<img src="../images/tour/pulls.webp" width="1920" height="1080" alt="蓝色的暗物质细丝，交汇处有明亮的团块" loading="lazy" decoding="async">
+								<canvas tabindex="0" role="img" aria-label="暗物质粒子中的一个白点，线条连向为它加总的每一项。可用方向键移动白点"></canvas>
+							</div>
+							<p class="film-clock pulls-count"></p>
+							<div class="pulls-ways">
+								<section>
+									<h3><button type="button" data-way="pairs" disabled>逐对计算</button></h3>
+									<div>
+										<p>把其他每个粒子的引力逐一相加。结果精确，但粒子多一倍，计算量就<span class="keep">变成四倍。</span></p>
+										<p>早期：<a href="https://ui.adsabs.harvard.edu/abs/1960ZA.....50..184V/abstract">von Hoerner（1960）</a>、<a href="https://ui.adsabs.harvard.edu/abs/1963MNRAS.126..223A/abstract">Aarseth（1963）</a></p>
+									</div>
+								</section>
+								<section>
+									<h3><button type="button" data-way="tree" disabled>树</button></h3>
+									<div>
+										<p>把空间切成方格，拥挤的方格再继续切分。从白点看去显得很小的方格，就当作一<span class="keep">个重粒子。</span></p>
+										<p>早期：<a href="https://ui.adsabs.harvard.edu/abs/1986Natur.324..446B/abstract">Barnes 与 Hut（1986）</a></p>
+									</div>
+								</section>
+								<section>
+									<h3><button type="button" data-way="grid" disabled>树加网格</button></h3>
+									<div>
+										<p>只在圆环以内使用树。更远处的引力变化平缓，用一张粗网格就能一次算出所有粒子受到的远处引力。这种方法叫 TreePM。</p>
+										<p>早期：<a href="https://doi.org/10.1201/9781439822050">Hockney 与 Eastwood（1988）</a>提出网格方法，<a href="https://ui.adsabs.harvard.edu/abs/1995ApJS...98..355X/abstract">Xu（1995）</a>和 <a href="https://ui.adsabs.harvard.edu/abs/2002JApA...23..185B/abstract">Bagla（2002）</a>把两者<span class="keep">结合起来</span></p>
+										<p>采用它的程序包括 <a href="https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.2871S/abstract">GADGET</a> 和 <a href="https://ui.adsabs.harvard.edu/abs/2010MNRAS.401..791S/abstract">AREPO</a></p>
+									</div>
+								</section>
+							</div>
+							<figcaption class="wall-label">
+								<p><cite>一个粒子的加法</cite>暗物质来自本展厅开头的那次模拟，时间是大爆炸后二十亿年，画面宽 71 兆秒差距，约合 2.3 亿光年。1 兆秒差距等于 326 万光年。树由您的浏览器当场建立和计算，用的是二维而不是三维。“逐对计算”中每八条线<span class="keep">只画一条</span></p>
+								<p>互动图：Xuejian Shen 与 <a href="https://lumina-simulation.com/"><span class="keep">Lumina 合作组</span></a></p>
+							</figcaption>
+						</figure>
+					</div>
+					<div class="container split split--art-first">
+						<figure class="native">
+							<div class="film">
+								<video controls muted loop playsinline preload="none" width="1024" height="768" poster="../images/tour/web.webp" aria-label="镜头推进 Millennium 模拟中的宇宙网">
+									<source data-src="../videos/tour/phone/web.mp4" media="(max-width: 736px), (max-height: 480px)" type="video/mp4">
+									<source data-src="../videos/tour/web.mp4" type="video/mp4">
+								</video>
+							</div>
+							<figcaption class="wall-label">
+								<p><cite>宇宙网</cite> 10,077,696,000 个暗物质粒子，GADGET-2，2005 年。镜头向一个星系团推进时，标尺<span class="keep">给出尺度</span></p>
+								<p>影片：<a href="https://wwwmpa.mpa-garching.mpg.de/galform/virgo/millennium/">Springel 等（2005）</a>，Virgo 联盟，经截<span class="keep">短和加速</span></p>
+							</figcaption>
+						</figure>
+						<div class="room-text">
+							<h3>同样的旅程，早了<wbr/>二十年</h3>
+							<p>Millennium 团队在 2005 年率先拍出了这样的推进镜头。他们的每个粒子相当于 12 亿个太阳的质量。在本展厅开头那次较新的模拟中，一个粒子相当于 1.8 亿个太阳，因此随着镜头推近，更小的团块也能<span class="keep">保留下来。</span></p>
+							<p>这些团块很重要。只要足够重，每一个都可以容纳<span class="keep">一个星系。</span></p>
+						</div>
+					</div>
+					<figure class="span wall">
+						<div class="film" data-clock="0.00:270 0.97:461 1.93:699 2.93:993 3.93:1333 4.97:1731 6.17:2252 7.60:2950 9.37:3914 11.63:5293 15.10:7617 23.97:13809 28.97:13809" data-credits="29.5">
+							<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/assembly.webp" aria-label="暗物质团块汇聚、并合，形成一个巨大的星系团">
+								<source data-src="../videos/tour/phone/assembly.mp4" media="(max-width: 736px), (max-height: 480px)" type="video/mp4">
+								<source data-src="../videos/tour/assembly.mp4" type="video/mp4">
+							</video>
+						</div>
+						<figcaption class="wall-label">
+							<p><cite>星系团的形成</cite>同一次模拟中最重的星系团及其周围的物质，从大爆炸后 2.7 亿年到今天。视角缓慢转动，画面宽度从 95 兆秒差距收窄到 53 兆秒差距，并略去了空间本身的膨胀。保存的时刻之间的运动是补<span class="keep">算出来的</span></p>
+							<p>影片：Xuejian Shen 与 <a href="https://lumina-simulation.com/"><span class="keep">Lumina 合作组</span></a></p>
+						</figcaption>
+					</figure>
+					<div class="container columns">
+						<h2>同一个<wbr/>星系团的成长</h2>
+						<div class="room-text">
+							<p>引力自下而上地搭建结构。小团块最先形成，它们沿着细丝下落、相遇，并合成更<span class="keep">大的团块。</span></p>
+							<p>这个星系团如今的质量相当于三千万亿个太阳。七十亿年前，它最大的一块只有这个质量的十分之一左右。其余部分在一连串碰撞中迅速到来，最后几次碰撞的余波至今<span class="keep">尚未平息。</span></p>
+						</div>
+					</div>
+					<div class="container columns">
+						<h2>始于灯泡</h2>
+						<div class="room-text">
+							<p>1941 年，Erik Holmberg 想知道两个星系近距离掠过时会发生什么。当时没有计算机可用，他就用 37 个灯泡搭成一个星系。光随距离减弱的规律与引力相同，所以每个灯泡处的亮度就告诉他那里受到多<span class="keep">大的引力。</span></p>
+							<p>20 世纪 60 年代起，计算机接过了这项工作，粒子数从此不断增长。下面只是众多进展<span class="keep">中的几步。</span></p>
+							<ol class="milestones">
+								<li><span>1941</span> <p><a href="https://ui.adsabs.harvard.edu/abs/1941ApJ....94..385H/abstract">Erik Holmberg</a> 让两个各由 37 个灯泡搭成的星系<span class="keep">相互掠过</span></p></li>
+								<li><span>1960</span> <p><a href="https://ui.adsabs.harvard.edu/abs/1960ZA.....50..184V/abstract">Sebastian von Hoerner</a> 首次在计算机上完成这类计算，共 16<span class="keep"> 颗恒星</span></p></li>
+								<li><span>1963</span> <p><a href="https://ui.adsabs.harvard.edu/abs/1963MNRAS.126..223A/abstract">Sverre Aarseth</a> 追踪最多含 100 个星系<span class="keep">的星系团</span></p></li>
+								<li><span>1970</span> <p><a href="https://ui.adsabs.harvard.edu/abs/1970AJ.....75...13P/abstract">James Peebles</a> 用 300 个粒子构建一<span class="keep">个星系团</span></p></li>
+								<li><span>1974</span> <p><a href="https://ui.adsabs.harvard.edu/abs/1974ApJ...187..425P/abstract">William Press 和 Paul Schechter</a> 推算出各种大小的团块应该各有多少，并用 1,000 个粒子<span class="keep">加以检验</span></p></li>
+								<li><span>1983</span> <p><a href="https://ui.adsabs.harvard.edu/abs/1983MNRAS.204..891K/abstract">Anatoly Klypin 和 Sergei Shandarin</a> 等人率先在三维模拟中看到网状<span class="keep">结构成形</span></p></li>
+								<li><span>1985</span> <p><a href="https://ui.adsabs.harvard.edu/abs/1985ApJ...292..371D/abstract">Marc Davis、George Efstathiou、Carlos Frenk 和 Simon White</a> 用 32,768 个粒子，把冷暗物质理论与真实星系的分布<span class="keep">图相比较</span></p></li>
+								<li><span>1986</span> <p><a href="https://ui.adsabs.harvard.edu/abs/1986Natur.324..446B/abstract">Josh Barnes 和 Piet Hut</a> 发表树算法，把远处的一群粒子当作一<span class="keep">个来处理</span></p></li>
+								<li><span>1996</span> <p><a href="https://ui.adsabs.harvard.edu/abs/1996ApJ...462..563N/abstract">Julio Navarro、Carlos Frenk 和 Simon White</a> 发现从矮星系到星系团，暗物质团块都有同一种简<span class="keep">单的形状</span></p></li>
+								<li><span>2005</span> <p><a href="https://ui.adsabs.harvard.edu/abs/2005Natur.435..629S/abstract">Millennium 模拟</a>达到 100 <span class="keep">亿个粒子</span></p></li>
+								<li><span>2008</span> <p><a href="https://ui.adsabs.harvard.edu/abs/2008MNRAS.391.1685S/abstract">Aquarius 项目</a>用超过 10 亿个粒子模拟一个类似银河系的星系周围的暗物质，在其中找到近 30 <span class="keep">万个团块</span></p></li>
+								<li><span>2017</span> <p><a href="https://doi.org/10.1186/s40668-017-0021-1">Douglas Potter、Joachim Stadel 和 Romain Teyssier</a> 达到 2 万亿个粒子，为欧几里得空间望远<span class="keep">镜做准备</span></p></li>
+								<li><span>2025</span> <p><a href="https://ui.adsabs.harvard.edu/abs/2025hpcn.conf...25F/abstract">Frontier-E</a> 达到 4 万亿个，其中一<span class="keep">半是气体</span></p></li>
+							</ol>
 						</div>
 					</div>
 				</section>
@@ -157,55 +263,68 @@
 				<section class="room" id="gas">
 					<div class="container">
 						<div class="room-head">
-							<h2><span class="stop">3</span> <span>把气体切分开来</span></h2>
-							<p>气体比暗物质难处理。它有压强，会产生激波，也会打旋，而计算机只能把它切成小块来追踪。怎么切，是各个程序的根本区别。这里把同一个星系分成四份，每份用一种切法。</p>
+							<h2><span class="stop">3</span> <span>追踪<wbr/>气体</span></h2>
+							<p>气体比暗物质更难模拟。每一小份气体既受引力作用，又会推挤相邻的气体，由此激起激波、涡旋和湍流。在计算机里表示气体，主要有四种方法。这里把同一个星系分成四份，每份展示<span class="keep">一种方法。</span></p>
+							<p>下面列出的程序只是例子。有些程序可以使用不止一种方法，例如 GIZMO。</p>
 						</div>
 						<div class="quarters">
 							<div class="film">
 								<video controls muted loop playsinline preload="none" width="1080" height="1080" poster="../images/tour/four-ways.webp" aria-label="一个旋转的星系，四个部分分别用不同的方法划分">
-									<source src="../videos/tour/four-ways.mp4" type="video/mp4">
+									<source data-src="../videos/tour/four-ways.mp4" type="video/mp4">
 								</video>
 							</div>
 							<section class="quarter">
 								<h3>光滑粒子</h3>
-								<p>一团团气体自由运动，每一团都与周围的气体互相晕开。圆圈表示晕开的范围。</p>
-								<p>GADGET，作者 <a href="https://ui.adsabs.harvard.edu/abs/2005MNRAS.364.1105S/abstract">Volker Springel</a></p>
+								<p>一团团气体自由运动，每一团都与周围的气体互相晕开。圆圈表示晕<span class="keep">开的范围。</span></p>
+								<p>早期：<a href="https://ui.adsabs.harvard.edu/abs/1977AJ.....82.1013L/abstract">Lucy（1977）</a>、<a href="https://ui.adsabs.harvard.edu/abs/1977MNRAS.181..375G/abstract">Gingold 和 Monaghan（1977）</a></p>
+								<p>采用它的程序包括 <a href="https://ui.adsabs.harvard.edu/abs/2005MNRAS.364.1105S/abstract">GADGET</a> 和 <a href="https://ui.adsabs.harvard.edu/abs/2024MNRAS.530.2378S/abstract">SWIFT</a></p>
 							</section>
 							<section class="quarter">
 								<h3>自适应网格</h3>
-								<p>空间被切成固定不动的方格，气体从中流过。需要更多细节的地方，一个方格会分裂成更小的方格。</p>
-								<p>RAMSES，作者 <a href="https://ui.adsabs.harvard.edu/abs/2002A%26A...385..337T/abstract">Romain Teyssier</a></p>
+								<p>空间被切成固定不动的网格单元，气体从中流过。需要更多细节的地方，一个单元会分裂成更<span class="keep">小的单元。</span></p>
+								<p>早期：<a href="https://ui.adsabs.harvard.edu/abs/1984JCoPh..53..484B/abstract">Berger 和 Oliger（1984）</a>、<a href="https://ui.adsabs.harvard.edu/abs/1989JCoPh..82...64B/abstract">Berger 和 Colella（1989）</a></p>
+								<p>采用它的程序包括 <a href="https://ui.adsabs.harvard.edu/abs/2002A%26A...385..337T/abstract">RAMSES</a> 和 <a href="https://ui.adsabs.harvard.edu/abs/2014ApJS..211...19B/abstract">ENZO</a></p>
 							</section>
 							<section class="quarter">
 								<h3>移动网格</h3>
-								<p>每个点占据离自己最近的空间。这些点随气体漂移，因此单元会变形，也会更换邻居，但不会缠在一起。</p>
-								<p>AREPO，作者 <a href="https://ui.adsabs.harvard.edu/abs/2010MNRAS.401..791S/abstract">Volker Springel</a></p>
+								<p>每个点占据离自己最近的空间。这些点随气体漂移，因此单元会变形，也会更换邻居，但不会<span class="keep">缠在一起。</span></p>
+								<p>早期：<a href="https://ui.adsabs.harvard.edu/abs/1995MNRAS.277..655W/abstract">Whitehurst（1995）</a>等人</p>
+								<p>采用它的程序包括 <a href="https://ui.adsabs.harvard.edu/abs/2010MNRAS.401..791S/abstract">AREPO</a> 和 <a href="https://ui.adsabs.harvard.edu/abs/2016A%26C....16..109V/abstract">Shadowfax</a></p>
 							</section>
 							<section class="quarter">
 								<h3>无网格</h3>
-								<p>粒子携带气体，但像网格单元那样，隔着柔和的共同边界互相推挤。不需要建立网格。</p>
-								<p>GIZMO，作者 <a href="https://ui.adsabs.harvard.edu/abs/2015MNRAS.450...53H/abstract">Philip Hopkins</a></p>
+								<p>粒子携带气体，但像网格单元那样，隔着柔和的共同边界互相推挤。不需要明确地<span class="keep">建立网格。</span></p>
+								<p>早期：<a href="https://doi.org/10.1137/S0036142903427718">Lanson 和 Vila（2008）</a>、<a href="https://ui.adsabs.harvard.edu/abs/2011MNRAS.414..129G/abstract">Gaburov 和 Nitadori（2011）</a></p>
+								<p>采用它的程序包括 <a href="https://ui.adsabs.harvard.edu/abs/2015MNRAS.450...53H/abstract">GIZMO</a> 和 <a href="https://ui.adsabs.harvard.edu/abs/2018MNRAS.473.1603H/abstract">GANDALF</a></p>
 							</section>
 						</div>
 						<div class="wall-label">
-							<p><cite>同一个星系，四种切法</cite> 为本页制作的示意影片，底图来自一个模拟星系。它展示各种方法如何划分空间，并不是四个程序的实际输出</p>
+							<p><cite>同一个星系，四种切法</cite>为本页制作的示意影片，底图来自一个模拟星系。它展示各种方法如何<span class="keep">划分空间</span></p>
 							<p>影片：Xuejian Shen</p>
 						</div>
 						<div class="pair pair--wide pair--next">
 							<figure>
 								<img src="../images/tour/horizon.webp" width="1950" height="1125" alt="黑色背景上，橙色和绿色的热气体泡沿着灰色细丝组成的网络分布" loading="lazy" decoding="async">
 								<figcaption class="wall-label">
-									<p><cite>Extreme Horizon</cite> 自适应网格上的气体，RAMSES，巴黎附近的 Joliot-Curie 超级计算机，25,000 个核心，2020 年。灰色表示气体密集，红色表示气体受到加热，绿色表示气体含有恒星产生的重元素</p>
-									<p>图像： <a href="https://ui.adsabs.harvard.edu/abs/2020A%26A...643L...8C/abstract">Chabanier 等（2020）</a>，来自 <a href="http://www.galactica-simulations.eu/db/COSMOLOGY/EXTREME_HORIZONS/">Galactica 数据库</a>、 <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a>，经裁剪</p>
+									<p><cite>Extreme Horizon</cite> 自适应网格上的气体，RAMSES，巴黎附近的 Joliot-Curie 超级计算机，25,000 个核心，2020 年。灰色表示气体密集，红色表示气体受到加热，绿色表示气体含有恒星产生<span class="keep">的重元素</span></p>
+									<p>图像：<a href="https://ui.adsabs.harvard.edu/abs/2020A%26A...643L...8C/abstract">Chabanier 等（2020）</a>，来自 <a href="http://www.galactica-simulations.eu/db/COSMOLOGY/EXTREME_HORIZONS/"><span class="keep">Galactica 数据库</span></a>、<a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a><span class="keep">，经裁剪</span></p>
 								</figcaption>
 							</figure>
 							<figure>
 								<img src="../images/tour/horizon-grid.webp" width="1200" height="1200" alt="一个橙色气体泡边缘的近景。边缘呈方形台阶状，附近的绿色小星系则显得平滑" loading="lazy" decoding="async">
 								<figcaption class="wall-label">
-									<p><cite>网格现身</cite> 前一幅宽图最左侧大气泡边缘的近景。这些台阶就是网格中最大的方格。在小星系周围，方格已经分裂得细到看不出来</p>
-									<p>图像：来自同一幅图，经裁剪</p>
+									<p><cite>网格现身</cite>前一幅宽图最左侧大气泡边缘的近景。这些台阶就是网格中最大的单元。在小星系周围，单元已经分裂得细到<span class="keep">看不出来</span></p>
+									<p>图像：来自同一幅图<span class="keep">，经裁剪</span></p>
 								</figcaption>
 							</figure>
+						</div>
+					</div>
+					<div class="container columns">
+						<h2>1959 年的<wbr/>一个问题</h2>
+						<div class="room-text">
+							<p>气体会产生激波，也就是突然的跳变，切成小块后很难追踪。1959 年，数学家 <a href="https://www.mathnet.ru/eng/sm4873">Sergei Godunov</a> 找到了突破口：在两块气体的交界处，设想两团均匀气体之间的隔板刚刚被抽走，然后算出有多少气体流过去。这就是黎曼问题，早在一个世纪前，伯恩哈德·黎曼（Bernhard Riemann）就首先研究了它。程序中负责求解它的部分叫作黎曼求解器。RAMSES、AREPO 和 GIZMO 至今仍在每一步、每一个交界处求解<span class="keep">这个问题。</span></p>
+							<p>光滑粒子走的是另一条路。在粒子彼此冲近的地方，程序会加入一种摩擦，称为人工黏性。它像真实的激波一样把运动变成热，并把跳变分摊到几个粒子上。这种方法发明于 1977 年，最初把恒星当作气体球来模拟，后来才用<span class="keep">到星系上。</span></p>
+							<p>到 1988 年，<a href="https://ui.adsabs.harvard.edu/abs/1988MNRAS.235..911E/abstract">August Evrard</a> 已经在三维空间中同时追踪气体和暗物质。1992 年，两个团队用这类模拟研究星系在哪里形成，两篇论文前后相连地刊出。<a href="https://ui.adsabs.harvard.edu/abs/1992ApJ...399L.109K/abstract">Neal Katz、Lars Hernquist 和 David Weinberg</a> 用的是光滑粒子，也就是上面的第一种方法。<a href="https://ui.adsabs.harvard.edu/abs/1992ApJ...399L.113C/abstract">Renyue Cen 和 Jeremiah Ostriker</a> 用的是第二种方法的简化版：所有单元大小相同、从不分<span class="keep">裂的网格。</span></p>
 						</div>
 					</div>
 				</section>
@@ -215,56 +334,103 @@
 						<figure>
 							<div class="film">
 								<video controls muted loop playsinline preload="none" width="1080" height="1080" poster="../images/tour/cluster.webp" aria-label="环绕 STARFORGE 模拟中一个新生星团的镜头">
-									<source src="../videos/tour/cluster.mp4" type="video/mp4">
+									<source data-src="../videos/tour/cluster.mp4" type="video/mp4">
 								</video>
 							</div>
 							<figcaption class="wall-label">
-								<p><cite>星团的诞生</cite> 一团质量相当于 2 万个太阳的气体云，用 GIZMO 逐颗追踪其中的恒星</p>
-								<p>影片：Dávid Guszejnov、Mike Grudić 和 <a href="https://starforge.space/">STARFORGE 项目</a>、 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>，经缩放</p>
+								<p><cite>星团的诞生</cite>一团质量相当于 2 万个太阳的气体云，用 GIZMO 逐颗追踪其<span class="keep">中的恒星</span></p>
+								<p>影片：Dávid Guszejnov、Mike Grudić 和 <a href="https://starforge.space/"><span class="keep">STARFORGE 项目</span></a>、<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><span class="keep">，经缩放</span></p>
 							</figcaption>
 						</figure>
 						<div class="room-text">
-							<h2><span class="stop">4</span> <span>教它看不见的事</span></h2>
-							<p>在模拟整个星系时，单颗恒星小得无法显现。TNG50 中的一个恒星粒子，代表一起诞生的、总质量约 8.5 万个太阳的一群恒星。因此，程序要用一套“配方”来描述这些无法分辨的过程产生的总体效果，称为亚格子模型。</p>
-							<p>配方决定星系的模样。年轻恒星和超新星把气体吹出去，黑洞则加热或推开最大星系周围的气体。如果没有这些过程，气体就会过于轻易地变成恒星。 <a href="https://ui.adsabs.harvard.edu/abs/2018MNRAS.480..800H/abstract">FIRE 团队</a> 在一个小星系中关闭超新星后，形成的恒星达到原来的 100 倍以上。</p>
-							<p>配方的影响可以超过切分气体的方式。 <a href="https://ui.adsabs.harvard.edu/abs/2016ApJ...833..202K/abstract">九个程序模拟同一个孤立星系</a> 并使用共同的配方时，结果更多取决于配方，而不是程序。</p>
-							<p>也有团队从小尺度入手。STARFORGE 追踪单独一团气体云，让恒星在其中一颗一颗形成，以此了解配方应该怎么写。</p>
+							<h2><span class="stop">4</span> <span>教它<wbr/>看不见的事</span></h2>
+							<p>只有引力和流动的气体，造不出真实的星系。气体还要冷却并变成恒星，其中一部分会落入黑洞。恒星和黑洞又会反过来推动周围的气体（我们称之为“反馈”）。</p>
+							<p>这些过程大多发生在计算机无法追踪的小尺度上。当一个模拟包含许多星系时，一个恒星粒子往往代表同时诞生的成千上万颗恒星。因此，程序用一套“配方”来描述它看不见的过程产生的总体效果，称为亚格子模型。这些配方决定星<span class="keep">系的模样。</span></p>
+							<p>配方没有唯一正确的写法。各个团队编写自己的配方，并常常反复调整，直到模拟出的星系看起来像真实的星系。细节很重要。当<a href="https://arxiv.org/abs/1610.03066">九个程序模拟同一个星系</a>时，各个程序实现配方的方式所造成的差别，比程序本身的<span class="keep">差别更大。</span></p>
+							<p>为了弄清配方应该怎么写，有些团队直接模拟小尺度上的过程。<a href="https://arxiv.org/abs/2010.11254">STARFORGE</a> 就是一例，它追踪单独一团气体云，让恒星在其中一颗<span class="keep">一颗形成。</span></p>
 						</div>
 					</div>
 					<div class="container">
 						<figure>
+							<p class="swipe">左右滑动可看到<span class="keep">其余部分</span></p>
 							<div class="strip"><img src="../images/tour/outflow.webp" width="2032" height="400" alt="一个星系周围气体的五幅图。两侧各出现一个暗色空腔，逐渐扩大，然后破碎" loading="lazy" decoding="async"></div>
 							<figcaption class="wall-label">
-								<p><cite>黑洞清空周围的气体</cite> TNG50 中一个星系周围的气体，依次为起始时刻，以及 1 亿、1.7 亿、2.7 亿和 3.7 亿年之后。越亮表示气体越多</p>
-								<p>图像：Dylan Nelson， <a href="https://www.tng-project.org/media/">TNG 合作组</a>，经裁剪</p>
+								<p><cite>黑洞清空<wbr/>周围的气体</cite> TNG50 中一个星系周围的气体，依次为起始时刻，以及 1 亿、1.7 亿、2.7 亿和 3.7 亿年之后。越亮表示<span class="keep">气体越多</span></p>
+								<p>图像：Dylan Nelson，<a href="https://www.tng-project.org/media/"><span class="keep">TNG 合作组</span></a><span class="keep">，经裁剪</span></p>
 							</figcaption>
 						</figure>
+					</div>
+					<figure class="span wall" id="fields">
+						<div class="film" data-clock="0.00:1477 2.40:1731 4.80:2030 7.20:2313 9.60:2505 12.00:2713 14.40:2924 16.80:3164">
+							<video controls muted loop playsinline preload="none" width="1920" height="1020" poster="../images/tour/fields.webp" aria-label="年轻星系周围，发光的磁场细丝逐渐变亮并向外扩展">
+								<source data-src="../videos/tour/phone/fields.mp4" media="(max-width: 736px), (max-height: 480px)" type="video/mp4">
+								<source data-src="../videos/tour/fields.mp4" type="video/mp4">
+							</video>
+						</div>
+						<figcaption class="wall-label">
+							<p><cite>磁场<wbr/>逐渐增强</cite> TNG100 中一小块区域的磁场强度，时间从大爆炸后 15 亿年到 32 亿年。蓝色和紫色的细丝中磁场较弱；橙色和白色的结点是星系形成的地方，那里的<span class="keep">磁场较强</span></p>
+							<p>影片：Mark Vogelsberger，<a href="https://www.tng-project.org/media/"><span class="keep">TNG 合作组</span></a>，经剪短、加<span class="keep">速和裁剪</span></p>
+						</figcaption>
+					</figure>
+					<div class="container columns">
+						<h2>塑造星系的<wbr/>六种因素</h2>
+						<div class="room-text">
+							<p>除了引力和流动的气体，还有许多因素在起作用，而每一种都要花费计算时间。这里介绍其中六种，此外还有尘埃颗粒和中微子等。哪些要一步一步地追踪，哪些交给配方，哪些干脆不算，由各个团队<span class="keep">自己决定。</span></p>
+						</div>
+					</div>
+					<div class="container">
+						<div class="questions questions--three">
+							<div>
+								<h3>气体冷却</h3>
+								<p>气体必须先散去热量，才能坍缩成恒星，而散热的方式就是发光（辐射过程）。恒星死亡时留下的碳、氧等元素会加快这个过程。在一百万度时，如果这些元素的含量与太阳相当，<a href="https://ui.adsabs.harvard.edu/abs/1993ApJS...88..253S/abstract">气体的冷却速度大约是</a>完全没有这些元素时<span class="keep">的二十倍。</span></p>
+							</div>
+							<div>
+								<h3>恒星的反作用</h3>
+								<p>年轻恒星用光和星风加热并推动周围的气体，其中最重的会在几千万年之内爆炸。大盒子模拟分辨不出这些过程，所以 <a href="https://arxiv.org/abs/1703.02970">TNG 的配方</a>直接让正在形成恒星的气体向外吹<span class="keep">出一股风。</span></p>
+							</div>
+							<div>
+								<h3>黑洞</h3>
+								<p>这类盒子模拟无法展现最早的黑洞是怎样诞生的。TNG 的做法是，在每个长得足够重的星系里放入一个约一百万倍太阳质量的黑洞。此后黑洞吞食气体，它释放的能量可以<a href="https://arxiv.org/abs/1710.04659">让大星系停止<span class="keep">形成恒星</span></a>。</p>
+							</div>
+							<div>
+								<h3>磁场</h3>
+								<p>没有人知道最早的磁场从何而来。TNG 从<a href="https://arxiv.org/abs/1707.03396">极其微弱的磁场</a>出发，让运动的气体把它不断缠绕、增强。即便如此，星系磁场的强度也只有地球磁场的十万分之一左右。<a href="https://arxiv.org/abs/1701.07028">一项研究</a>发现，它几乎不影响银河系这类星系的成长。<a href="https://arxiv.org/abs/1703.02970">另一项研究</a>则发现，它对大星系有<span class="keep">重要影响。</span></p>
+							</div>
+							<div>
+								<h3>宇宙线</h3>
+								<p>恒星爆炸时，会把一些粒子以接近光速的速度抛出去。在银河系里，这些粒子携带的能量与磁场大致相当，<a href="https://arxiv.org/abs/2306.03141">它们也许有助于推动星系风</a>。人们还不太清楚它们如何传播，所以大多数大盒子模拟没有<span class="keep">包括它们。</span></p>
+							</div>
+							<div>
+								<h3>光</h3>
+								<p>恒星和类星体的光会加热气体，并剥去原子中的电子。追踪光在气体中的传播需要大量计算，所以大多数模拟假设各处都有同样的微弱辉光。<a href="#next">导览临近结尾处的三部影片</a>展示了追踪光的传播时会<span class="keep">看到什么。</span></p>
+							</div>
+						</div>
 					</div>
 				</section>
 
 				<section class="room" id="scale">
 					<div class="container">
 						<div class="room-head">
-							<h2><span class="stop">5</span> <span>选大盒子，还是放大一处</span></h2>
-							<p>大盒子里有成千上万个星系，能告诉我们什么是典型的。放大模拟把全部计算资源用在一个星系上，能告诉我们它如何运作。做法是先粗略地运行整个盒子，选中一个星系，把它的物质追溯到最初的位置，再用细得多的粒子填满那片区域。</p>
+							<h2><span class="stop">5</span> <span>选大盒子，还是<wbr/>放大一处</span></h2>
+							<p>大盒子里有数百万个星系，能告诉我们什么是典型的。放大模拟把全部计算资源用在一个星系上，能告诉我们它如何形成和演化。星系周围的一切都保持粗略，但它们的引力仍然计算在内。有些放大模拟走得更远：气体落向中心时，它们不断把气体分得更细，只在需要的地方增加细节。<a href="https://arxiv.org/abs/2309.13115">其中一次模拟</a>就展示在下面，它从宇宙网一直深入到单个黑洞周围的气体吸积盘。途中，它必须更换亚格子物<span class="keep">理的配方。</span></p>
 						</div>
 						<div class="pair pair--wide">
 							<figure>
 								<img src="../images/tour/three-boxes.webp" width="1920" height="1080" alt="三幅由小到大的暗物质方形图，分别标注 TNG50、TNG100 和 TNG300" loading="lazy" decoding="async">
 								<figcaption class="wall-label">
-									<p><cite>三个盒子</cite> 边长约 50、100 和 300 兆秒差距的立方体中的暗物质。最小的盒子细节最精细，仍然包含约 2 万个星系。1 兆秒差距等于 326 万光年</p>
-									<p>图像：Annalisa Pillepich 和 Dylan Nelson， <a href="https://www.tng-project.org/media/">TNG 合作组</a></p>
+									<p><cite>三个盒子</cite>边长约 50、100 和 300 兆秒差距的立方体中的暗物质。最小的盒子细节最精细，仍然包含约 2 万个星系。1 兆秒差距等于 326<span class="keep"> 万光年</span></p>
+									<p>图像：Annalisa Pillepich 和 Dylan Nelson，<a href="https://www.tng-project.org/media/"><span class="keep">TNG 合作组</span></a></p>
 								</figcaption>
 							</figure>
 							<figure>
 								<div class="film">
 									<video controls muted loop playsinline preload="none" width="900" height="900" poster="../images/tour/plunge.webp" aria-label="从宇宙网一路放大到黑洞周围的气体盘">
-										<source src="../videos/tour/plunge.mp4" type="video/mp4">
+										<source data-src="../videos/tour/plunge.mp4" type="video/mp4">
 									</video>
 								</div>
 								<figcaption class="wall-label">
-									<p><cite>俯冲</cite> GIZMO 的一次模拟，2024 年，从宇宙网一直深入到为黑洞供给气体的盘。标尺缩小了一亿倍。中央的暗区是模拟的边界，它到黑洞的距离约为日地距离的 80 倍</p>
-									<p>影片：为本页制作，素材为以下论文中的九幅图， <a href="https://ui.adsabs.harvard.edu/abs/2024OJAp....7E..18H/abstract">Hopkins 等（2024）</a>、 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>，为衔接画面重新上色</p>
+									<p><cite>俯冲</cite> GIZMO 的一次模拟，2024 年，从宇宙网一直深入到为黑洞供给气体的盘。标尺缩小了一亿倍。中央的暗区是模拟的边界，它到黑洞的距离约为日地距离的 <span class="keep">80 倍</span></p>
+									<p>影片：为本页制作，素材为以下论文中的九幅图，<a href="https://ui.adsabs.harvard.edu/abs/2024OJAp....7E..18H/abstract">Hopkins 等（2024）</a>、<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>，为衔接画面<span class="keep">重新上色</span></p>
 								</figcaption>
 							</figure>
 						</div>
@@ -275,57 +441,72 @@
 					<figure class="span">
 						<img src="../images/tour/frontier.webp" srcset="../images/tour/frontier-1000.webp 1000w, ../images/tour/frontier.webp 2000w" sizes="100vw" width="2000" height="1000" alt="Frontier 机房中一排排黑色机柜，上方有蓝色和红色的冷却管道" loading="lazy" decoding="async">
 						<figcaption class="wall-label">
-							<p><cite>Frontier</cite> 美国田纳西州橡树岭国家实验室的超级计算机，Frontier-E 和 Lumina 都在这里运行</p>
-							<p>照片： <a href="https://www.flickr.com/photos/olcf/52117623798/">橡树岭国家实验室 OLCF</a>、 <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>，经裁剪</p>
+							<p><cite>Frontier</cite> 美国田纳西州橡树岭国家实验室的超级计算机，Frontier-E 和 Lumina 都在<span class="keep">这里运行</span></p>
+							<p>照片：<a href="https://www.flickr.com/photos/olcf/52117623798/">橡树岭国家实验室 OLCF</a>、<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a><span class="keep">，经裁剪</span></p>
 						</figcaption>
 					</figure>
 					<div class="container columns">
-						<h2><span class="stop">6</span> <span>交给超级计算机</span></h2>
+						<h2><span class="stop">6</span> <span>交给<wbr/>超级计算机</span></h2>
 						<div class="room-text">
-							<p>然后程序开始运行，短则一周，长则数月。空间分给成千上万个处理器，时间则以不等的步长推进。拥挤处的气体需要的时间步长，比空洞中的气体短得多。</p>
-							<p>MillenniumTNG 让 122,880 个核心连续运行了 57 天，并用 180 TB 内存来装下它的宇宙。Frontier-E 几乎占用了整台 Frontier，运行一周多，途中写出了超过 100 PB 的数据。</p>
+							<p>然后程序开始运行，短则一周，长则数月。这项工作远非一台计算机所能胜任，因此空间被分给数十万个处理器。每个处理器照看自己的那一块，并不断与其他处理器<span class="keep">交换信息。</span></p>
+							<p>最大的模拟会占满世界上一些最大的超级计算机。它们需要的不只是速度：整个模拟宇宙必须同时装进内存，结果也必须<span class="keep">保存下来。</span></p>
+							<p>两个例子可以说明这样的规模。MillenniumTNG 让 122,880 个核心连续运行了 57 天，并用 180 TB 内存来装下它的宇宙。Frontier-E 几乎占用了田纳西州的整台超级计算机 Frontier，运行一周多，途中写出了超过 100 PB<span class="keep"> 的数据。</span></p>
 						</div>
 					</div>
 					<div class="container runs">
 						<table>
-							<caption>2005 年至 2026 年的六个模拟。边长按今天的尺度计算。2005 年一个核时能完成的计算量，远少于现在。Frontier 的一个节点时则包含 64 个核心和四块图形处理器。</caption>
+							<caption>2005 年至 2026 年的六个模拟。边长按今天的尺度计算。2005 年一个核时能完成的计算量，远少于现在。Frontier 的一个节点时则包含 64 个核心和四块图形处理器。</caption>
 							<thead><tr><th scope="col">模拟</th><th scope="col">年份</th><th scope="col">粒子和单元数</th><th scope="col">边长</th><th scope="col">计算机</th><th scope="col">核时</th></tr></thead>
 							<tbody>
-								<tr><th scope="row">Millennium</th><td data-name="年份">2005</td><td data-name="粒子和单元数">100 亿</td><td data-name="边长">685 Mpc</td><td data-name="计算机">IBM p690，加兴</td><td data-name="核时">35 万</td></tr>
-								<tr><th scope="row">Illustris</th><td data-name="年份">2014</td><td data-name="粒子和单元数">120 亿</td><td data-name="边长">107 Mpc</td><td data-name="计算机">CURIE 和 SuperMUC</td><td data-name="核时">1900 万</td></tr>
-								<tr><th scope="row">TNG50</th><td data-name="年份">2019</td><td data-name="粒子和单元数">200 亿</td><td data-name="边长">52 Mpc</td><td data-name="计算机">Hazel Hen，斯图加特</td><td data-name="核时">1.3 亿</td></tr>
-								<tr><th scope="row">MillenniumTNG</th><td data-name="年份">2023</td><td data-name="粒子和单元数">1610 亿</td><td data-name="边长">738 Mpc</td><td data-name="计算机">SuperMUC-NG，加兴</td><td data-name="核时">1.7 亿</td></tr>
-								<tr><th scope="row">Frontier-E</th><td data-name="年份">2025</td><td data-name="粒子和单元数">4 万亿</td><td data-name="边长">4,656 Mpc</td><td data-name="计算机">Frontier，橡树岭</td><td data-name="核时">170 万节点时</td></tr>
-								<tr><th scope="row">Lumina</th><td data-name="年份">2026</td><td data-name="粒子和单元数">4320 亿</td><td data-name="边长">500 Mpc</td><td data-name="计算机">Frontier，橡树岭</td><td data-name="核时">未公布</td></tr>
+								<tr><th scope="row">Millennium</th><td data-name="年份">2005</td><td data-name="粒子和单元数">100 亿</td><td data-name="边长">685 Mpc</td><td data-name="计算机">IBM p690，加兴</td><td data-name="核时">35 万</td></tr>
+								<tr><th scope="row">Illustris</th><td data-name="年份">2014</td><td data-name="粒子和单元数">120 亿</td><td data-name="边长">107 Mpc</td><td data-name="计算机">CURIE 和 SuperMUC</td><td data-name="核时">1900 万</td></tr>
+								<tr><th scope="row">TNG50</th><td data-name="年份">2019</td><td data-name="粒子和单元数">200 亿</td><td data-name="边长">52 Mpc</td><td data-name="计算机">Hazel Hen，斯图加特</td><td data-name="核时">1.3 亿</td></tr>
+								<tr><th scope="row">MillenniumTNG</th><td data-name="年份">2023</td><td data-name="粒子和单元数">1610 亿</td><td data-name="边长">738 Mpc</td><td data-name="计算机">SuperMUC-NG，加兴</td><td data-name="核时">1.7 亿</td></tr>
+								<tr><th scope="row">Frontier-E</th><td data-name="年份">2025</td><td data-name="粒子和单元数">4 万亿</td><td data-name="边长">4,656 Mpc</td><td data-name="计算机">Frontier，橡树岭</td><td data-name="核时">170 万节点时</td></tr>
+								<tr><th scope="row">Lumina</th><td data-name="年份">2026</td><td data-name="粒子和单元数">4320 亿</td><td data-name="边长">500 Mpc</td><td data-name="计算机">Frontier，橡树岭</td><td data-name="核时">未公布</td></tr>
 							</tbody>
 						</table>
 					</div>
 				</section>
 
-				<section class="room" id="light">
+				<section class="room room--flush" id="light">
+					<figure class="span">
+						<div class="film" data-names="0.00:暗物质|3.40:气体|8.00:温度|12.60:重元素|17.20:恒星|21.80:二次电离氦" data-credits="26.60">
+							<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/views.webp" aria-label="模拟宇宙中的同一个区域，依次显示暗物质、气体、温度、重元素、恒星和氦">
+								<source data-src="../videos/tour/phone/views.mp4" media="(max-width: 736px), (max-height: 480px)" type="video/mp4">
+								<source data-src="../videos/tour/views.mp4" type="video/mp4">
+							</video>
+						</div>
+						<figcaption class="wall-label">
+							<p><cite>同一个宇宙，多种面貌</cite> Lumina 模拟中的同一个区域，时间是大爆炸后 15 亿年，依次显示暗物质、气体、温度、重元素、恒星和电离氦。画面宽度从 70 兆秒差距收窄到 35 <span class="keep">兆秒差距</span></p>
+							<p>影片：Xuejian Shen 与 <a href="https://lumina-simulation.com/"><span class="keep">Lumina 合作组</span></a></p>
+						</figcaption>
+					</figure>
 					<div class="container split">
 						<div class="room-text">
-							<h2><span class="stop">7</span> <span>把物质变成光</span></h2>
-							<p>模拟完成后，得到的是一份记录位置、质量和温度的清单。要像望远镜那样看它，先按每个恒星粒子的年龄赋予它相应的星光，再由另一个程序追踪这些光，计算它们在到达相机之前如何被尘埃散射和吸收。</p>
-							<p>这些星系中的棕色条带是尘埃，蓝色区域是年轻恒星。没有人把它们画上去，它们的位置都由模拟决定。</p>
+							<h2><span class="stop">7</span> <span>把物质<wbr/>变成光</span></h2>
+							<p>模拟完成后，得到的是一份很长的数字清单，例如每一小份物质的位置、质量和温度。每一种量都可以画成同一个地方的一幅图。望远镜无法直接看到其中任何一种，它看<span class="keep">到的是光。</span></p>
+							<p>通常由另一类程序来计算这些光。恒星发出什么样的光，取决于年龄和成分。气体也会发光，从射电波到 X 射线，每一种光都突出处于不同状态的气体。程序随后追踪光向外传播的过程，沿途的气体和尘埃会吸收它、散射它，或者把它变成另一种颜色<span class="keep">再发出去。</span></p>
+							<p>这叫作辐射转移。星光下的图像、发光氢气的分布图，以及高温星系团的 X 射线图像，各自需要不<span class="keep">同的方法。</span></p>
+							<p>这里展示的星系都是星光下的图像。棕色条带是尘埃，蓝色区域是年轻恒星。没有人把它们画上去，它们的位置都由<span class="keep">模拟决定。</span></p>
 						</div>
 						<figure>
 							<div class="film">
 								<video controls muted loop playsinline preload="none" width="1080" height="1080" poster="../images/tour/starlight.webp" aria-label="两个模拟星系相撞，最后成为一个旋涡星系">
-									<source src="../videos/tour/starlight.mp4" type="video/mp4">
+									<source data-src="../videos/tour/starlight.mp4" type="video/mp4">
 								</video>
 							</div>
 							<figcaption class="wall-label">
-								<p><cite>星光中的碰撞</cite> 两个星系并合，最后成为一个旋涡星系，24 秒展示约 15 亿年。光滑粒子，SWIFT 程序，2026 年</p>
-								<p>影片：Filip Huško 和 James Trayford， <a href="https://colibre.strw.leidenuniv.nl/videos.html">COLIBRE 团队（Schaye 等 2026）</a>、 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>，经裁剪和剪短</p>
+								<p><cite>星光中的碰撞</cite>两个星系并合，最后成为一个旋涡星系，24 秒展示约 15 亿年。光滑粒子，SWIFT 程序，20<span class="keep">26 年</span></p>
+								<p>影片：Filip Huško 和 James Trayford，<a href="https://colibre.strw.leidenuniv.nl/videos.html">COLIBRE 团队（Schaye 等 2026）</a>、<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>，经裁<span class="keep">剪和剪短</span></p>
 							</figcaption>
 						</figure>
 					</div>
 					<figure class="span wall">
 						<img src="../images/tour/galaxy-wall.webp" srcset="../images/tour/galaxy-wall-1000.webp 1000w, ../images/tour/galaxy-wall.webp 2000w" sizes="100vw" width="2000" height="888" alt="由数百个模拟星系排成的图，有的呈圆形，有的是旋涡星系，有的侧对我们" loading="lazy" decoding="async">
 						<figcaption class="wall-label">
-							<p><cite>星系墙</cite> TNG50 中的几百个星系在今天的样子，已计入尘埃的影响</p>
-							<p>图像：Dylan Nelson 和 Vicente Rodriguez-Gomez， <a href="https://www.tng-project.org/media/">TNG 合作组</a>，经裁剪</p>
+							<p><cite>星系墙</cite> TNG50 中的几百个星系在今天的样子，已计入尘<span class="keep">埃的影响</span></p>
+							<p>图像：Dylan Nelson 和 Vicente Rodriguez-Gomez，<a href="https://www.tng-project.org/media/"><span class="keep">TNG 合作组</span></a><span class="keep">，经裁剪</span></p>
 						</figcaption>
 					</figure>
 				</section>
@@ -339,15 +520,45 @@
 								<img class="compare-top" src="../images/tour/sky-hubble.webp" width="954" height="954" alt="哈勃空间望远镜拍摄的真实深场图像，黑色背景上布满小星系" loading="lazy" decoding="async">
 							</div>
 							<figcaption class="wall-label">
-								<p><cite>两片天空</cite> 哈勃极深场，以及用 Illustris 生成的同类天区</p>
-								<p>图像：NASA、ESA、STScI、Illingworth 等（2013），以及 <a href="https://www.illustris-project.org/media/">Illustris 合作组</a></p>
+								<p><cite>两片天空</cite>哈勃极深场，以及用 Illustris 生成的<span class="keep">同类天区</span></p>
+								<p>图像：NASA、ESA、STScI、Illingworth 等（2013），以及 <a href="https://www.illustris-project.org/media/"><span class="keep">Illustris 合作组</span></a></p>
 							</figcaption>
 						</figure>
 						<div class="room-text">
-							<h2><span class="stop">8</span> <span>与真实的天空对照</span></h2>
-							<p>左右拖动分界线。一边是真实宇宙的照片，另一边来自计算机。它们是不同的天区，所以请比较整体特征，不必寻找同一个星系。</p>
-							<p>Illustris 团队发现，两者在星系的数量、颜色、大小和形状上惊人地相似。不一致的地方更有启发。Illustris 中小星系的恒星年龄是观测值的两到三倍，说明它们形成得太早。</p>
-							<p>这个领域就是这样前进的。模型先用少数几个观测事实来校准，再用其他所有观测来检验，在失败的地方重新建造。</p>
+							<h2><span class="stop">8</span> <span>与真实的<wbr/>天空对照</span></h2>
+							<p>左右拖动分界线。一边是真实宇宙的照片，另一边来自计算机。它们是不同的天区，所以请比较整体特征，不必寻找同<span class="keep">一个星系。</span></p>
+							<p>Illustris 团队发现，两者在星系的数量、颜色、大小和形状上惊人地相似。不一致的地方更有启发。Illustris 中小星系的恒星年龄是观测值的两到三倍，说明它们形<span class="keep">成得太早。</span></p>
+							<p>这个领域就是这样前进的。模型先用少数几个观测事实来校准，再用其他所有观测来检验，在失败的地方<span class="keep">重新建造。</span></p>
+						</div>
+					</div>
+					<figure class="span wall" id="deep">
+						<img src="../images/tour/deep.webp" srcset="../images/tour/deep-1000.webp 1000w, ../images/tour/deep.webp 1920w, ../images/tour/deep-3840.webp 3840w" sizes="100vw" width="1920" height="1080" alt="黑色背景上散布着数百个白色、米色和蓝色的小星系，还有几个带六道长芒的红色光点" loading="lazy" decoding="async">
+						<figcaption class="wall-label">
+							<p><cite>Lumina 的深空</cite>模仿一台镜面宽度为三倍的韦布望远镜所拍的图像。图中有一千多个星系，全都来自宇宙最初的 22 亿年。这片天区的宽度约为满月的十四分之一。真实照片中占据大片画面的较近星系没有包括在内，类星体的光只是<span class="keep">粗略估计</span></p>
+							<p>图像：Xuejian Shen 与 <a href="https://lumina-simulation.com/"><span class="keep">Lumina 合作组</span></a>，制作使用 <a href="https://arxiv.org/abs/2508.03888">Synthesizer</a>、BPASS、Cloudy 和 STPSF。<a href="../images/tour/deep-full.webp" target="_blank" rel="noopener"><span class="keep">打开原尺寸图像</span></a></p>
+						</figcaption>
+					</figure>
+					<div class="container columns">
+						<h2>现在轮到 Lumina</h2>
+						<div class="room-text">
+							<p>这是用我们自己的模拟做的同样检验。先从模拟中形成的恒星出发，按照配方，给每一群恒星加上它们在那个年龄应当发出的光。光在传向我们的途中被膨胀的空间拉长，最后由韦布相机的模型<span class="keep">记录下来。</span></p>
+							<p>这么年轻的星系个头很小，常常呈团块状，因为许多星系仍在合并。蓝色的斑点是其中最年<span class="keep">轻的恒星。</span></p>
+							<p>带长芒的光点是类星体，也就是正在吞噬气体的大质量黑洞。这些星芒并不是天空中真实存在的东西，而是在望远镜内部形成的。光经过韦布望远镜六边形镜片的边缘，以及镜片前方的支架时，会略微弯折，把非常亮的点扩散成星形。我们的相机模型重现了<span class="keep">这种效应。</span></p>
+						</div>
+					</div>
+					<figure class="span wall" id="lens">
+						<img src="../images/tour/lens.webp" srcset="../images/tour/lens-1000.webp 1000w, ../images/tour/lens.webp 1920w, ../images/tour/lens-3840.webp 3840w" sizes="100vw" width="1920" height="1080" alt="黑色背景上星系团的浅色星系，周围弯着长长的橙色光弧" loading="lazy" decoding="async">
+						<figcaption class="wall-label">
+							<p><cite>透过宇宙透镜<wbr/>看 Lumina</cite> 模仿一台镜面宽一倍的韦布望远镜所拍的图像。橙色的光弧和小点是 Lumina 中处于宇宙最初 22 亿年的星系。第 2 站中最重的星系团在五十亿年前的样子就在前方，它的暗物质弯折了这些星系的光。那次模拟没有恒星，所以浅色星系和它们之间的微光都是画上去的，其中大多数位于模拟中的暗物质团块里。观看角度和背景天区经过挑选，以便形成长长的光弧。光弧中最细的纹理是随机的，两者之间的星系没有包括在内，类星体的光只是<span class="keep">粗略估计</span></p>
+							<p>图像：Xuejian Shen 与 <a href="https://lumina-simulation.com/"><span class="keep">Lumina 合作组</span></a>，制作使用 <a href="https://arxiv.org/abs/2508.03888">Synthesizer</a>、BPASS、Cloudy 和 STPSF。<a href="../images/tour/lens-full.webp" target="_blank" rel="noopener"><span class="keep">打开原尺寸图像</span></a></p>
+						</figcaption>
+					</figure>
+					<div class="container columns">
+						<h2>让引力<wbr/>充当透镜</h2>
+						<div class="room-text">
+							<p>质量会弯折光的路径。大型星系团的质量极大，能起到透镜的作用。它背后遥远的星系看起来更大、更亮，有些还被拉成长<span class="keep">长的光弧。</span></p>
+							<p>有些星系还会出现不止一次。请看靠近顶部的那个断开的圆环，找一块旁边带着红点的亮斑：圆环顶端有一块，右侧有一块，环内左侧还有一块。这三块其实是同一个星系，它的光沿着几条不同的路径到达我们这里。那个红点是它<span class="keep">的类星体。</span></p>
+							<p>真实的星系团也是如此。天文学家根据光弧称出星系团的质量，暗物质也包括在内，还借助它们寻找原本连韦布望远镜也看不到的暗弱星系。这趟参观的终点就是这样一<span class="keep">个星系团。</span></p>
 						</div>
 					</div>
 				</section>
@@ -355,123 +566,512 @@
 				<section class="room" id="next">
 					<div class="container">
 						<div class="room-head">
-							<h2>这个领域走到了哪里</h2>
-							<p>每个模拟都要取舍。大盒子能捕捉到罕见的巨型星系，也能给出可靠的平均情况。精细的分辨率则能看清每个星系如何运转。目前还没有计算机能两者兼顾，所以图中有一角是空的。</p>
+							<h2>这个领域<wbr/>走到了哪里</h2>
+							<p>每个模拟都要取舍。大盒子能捕捉到罕见的巨型星系，也能给出可靠的平均情况。精细的分辨率则能看清每个星系如何运转。目前还没有计算机能两者兼顾，所以图中有一<span class="keep">角是空的。</span></p>
+							<p>包含多少物理过程也要花费计算时间。最简单的模拟只算引力。有些加入气体，也就有了恒星和黑洞。最费时的还要追踪光在气体<span class="keep">中的传播。</span></p>
+							<p>想查找这些模拟或另外数百个模拟，可以打开 <a href="https://www.christopherlovell.co.uk/cosmo-carta/">Cosmo Carta</a>，这是天文学家 Chris Lovell 维护的一张交<span class="keep">互式图表。</span></p>
 						</div>
 						<figure class="field">
 							<ul class="keys">
-								<li><span class="key"></span>运行到今天</li>
-								<li><span class="key key--early"></span>在宇宙年轻时停止</li>
-								<li><span class="key key--ours"></span>THESAN 和 Lumina，我参与的项目</li>
+								<li><span class="key key--dmo"></span>只有引力</li>
+								<li><span class="key key--hyd"></span>引力和气体</li>
+								<li><span class="key key--rhd"></span>引力、气体和光</li>
+								<li><span class="key key--box"></span>完整的盒子</li>
+								<li><span class="key key--zoom"></span>放大其中一处</li>
+								<li><span class="key key--ours"></span>我参与的模拟</li>
 							</ul>
+							<p class="swipe swipe--chart">左右滑动可看到<span class="keep">其余部分</span></p>
 							<div class="chart" tabindex="0" role="group" aria-label="模拟盒子对比图">
-								<svg viewbox="0 0 1100 640" role="img" aria-label="16 个模拟盒子的边长与单份气体质量对比图。盒子越大，每份气体往往越重。既大又精细的那一角是空的。">
+								<svg viewbox="0 0 1100 640" role="img" aria-label="图中标出 24 个模拟的名字，另有许多以淡色标记显示，按宽度和单个暗物质粒子的质量排列。越宽的模拟，粒子往往越重。既宽又精细的那个角落是空的。计算光的模拟以金色突出显示，其中 Lumina 最宽。">
 									<g class="grid">
-										<path d="M100 92H1080" />
-										<path d="M100 196H1080" />
-										<path d="M100 300H1080" />
-										<path d="M100 404H1080" />
-										<path d="M100 508H1080" />
+										<path d="M100 67H1080" />
+										<path d="M100 177H1080" />
+										<path d="M100 286H1080" />
+										<path d="M100 396H1080" />
+										<path d="M100 505H1080" />
 										<path d="M100 40V560" />
-										<path d="M427 40V560" />
-										<path d="M753 40V560" />
-										<path d="M1080 40V560" />
+										<path d="M278 40V560" />
+										<path d="M456 40V560" />
+										<path d="M635 40V560" />
+										<path d="M813 40V560" />
+										<path d="M991 40V560" />
 									</g>
 									<g class="ticks">
-										<text x="88" y="97" text-anchor="end">10 万</text>
-										<text x="88" y="201" text-anchor="end">100 万</text>
-										<text x="88" y="305" text-anchor="end">1000 万</text>
-										<text x="88" y="409" text-anchor="end">1 亿</text>
-										<text x="88" y="513" text-anchor="end">10 亿</text>
-										<text x="100" y="586" text-anchor="middle">10</text>
-										<text x="427" y="586" text-anchor="middle">100</text>
-										<text x="753" y="586" text-anchor="middle">1,000</text>
-										<text x="1100" y="586" text-anchor="end">10,000</text>
+										<text x="88" y="72" text-anchor="end">100</text>
+										<text x="88" y="182" text-anchor="end">10,000</text>
+										<text x="88" y="291" text-anchor="end">100 万</text>
+										<text x="88" y="401" text-anchor="end">1 亿</text>
+										<text x="88" y="510" text-anchor="end">100 亿</text>
+										<text x="100" y="586" text-anchor="middle">0.1</text>
+										<text x="278" y="586" text-anchor="middle">1</text>
+										<text x="456" y="586" text-anchor="middle">10</text>
+										<text x="635" y="586" text-anchor="middle">100</text>
+										<text x="813" y="586" text-anchor="middle">1,000</text>
+										<text x="991" y="586" text-anchor="middle">10,000</text>
 									</g>
-									<text class="axis" x="0" y="18">单份气体的质量（以太阳质量计），越往上越精细</text>
-									<text class="axis" x="1080" y="622" text-anchor="end">盒子边长（百万秒差距）</text>
+									<text class="axis" x="0" y="18">单个暗物质粒子的质量（以太阳质量计），越轻越靠上</text>
+									<text class="axis" x="1080" y="622" text-anchor="end">盒子或放大区域的宽度（兆秒差距）</text>
 									<text class="corner" x="1064" y="82" text-anchor="end">还没有人到达这一角</text>
+									<defs><lineargradient id="reach" gradientunits="userSpaceOnUse" x1="250" y1="520" x2="560" y2="200"><stop offset="0" stop-color="#f2b134" stop-opacity="0" /><stop offset="1" stop-color="#f2b134" stop-opacity=".17" /></lineargradient></defs>
+									<path class="reach" d="M100 41.0H185.0V115.6H192.4V136.6H278.2V165.1H280.7V165.3H305.8V198.5H383.4V202.2H417.4V215.5H629.8V261.3H630.1V313.4H631.0V341.9H662.1V356.3H759.1V560H100Z" />
+									<path class="edge" d="M100 41.0H185.0V115.6H192.4V136.6H278.2V165.1H280.7V165.3H305.8V198.5H383.4V202.2H417.4V215.5H629.8V261.3H630.1V313.4H631.0V341.9H662.1V356.3H759.1V560" />
+									<text class="edge-name" x="646" y="252">计算光的模拟目前到达的边界</text>
+									<g class="others">
+										<circle class="dmo" cx="482.0" cy="492.0" r="2.8"><title>Frenk-1988-EFLAT, 1988</title></circle>
+										<circle class="dmo" cx="515.0" cy="411.0" r="2.8"><title>ART-LCDM15-1999, 1999</title></circle>
+										<circle class="dmo" cx="515.0" cy="460.0" r="2.8"><title>ART-LCDM15-1997, 1997</title></circle>
+										<circle class="dmo" cx="541.0" cy="237.0" r="2.8"><title>Cosmogrid, 2013</title></circle>
+										<circle class="dmo" cx="541.0" cy="384.0" r="2.8"><title>Bode-2001-WDM, 2001</title></circle>
+										<circle class="dmo" cx="609.0" cy="411.0" r="2.8"><title>Reed-2003, 2003</title></circle>
+										<circle class="dmo" cx="623.0" cy="461.0" r="2.8"><title>ART-LCDM60, 1999</title></circle>
+										<circle class="dmo" cx="635.0" cy="258.0" r="2.8"><title>COLIBRE-L100m5_DMO, 2025</title></circle>
+										<circle class="dmo" cx="635.0" cy="484.0" r="2.8"><title>Klypin-1997-CDM, 1997</title></circle>
+										<circle class="dmo" cx="635.0" cy="525.0" r="2.8"><title>Gelb+Bertschinger-1994, 1994</title></circle>
+										<circle class="dmo" cx="637.0" cy="325.0" r="2.8"><title>nu2GC-H2, 2015</title></circle>
+										<circle class="dmo" cx="645.0" cy="432.0" r="2.8"><title>ART-LCDM80, 2004</title></circle>
+										<circle class="dmo" cx="659.0" cy="445.0" r="2.8"><title>HOT1, 2004</title></circle>
+										<circle class="dmo" cx="662.0" cy="341.0" r="2.8"><title>Millennium-II, 2009</title></circle>
+										<circle class="dmo" cx="662.0" cy="448.0" r="2.8"><title>Jing+Suto-2002-L100, 2002</title></circle>
+										<circle class="dmo" cx="662.0" cy="497.0" r="2.8"><title>Jing-1998-L100, 1998</title></circle>
+										<circle class="dmo" cx="665.0" cy="433.0" r="2.8"><title>CAMELS-SAM, 2023</title></circle>
+										<circle class="dmo" cx="666.0" cy="485.0" r="2.8"><title>Gross-1998, 1998</title></circle>
+										<circle class="dmo" cx="666.0" cy="501.0" r="2.8"><title>GalICS-2003, 2003</title></circle>
+										<circle class="dmo" cx="670.0" cy="472.0" r="2.8"><title>GIF2, 2004</title></circle>
+										<circle class="dmo" cx="675.0" cy="522.0" r="2.8"><title>GIF-SCDM, 1999</title></circle>
+										<circle class="dmo" cx="688.0" cy="307.0" r="2.8"><title>COLIBRE-L200m6_DMO, 2025</title></circle>
+										<circle class="dmo" cx="688.0" cy="472.0" r="2.8"><title>Yahagi-2004-L140, 2004</title></circle>
+										<circle class="dmo" cx="688.0" cy="519.0" r="2.8"><title>Dietrich+Hartlap-2010, 2010</title></circle>
+										<circle class="dmo" cx="689.0" cy="522.0" r="2.8"><title>GIF-LCDM, 1999</title></circle>
+										<circle class="dmo" cx="691.0" cy="293.0" r="2.8"><title>Shin-Uchuu, 2021</title></circle>
+										<circle class="dmo" cx="692.0" cy="424.0" r="2.8"><title>TCS-2012, 2012</title></circle>
+										<circle class="dmo" cx="719.0" cy="400.0" r="2.8"><title>Sahyadri, 2026</title></circle>
+										<circle class="dmo" cx="726.0" cy="553.0" r="2.8"><title>Sato-2009, 2009</title></circle>
+										<circle class="dmo" cx="728.0" cy="505.0" r="2.8"><title>Petri-2016, 2016</title></circle>
+										<circle class="dmo" cx="730.0" cy="560.0" r="2.8"><title>Virgo-LCDM, 1998</title></circle>
+										<circle class="dmo" cx="733.0" cy="411.0" r="2.8"><title>Bolshoi, 2011</title></circle>
+										<circle class="dmo" cx="736.0" cy="415.0" r="2.8"><title>Bolshoi-Planck, 2016</title></circle>
+										<circle class="dmo" cx="742.0" cy="357.0" r="2.8"><title>COLIBRE-L400m7_DMO, 2025</title></circle>
+										<circle class="dmo" cx="744.0" cy="494.0" r="2.8"><title>HOT2, 2004</title></circle>
+										<circle class="dmo" cx="747.0" cy="526.0" r="2.8"><title>Jing-2002-L300, 2002 (+1)</title></circle>
+										<circle class="dmo" cx="752.0" cy="481.0" r="2.8"><title>Wambsganss-2004-TPM, 2004</title></circle>
+										<circle class="dmo" cx="757.0" cy="534.0" r="2.8"><title>e-MANTIS, 2024</title></circle>
+										<circle class="dmo" cx="759.0" cy="410.0" r="2.8"><title>Lumina-DM-3000, 2026</title></circle>
+										<circle class="dmo" cx="759.0" cy="459.0" r="2.8"><title>Lumina-DM-1500, 2026</title></circle>
+										<circle class="dmo" cx="772.0" cy="433.0" r="2.8"><title>mini-Uchuu, 2021</title></circle>
+										<circle class="dmo" cx="773.0" cy="404.0" r="2.8"><title>SMDPL, 2016</title></circle>
+										<circle class="dmo" cx="773.0" cy="447.0" r="2.8"><title>Chinchilla, 2019</title></circle>
+										<circle class="dmo" cx="774.0" cy="381.0" r="2.8"><title>Iliev-2014-L425, 2014</title></circle>
+										<circle class="dmo" cx="783.0" cy="559.0" r="2.8"><title>Virgo-VLS, 2001</title></circle>
+										<circle class="dmo" cx="786.0" cy="457.0" r="2.8"><title>MS-W7, 2013</title></circle>
+										<circle class="dmo" cx="789.0" cy="460.0" r="2.8"><title>VVV-L0, 2020</title></circle>
+										<circle class="dmo" cx="789.0" cy="512.0" r="2.8"><title>FORGE, 2022</title></circle>
+										<circle class="dmo" cx="789.0" cy="514.0" r="2.8"><title>MassiveNuS, 2018</title></circle>
+										<circle class="dmo" cx="790.0" cy="476.0" r="2.8"><title>AbacusSummit-small, 2021</title></circle>
+										<circle class="dmo" cx="792.0" cy="337.0" r="2.8"><title>Ultramarine, 2022</title></circle>
+										<circle class="dmo" cx="795.0" cy="406.0" r="2.8"><title>P-Millennium, 2019</title></circle>
+										<circle class="dmo" cx="798.0" cy="424.0" r="2.8"><title>nu2GC-M, 2015</title></circle>
+										<circle class="dmo" cx="805.0" cy="527.0" r="2.8"><title>DEUSS-648, 2010</title></circle>
+										<circle class="dmo" cx="813.0" cy="446.0" r="2.8"><title>FLAMINGO-L1_m8_DMO, 2023</title></circle>
+										<circle class="dmo" cx="813.0" cy="496.0" r="2.8"><title>FLAMINGO-L1_m9_DMO, 2023</title></circle>
+										<circle class="dmo" cx="813.0" cy="545.0" r="2.8"><title>FLAMINGO-L1_m10_DMO, 2023</title></circle>
+										<circle class="dmo" cx="816.0" cy="442.0" r="2.8"><title>Roadrunner-Universe, 2009</title></circle>
+										<circle class="dmo" cx="820.0" cy="544.0" r="2.8"><title>HOT-1024, 2004</title></circle>
+										<circle class="dmo" cx="824.0" cy="448.0" r="2.8"><title>ds14_g_800, 2014</title></circle>
+										<circle class="dmo" cx="833.0" cy="405.0" r="2.8"><title>Q-Continuum, 2015</title></circle>
+										<circle class="dmo" cx="833.0" cy="555.0" r="2.8"><title>Coyote-Universe, 2010</title></circle>
+										<circle class="dmo" cx="840.0" cy="475.0" r="2.8"><title>Jubilee-1Gpc, 2013</title></circle>
+										<circle class="dmo" cx="840.0" cy="510.0" r="2.8"><title>MultiDark-MDR1, 2012</title></circle>
+										<circle class="dmo" cx="840.0" cy="560.0" r="2.8"><title>Indra, 2021 (+1)</title></circle>
+										<circle class="dmo" cx="843.0" cy="387.0" r="2.8"><title>Farpoint, 2022</title></circle>
+										<circle class="dmo" cx="843.0" cy="485.0" r="2.8"><title>Kun, 2025</title></circle>
+										<circle class="dmo" cx="843.0" cy="515.0" r="2.8"><title>DarkQuest-HR, 2019</title></circle>
+										<circle class="dmo" cx="844.0" cy="431.0" r="2.8"><title>Discovery, 2025</title></circle>
+										<circle class="dmo" cx="844.0" cy="470.0" r="2.8"><title>MDPL2, 2016</title></circle>
+										<circle class="dmo" cx="844.0" cy="488.0" r="2.8"><title>EuclidEmulator2, 2021</title></circle>
+										<circle class="dmo" cx="844.0" cy="544.0" r="2.8"><title>Aemulus-nu, 2023</title></circle>
+										<circle class="dmo" cx="851.0" cy="424.0" r="2.8"><title>nu2GC-L, 2015</title></circle>
+										<circle class="dmo" cx="858.0" cy="442.0" r="2.8"><title>TianNu, 2017</title></circle>
+										<circle class="dmo" cx="860.0" cy="553.0" r="2.8"><title>BASICC, 2008</title></circle>
+										<circle class="dmo" cx="861.0" cy="531.0" r="2.8"><title>EuclidEmulator1, 2019</title></circle>
+										<circle class="dmo" cx="870.0" cy="507.0" r="2.8"><title>Mira-Titan, 2016</title></circle>
+										<circle class="dmo" cx="878.0" cy="497.0" r="2.8"><title>ds14_g_1600, 2014</title></circle>
+										<circle class="dmo" cx="891.0" cy="507.0" r="2.8"><title>Horizon-4pi, 2009</title></circle>
+										<circle class="dmo" cx="892.0" cy="446.0" r="2.8"><title>FLAMINGO-10K, 2025</title></circle>
+										<circle class="dmo" cx="892.0" cy="496.0" r="2.8"><title>FLAMINGO-L2p8_m9_DMO, 2023</title></circle>
+										<circle class="dmo" cx="897.0" cy="476.0" r="2.8"><title>AbacusSummit-base, 2021</title></circle>
+										<circle class="dmo" cx="898.0" cy="450.0" r="2.8"><title>MTNG3000, 2025</title></circle>
+										<circle class="dmo" cx="914.0" cy="433.0" r="2.8"><title>HyperMillennium, 2025</title></circle>
+										<circle class="dmo" cx="914.0" cy="535.0" r="2.8"><title>BigMDPL, 2016</title></circle>
+										<circle class="dmo" cx="922.0" cy="501.0" r="2.8"><title>Millennium-XXL, 2012</title></circle>
+										<circle class="dmo" cx="927.0" cy="511.0" r="2.8"><title>Horizon-Run-4, 2015</title></circle>
+										<circle class="dmo" cx="927.0" cy="539.0" r="2.8"><title>MICE-GC, 2015</title></circle>
+										<circle class="dmo" cx="928.0" cy="443.0" r="2.8"><title>Cosmo-π, 2020</title></circle>
+										<circle class="dmo" cx="929.0" cy="474.0" r="2.8"><title>Outer Rim, 2019</title></circle>
+										<circle class="dmo" cx="932.0" cy="467.0" r="2.8"><title>FRONTIER-E-GO, 2026</title></circle>
+										<circle class="dmo" cx="938.0" cy="483.0" r="2.8"><title>Last Journey, 2021</title></circle>
+										<circle class="dmo" cx="946.0" cy="531.0" r="2.8"><title>HalfDome, 2024</title></circle>
+										<circle class="dmo" cx="946.0" cy="545.0" r="2.8"><title>FLAMINGO-L5p6_m10_DMO, 2023</title></circle>
+										<circle class="dmo" cx="947.0" cy="481.0" r="2.8"><title>Flagship-1, 2017</title></circle>
+										<circle class="dmo" cx="999.0" cy="555.0" r="2.8"><title>AbacusSummit-huge, 2021</title></circle>
+										<circle class="dmo" cx="1003.0" cy="547.0" r="2.8"><title>Dark Sky, 2014</title></circle>
+										<path class="dmo" d="M315.0 173.4L318.6 177.0 315.0 180.6 311.4 177.0Z"><title>Aquarius-L2, 2008</title></path>
+										<path class="dmo" d="M350.0 243.4L353.6 247.0 350.0 250.6 346.4 247.0Z"><title>ELVIS, 2014</title></path>
+										<path class="dmo" d="M395.0 261.4L398.6 265.0 395.0 268.6 391.4 265.0Z"><title>Symphony, 2023</title></path>
+										<path class="dmo" d="M454.0 279.4L457.6 283.0 454.0 286.6 450.4 283.0Z"><title>Phoenix-A-1, 2012</title></path>
+										<path class="dmo" d="M454.0 328.4L457.6 332.0 454.0 335.6 450.4 332.0Z"><title>Phoenix-L2, 2012</title></path>
+										<path class="dmo" d="M483.0 128.4L486.6 132.0 483.0 135.6 479.4 132.0Z"><title>VVV-L2, 2020</title></path>
+										<path class="dmo" d="M563.0 239.4L566.6 243.0 563.0 246.6 559.4 243.0Z"><title>COCO, 2016</title></path>
+										<path class="dmo" d="M621.0 275.4L624.6 279.0 621.0 282.6 617.4 279.0Z"><title>VVV-L1, 2020</title></path>
+										<circle class="hyd" cx="385.0" cy="165.0" r="2.8"><title>FiBY_S, 2013</title></circle>
+										<circle class="hyd" cx="397.0" cy="294.0" r="2.8"><title>CMOR-1994, 1994</title></circle>
+										<circle class="hyd" cx="400.0" cy="264.0" r="2.8"><title>SH03-R4, 2003</title></circle>
+										<circle class="hyd" cx="403.0" cy="319.0" r="2.8"><title>Yepes-1997, 1997</title></circle>
+										<circle class="hyd" cx="453.0" cy="355.0" r="2.8"><title>Machacek-2000, 2000</title></circle>
+										<circle class="hyd" cx="453.0" cy="366.0" r="2.8"><title>Zhang-1997, 1997</title></circle>
+										<circle class="hyd" cx="456.0" cy="419.0" r="2.8"><title>Tissera-1997, 1997</title></circle>
+										<circle class="hyd" cx="474.0" cy="291.0" r="2.8"><title>EAGLE-L012N0376, 2015</title></circle>
+										<circle class="hyd" cx="484.0" cy="313.0" r="2.8"><title>SH03-Q5, 2003</title></circle>
+										<circle class="hyd" cx="493.0" cy="259.0" r="2.8"><title>FiBY_L, 2017</title></circle>
+										<circle class="hyd" cx="493.0" cy="450.0" r="2.8"><title>Evrard-1994, 1994 (+1)</title></circle>
+										<circle class="hyd" cx="498.0" cy="390.0" r="2.8"><title>Murali-2002-L11, 2002</title></circle>
+										<circle class="hyd" cx="498.0" cy="445.0" r="2.8"><title>Dave-1999, 1999</title></circle>
+										<circle class="hyd" cx="501.0" cy="296.0" r="2.8"><title>MUFASA-m12.5n512, 2019</title></circle>
+										<circle class="hyd" cx="507.0" cy="512.0" r="2.8"><title>Ryu-1990, 1990</title></circle>
+										<circle class="hyd" cx="510.0" cy="257.0" r="2.8"><title>EAGLE-L020N1024, 2020</title></circle>
+										<circle class="hyd" cx="518.0" cy="211.0" r="2.8"><title>FIREbox-HR, 2025</title></circle>
+										<circle class="hyd" cx="518.0" cy="474.0" r="2.8"><title>Theuns-1998, 1998</title></circle>
+										<circle class="hyd" cx="518.0" cy="475.0" r="2.8"><title>Hernquist-1996, 1996</title></circle>
+										<circle class="hyd" cx="518.0" cy="524.0" r="2.8"><title>KHW-1992, 1992 (+1)</title></circle>
+										<circle class="hyd" cx="527.0" cy="291.0" r="2.8"><title>EAGLE-L025N0752, 2015</title></circle>
+										<circle class="hyd" cx="527.0" cy="340.0" r="2.8"><title>EAGLE-L025N0376, 2015</title></circle>
+										<circle class="hyd" cx="529.0" cy="310.0" r="2.8"><title>Magneticum-Box5xhr, 2015</title></circle>
+										<circle class="hyd" cx="537.0" cy="326.0" r="2.8"><title>Viel-2013-WDM, 2013</title></circle>
+										<circle class="hyd" cx="538.0" cy="326.0" r="2.8"><title>Vogelsberger-2012-L20, 2012</title></circle>
+										<circle class="hyd" cx="540.0" cy="281.0" r="2.8"><title>Sherwood-Relics, 2023</title></circle>
+										<circle class="hyd" cx="545.0" cy="347.0" r="2.8"><title>Nagamine-2004-N864L22, 2004</title></circle>
+										<circle class="hyd" cx="546.0" cy="307.0" r="2.8"><title>FiBY_XL, 2017</title></circle>
+										<circle class="hyd" cx="551.0" cy="440.0" r="2.8"><title>Weinberg-2004-L22, 2004</title></circle>
+										<circle class="hyd" cx="552.0" cy="291.0" r="2.8"><title>E-MOSAICS-L034N1034, 2020</title></circle>
+										<circle class="hyd" cx="554.0" cy="342.0" r="2.8"><title>Illustris-L25n512, 2013</title></circle>
+										<circle class="hyd" cx="554.0" cy="361.0" r="2.8"><title>Sijacki-2007-R3, 2007</title></circle>
+										<circle class="hyd" cx="555.0" cy="296.0" r="2.8"><title>SIMBA-m25n1024, 2019</title></circle>
+										<circle class="hyd" cx="555.0" cy="345.0" r="2.8"><title>MUFASA-m25n512, 2019</title></circle>
+										<circle class="hyd" cx="555.0" cy="394.0" r="2.8"><title>CAMELS-1st gen, 2021</title></circle>
+										<circle class="hyd" cx="556.0" cy="399.0" r="2.8"><title>DREAMS-WDM-box, 2025</title></circle>
+										<circle class="hyd" cx="558.0" cy="297.0" r="2.8"><title>WDM-CHIPS, 2023</title></circle>
+										<circle class="hyd" cx="558.0" cy="367.0" r="2.8"><title>Nagamine-2001-N768L25, 2001</title></circle>
+										<circle class="hyd" cx="564.0" cy="533.0" r="2.8"><title>Carlberg-1990, 1990</title></circle>
+										<circle class="hyd" cx="566.0" cy="255.0" r="2.8"><title>BonFIRE, 2026</title></circle>
+										<circle class="hyd" cx="574.0" cy="360.0" r="2.8"><title>Dave-2013-r32n512, 2013</title></circle>
+										<circle class="hyd" cx="578.0" cy="374.0" r="2.8"><title>BHCosmo-D6, 2008</title></circle>
+										<circle class="hyd" cx="578.0" cy="399.0" r="2.8"><title>SH03-D5, 2003</title></circle>
+										<circle class="hyd" cx="581.0" cy="258.0" r="2.8"><title>COLIBRE-L050m5, 2026</title></circle>
+										<circle class="hyd" cx="581.0" cy="340.0" r="2.8"><title>EAGLE-L050N0752, 2015</title></circle>
+										<circle class="hyd" cx="594.0" cy="379.0" r="2.8"><title>FABLE, 2018</title></circle>
+										<circle class="hyd" cx="605.0" cy="380.0" r="2.8"><title>Magneticum-Box4uhr, 2015</title></circle>
+										<circle class="hyd" cx="605.0" cy="410.0" r="2.8"><title>Dave-2011-r48n384, 2011</title></circle>
+										<circle class="hyd" cx="607.0" cy="431.0" r="2.8"><title>Keres-2009-L50, 2009</title></circle>
+										<circle class="hyd" cx="607.0" cy="498.0" r="2.8"><title>Kay-2003, 2003</title></circle>
+										<circle class="hyd" cx="608.0" cy="341.0" r="2.8"><title>Smith-2011-L50N1024, 2011</title></circle>
+										<circle class="hyd" cx="609.0" cy="345.0" r="2.8"><title>SIMBA-m50n1024, 2019 (+1)</title></circle>
+										<circle class="hyd" cx="609.0" cy="394.0" r="2.8"><title>CAMELS-2nd gen, 2026</title></circle>
+										<circle class="hyd" cx="609.0" cy="395.0" r="2.8"><title>MUFASA-m50n512, 2019</title></circle>
+										<circle class="hyd" cx="609.0" cy="399.0" r="2.8"><title>BHCosmo-E6, 2008</title></circle>
+										<circle class="hyd" cx="609.0" cy="449.0" r="2.8"><title>Cen+Ostriker-1999-L50, 1999</title></circle>
+										<circle class="hyd" cx="611.0" cy="346.0" r="2.8"><title>CHIPS, 2022</title></circle>
+										<circle class="hyd" cx="611.0" cy="396.0" r="2.8"><title>CROCODILE-L50N512, 2024</title></circle>
+										<circle class="hyd" cx="614.0" cy="494.0" r="2.8"><title>Dave-2001-L50, 2001</title></circle>
+										<circle class="hyd" cx="622.0" cy="406.0" r="2.8"><title>Puchwein+Springel-2013, 2013</title></circle>
+										<circle class="hyd" cx="623.0" cy="421.0" r="2.8"><title>Viel-2004, 2004</title></circle>
+										<circle class="hyd" cx="629.0" cy="466.0" r="2.8"><title>Oppenheimer+Dave-2008, 2008</title></circle>
+										<circle class="hyd" cx="631.0" cy="513.0" r="2.8"><title>Cen+Gnedin+Ostriker-1993, 1993</title></circle>
+										<circle class="hyd" cx="635.0" cy="258.0" r="2.8"><title>COLIBRE-L100m5, 2025</title></circle>
+										<circle class="hyd" cx="635.0" cy="467.0" r="2.8"><title>Bryan+Norman-1998, 1998</title></circle>
+										<circle class="hyd" cx="635.0" cy="519.0" r="2.8"><title>Pearce-1999, 1999</title></circle>
+										<circle class="hyd" cx="637.0" cy="416.0" r="2.8"><title>Tornatore-2010, 2010</title></circle>
+										<circle class="hyd" cx="639.0" cy="330.0" r="2.8"><title>Illustris-1, 2014</title></circle>
+										<circle class="hyd" cx="639.0" cy="379.0" r="2.8"><title>Illustris-2, 2014</title></circle>
+										<circle class="hyd" cx="639.0" cy="429.0" r="2.8"><title>Illustris-3, 2014</title></circle>
+										<circle class="hyd" cx="640.0" cy="524.0" r="2.8"><title>Yoshikawa-2001, 2001</title></circle>
+										<circle class="hyd" cx="642.0" cy="334.0" r="2.8"><title>TNG100, 2018</title></circle>
+										<circle class="hyd" cx="645.0" cy="277.0" r="2.8"><title>Nyx-L80N4096, 2015</title></circle>
+										<circle class="hyd" cx="651.0" cy="437.0" r="2.8"><title>Cen+Ostriker-2006, 2006</title></circle>
+										<circle class="hyd" cx="654.0" cy="550.0" r="2.8"><title>Cen+Ostriker-1992, 1992</title></circle>
+										<circle class="hyd" cx="660.0" cy="428.0" r="2.8"><title>Jaacks-2012-N600L100, 2012</title></circle>
+										<circle class="hyd" cx="661.0" cy="437.0" r="2.8"><title>Zhang+Pen+Trac-2004, 2004</title></circle>
+										<circle class="hyd" cx="661.0" cy="531.0" r="2.8"><title>Muanwong-2001, 2001</title></circle>
+										<circle class="hyd" cx="661.0" cy="542.0" r="2.8"><title>Cen+Ostriker-1994, 1994</title></circle>
+										<circle class="hyd" cx="662.0" cy="352.0" r="2.8"><title>MassiveBlack-II, 2015</title></circle>
+										<circle class="hyd" cx="662.0" cy="425.0" r="2.8"><title>Shimizu-2011, 2011</title></circle>
+										<circle class="hyd" cx="662.0" cy="441.0" r="2.8"><title>Ryu-2003, 2003</title></circle>
+										<circle class="hyd" cx="662.0" cy="448.0" r="2.8"><title>G6, 2004</title></circle>
+										<circle class="hyd" cx="662.0" cy="477.0" r="2.8"><title>SH03-G5, 2003</title></circle>
+										<circle class="hyd" cx="662.0" cy="491.0" r="2.8"><title>ANTILLES, 2023</title></circle>
+										<circle class="hyd" cx="662.0" cy="494.0" r="2.8"><title>Teyssier-2002, 2002</title></circle>
+										<circle class="hyd" cx="662.0" cy="499.0" r="2.8"><title>Cen+Ostriker-1999, 1999</title></circle>
+										<circle class="hyd" cx="662.0" cy="506.0" r="2.8"><title>SH03-G4, 2003</title></circle>
+										<circle class="hyd" cx="665.0" cy="380.0" r="2.8"><title>XFABLE-100, 2025</title></circle>
+										<circle class="hyd" cx="665.0" cy="396.0" r="2.8"><title>CROCODILE-L100N1024, 2024</title></circle>
+										<circle class="hyd" cx="665.0" cy="411.0" r="2.8"><title>Sejong, 2020</title></circle>
+										<circle class="hyd" cx="666.0" cy="394.0" r="2.8"><title>Obsidian, 2024</title></circle>
+										<circle class="hyd" cx="671.0" cy="534.0" r="2.8"><title>Cen+Ostriker-1993, 1993</title></circle>
+										<circle class="hyd" cx="676.0" cy="506.0" r="2.8"><title>Kay-2004, 2004</title></circle>
+										<circle class="hyd" cx="676.0" cy="554.0" r="2.8"><title>Bryan-1994-CHDM, 1994</title></circle>
+										<circle class="hyd" cx="681.0" cy="380.0" r="2.8"><title>Magneticum-Box3uhr, 2015</title></circle>
+										<circle class="hyd" cx="681.0" cy="450.0" r="2.8"><title>Magneticum-Box3hr, 2015</title></circle>
+										<circle class="hyd" cx="682.0" cy="408.0" r="2.8"><title>MTNG185, 2023</title></circle>
+										<circle class="hyd" cx="688.0" cy="524.0" r="2.8"><title>Springel-2001-134A, 2001</title></circle>
+										<circle class="hyd" cx="713.0" cy="495.0" r="2.8"><title>Borgani-2004, 2004</title></circle>
+										<circle class="hyd" cx="715.0" cy="441.0" r="2.8"><title>cosmo-OWLS-L200, 2014</title></circle>
+										<circle class="hyd" cx="716.0" cy="506.0" r="2.8"><title>CLEF, 2007</title></circle>
+										<circle class="hyd" cx="718.0" cy="445.0" r="2.8"><title>CROCODILE-L200N1024, 2025</title></circle>
+										<circle class="hyd" cx="738.0" cy="463.0" r="2.8"><title>CRK-HACC-L256, 2025</title></circle>
+										<circle class="hyd" cx="752.0" cy="523.0" r="2.8"><title>Battaglia-2010, 2010</title></circle>
+										<circle class="hyd" cx="759.0" cy="450.0" r="2.8"><title>Magneticum-Box2hr, 2015</title></circle>
+										<circle class="hyd" cx="768.0" cy="488.0" r="2.8"><title>Cui-2012, 2012</title></circle>
+										<circle class="hyd" cx="772.0" cy="495.0" r="2.8"><title>cosmo-OWLS, 2014</title></circle>
+										<circle class="hyd" cx="783.0" cy="521.0" r="2.8"><title>Millennium-Gas, 2008</title></circle>
+										<circle class="hyd" cx="805.0" cy="450.0" r="2.8"><title>Magneticum-Box2bhr, 2015</title></circle>
+										<circle class="hyd" cx="813.0" cy="442.0" r="2.8"><title>FLAMINGO-L1_m8, 2023</title></circle>
+										<circle class="hyd" cx="813.0" cy="492.0" r="2.8"><title>FLAMINGO-L1_m9, 2023</title></circle>
+										<circle class="hyd" cx="813.0" cy="541.0" r="2.8"><title>FLAMINGO-L1_m10, 2023</title></circle>
+										<circle class="hyd" cx="831.0" cy="520.0" r="2.8"><title>Magneticum-Box1, 2015</title></circle>
+										<circle class="hyd" cx="916.0" cy="520.0" r="2.8"><title>Magneticum-Box0, 2015</title></circle>
+										<path class="hyd" d="M120.0 58.4L123.6 62.0 120.0 65.6 116.4 62.0Z"><title>LYRA, 2022</title></path>
+										<path class="hyd" d="M141.0 56.4L144.6 60.0 141.0 63.6 137.4 60.0Z"><title>LYRA-ultra-faints, 2026</title></path>
+										<path class="hyd" d="M203.0 187.4L206.6 191.0 203.0 194.6 199.4 191.0Z"><title>Marvelous Massive Dwarfs, 2026</title></path>
+										<path class="hyd" d="M261.0 173.4L264.6 177.0 261.0 180.6 257.4 177.0Z"><title>FirstLight, 2017</title></path>
+										<path class="hyd" d="M276.0 187.4L279.6 191.0 276.0 194.6 272.4 191.0Z"><title>DCJL-Mint, 2021</title></path>
+										<path class="hyd" d="M276.0 236.4L279.6 240.0 276.0 243.6 272.4 240.0Z"><title>DCJL-NearMint, 2019</title></path>
+										<path class="hyd" d="M298.0 295.4L301.6 299.0 298.0 302.6 294.4 299.0Z"><title>NIHAO, 2015</title></path>
+										<path class="hyd" d="M315.0 163.4L318.6 167.0 315.0 170.6 311.4 167.0Z"><title>Marvel-ous Dwarfs, 2021</title></path>
+										<path class="hyd" d="M315.0 206.4L318.6 210.0 315.0 213.6 311.4 210.0Z"><title>Auriga-L3, 2017</title></path>
+										<path class="hyd" d="M319.0 296.4L322.6 300.0 319.0 303.6 315.4 300.0Z"><title>DREAMS-CDM-MW-zooms, 2025</title></path>
+										<path class="hyd" d="M335.0 295.4L338.6 299.0 335.0 302.6 331.4 299.0Z"><title>DREAMS-WDM-MW-zooms, 2025</title></path>
+										<path class="hyd" d="M386.0 211.4L389.6 215.0 386.0 218.6 382.4 215.0Z"><title>APOSTLE-L1, 2016</title></path>
+										<path class="hyd" d="M386.0 270.4L389.6 274.0 386.0 277.6 382.4 274.0Z"><title>APOSTLE-L2, 2016</title></path>
+										<path class="hyd" d="M403.0 155.4L406.6 159.0 403.0 162.6 399.4 159.0Z"><title>CampFIRE-800, 2026</title></path>
+										<path class="hyd" d="M403.0 202.4L406.6 206.0 403.0 209.6 399.4 206.0Z"><title>CampFIRE-6k, 2026</title></path>
+										<path class="hyd" d="M416.0 237.4L419.6 241.0 416.0 244.6 412.4 241.0Z"><title>HESTIA-8192, 2020</title></path>
+										<path class="hyd" d="M445.0 391.4L448.6 395.0 445.0 398.6 441.4 395.0Z"><title>CAMELS-zoomGZ, 2024</title></path>
+										<path class="hyd" d="M447.0 228.4L450.6 232.0 447.0 235.6 443.4 232.0Z"><title>SEEDZ, 2026</title></path>
+										<path class="hyd" d="M454.0 287.4L457.6 291.0 454.0 294.6 450.4 291.0Z"><title>HESTIA-4096, 2020</title></path>
+										<path class="hyd" d="M454.0 380.4L457.6 384.0 454.0 387.6 450.4 384.0Z"><title>TNG-Cluster, 2024</title></path>
+										<path class="hyd" d="M481.0 453.4L484.6 457.0 481.0 460.6 477.4 457.0Z"><title>MUSIC-2, 2013</title></path>
+										<path class="hyd" d="M522.0 491.4L525.6 495.0 522.0 498.6 518.4 495.0Z"><title>MACSIS, 2017</title></path>
+										<path class="hyd" d="M525.0 336.4L528.6 340.0 525.0 343.6 521.4 340.0Z"><title>Hydrangea, 2017</title></path>
+										<path class="hyd" d="M525.0 363.4L528.6 367.0 525.0 370.6 521.4 367.0Z"><title>CLONE-Virgo, 2021</title></path>
+										<path class="hyd" d="M550.0 336.4L553.6 340.0 550.0 343.6 546.4 340.0Z"><title>FLARES, 2021</title></path>
+										<path class="hyd" d="M555.0 461.4L558.6 465.0 555.0 468.6 551.4 465.0Z"><title>The Three Hundred, 2018</title></path>
+										<path class="hyd" d="M563.0 384.4L566.6 388.0 563.0 391.6 559.4 388.0Z"><title>GIMIC, 2009</title></path>
+										<path class="hyd" d="M706.0 383.4L709.6 387.0 706.0 390.6 702.4 387.0Z"><title>Horizon-Run-5, 2021</title></path>
+										<circle class="rhd" cx="278.0" cy="137.0" r="4"><title>Wise-2012, 2012</title></circle>
+										<circle class="rhd" cx="278.0" cy="139.0" r="4"><title>AEOS, 2025</title></circle>
+										<circle class="rhd" cx="306.0" cy="165.0" r="4"><title>Ricotti-2008-S1, 2008</title></circle>
+										<circle class="rhd" cx="359.0" cy="271.0" r="4"><title>Gnedin+Ostriker-1997, 1997</title></circle>
+										<circle class="rhd" cx="359.0" cy="312.0" r="4"><title>Gnedin+Abel-2001, 2001</title></circle>
+										<circle class="rhd" cx="413.0" cy="316.0" r="4"><title>Gnedin-2000, 2000</title></circle>
+										<circle class="rhd" cx="444.0" cy="291.0" r="4"><title>Finlator-2011-r6, 2011</title></circle>
+										<circle class="rhd" cx="469.0" cy="269.0" r="4"><title>THESAN-HR, 2024</title></circle>
+										<circle class="rhd" cx="484.0" cy="376.0" r="4"><title>Petkova+Springel-2011, 2011</title></circle>
+										<circle class="rhd" cx="487.0" cy="281.0" r="4"><title>SPICE, 2024</title></circle>
+										<circle class="rhd" cx="500.0" cy="292.0" r="4"><title>Aurora-L012N0512, 2017</title></circle>
+										<circle class="rhd" cx="501.0" cy="294.0" r="4"><title>Technicolor Dawn, 2018</title></circle>
+										<circle class="rhd" cx="510.0" cy="269.0" r="4"><title>So-2014, 2014</title></circle>
+										<circle class="rhd" cx="554.0" cy="341.0" r="4"><title>Aurora-L025N0512, 2017</title></circle>
+										<circle class="rhd" cx="593.0" cy="330.0" r="4"><title>CROC-B40, 2014</title></circle>
+										<circle class="rhd" cx="607.0" cy="391.0" r="4"><title>Aurora-L050N0512, 2017</title></circle>
+										<circle class="rhd" cx="630.0" cy="261.0" r="4"><title>CoDa-I, 2016</title></circle>
+										<circle class="rhd" cx="630.0" cy="265.0" r="4"><title>CoDa-II, 2020</title></circle>
+										<circle class="rhd" cx="631.0" cy="363.0" r="4"><title>THESAN-2, 2022</title></circle>
+										<circle class="rhd" cx="661.0" cy="391.0" r="4"><title>Aurora-L100N1024, 2017</title></circle>
+										<circle class="rhd" cx="662.0" cy="342.0" r="4"><title>Battaglia-2013-RadHydro, 2013</title></circle>
+										<circle class="rhd" cx="662.0" cy="363.0" r="4"><title>Trac+Cen+Loeb-2008, 2008</title></circle>
+										<path class="rhd" d="M185.0 35.9L190.1 41.0 185.0 46.1 179.9 41.0Z"><title>Greif-2010, 2010</title></path>
+										<path class="rhd" d="M281.0 159.9L286.1 165.0 281.0 170.1 275.9 165.0Z"><title>THESAN-ZOOM-8x, 2025</title></path>
+										<path class="rhd" d="M377.0 225.9L382.1 231.0 377.0 236.1 371.9 231.0Z"><title>SERRA, 2022</title></path>
+										<path class="rhd" d="M383.0 192.9L388.1 198.0 383.0 203.1 377.9 198.0Z"><title>MEGATRON, 2025 (+1)</title></path>
+										<path class="rhd" d="M388.0 208.9L393.1 214.0 388.0 219.1 382.9 214.0Z"><title>THESAN-ZOOM-4x, 2025</title></path>
+										<path class="rhd" d="M404.0 196.9L409.1 202.0 404.0 207.1 398.9 202.0Z"><title>Renaissance-Rarepeak, 2015</title></path>
+										<path class="rhd" d="M417.0 196.9L422.1 202.0 417.0 207.1 411.9 202.0Z"><title>Renaissance-Normal, 2015 (+1)</title></path>
+										<path class="rhd" d="M516.0 285.9L521.1 291.0 516.0 296.1 510.9 291.0Z"><title>Obelisk, 2021</title></path>
+									</g>
 									<g class="points">
-										<g><circle cx="212.5" cy="71.1" r="6" /><text x="226" y="76" text-anchor="start">FIREbox</text></g>
-										<g><circle cx="230.0" cy="129.6" r="6" /><text x="243" y="135" text-anchor="start">COLIBRE</text></g>
-										<g><circle cx="333.1" cy="84.7" r="6" /><text x="346" y="90" text-anchor="start">TNG50</text></g>
-										<g><circle cx="426.7" cy="222.8" r="6" /><text x="414" y="228" text-anchor="end">EAGLE</text></g>
-										<g><circle cx="481.3" cy="327.0" r="6" /><text x="468" y="332" text-anchor="end">SIMBA</text></g>
-										<g><circle cx="525.0" cy="223.5" r="6" /><text x="525" y="211" text-anchor="middle">COLIBRE</text></g>
-										<g><circle cx="583.8" cy="304.3" r="6" /><text x="571" y="309" text-anchor="end">TNG300</text></g>
-										<g><circle cx="611.9" cy="224.3" r="6" /><text x="612" y="211" text-anchor="middle">ASTRID</text></g>
-										<g><circle cx="623.3" cy="317.4" r="6" /><text x="636" y="322" text-anchor="start">COLIBRE</text></g>
-										<g class="early"><circle cx="674.6" cy="251.1" r="6" /><text x="688" y="256" text-anchor="start">BlueTides</text></g>
-										<g><circle cx="710.2" cy="351.1" r="6" /><text x="723" y="356" text-anchor="start">MillenniumTNG</text></g>
-										<g><circle cx="753.3" cy="417.2" r="6" /><text x="766" y="422" text-anchor="start">FLAMINGO</text></g>
-										<g><circle cx="899.4" cy="511.1" r="6" /><text x="912" y="516" text-anchor="start">FLAMINGO</text></g>
-										<g><circle cx="971.6" cy="455.5" r="6" /><text x="985" y="461" text-anchor="start">Frontier-E</text></g>
-										<g class="ours early"><circle cx="420.1" cy="171.4" r="8" /><text x="405" y="176" text-anchor="end">THESAN</text></g>
-										<g class="ours early"><circle cx="655.0" cy="253.9" r="8" /><text x="655" y="282" text-anchor="middle">Lumina</text></g>
+										<g><path class="hyd" d="M275.8 200.2L282.2 206.6 275.8 213.0 269.4 206.6Z" /><text x="263" y="212" text-anchor="end">FIRE</text></g>
+										<g><path class="hyd" d="M314.6 251.3L321.0 257.7 314.6 264.1 308.2 257.7Z" /><text x="302" y="263" text-anchor="end">Auriga</text></g>
+										<g><path class="hyd" d="M492.7 284.2L499.1 290.6 492.7 297.0 486.3 290.6Z" /><text x="480" y="296" text-anchor="end">NewHorizon</text></g>
+										<g><circle class="hyd" cx="517.7" cy="260.2" r="5" /><text x="524" y="282" text-anchor="start">FIREbox</text></g>
+										<g><circle class="hyd" cx="583.5" cy="267.3" r="5" /><text x="596" y="272" text-anchor="start">TNG50</text></g>
+										<g><circle class="hyd" cx="634.5" cy="340.3" r="5" /><text x="622" y="345" text-anchor="end">EAGLE</text></g>
+										<g><circle class="hyd" cx="664.4" cy="394.8" r="5" /><text x="651" y="400" text-anchor="end">SIMBA</text></g>
+										<g><circle class="hyd" cx="688.2" cy="307.3" r="5" /><text x="688" y="294" text-anchor="middle">COLIBRE</text></g>
+										<g><circle class="hyd" cx="735.6" cy="340.8" r="5" /><text x="736" y="328" text-anchor="middle">ASTRID</text></g>
+										<g><circle class="hyd" cx="741.8" cy="356.8" r="5" /><text x="729" y="362" text-anchor="end">COLIBRE</text></g>
+										<g><circle class="hyd" cx="769.8" cy="353.9" r="5" /><text x="783" y="359" text-anchor="start">BlueTides</text></g>
+										<g><circle class="hyd" cx="720.2" cy="383.2" r="5" /><text x="720" y="408" text-anchor="middle">TNG300</text></g>
+										<g><circle class="hyd" cx="789.2" cy="408.4" r="5" /><text x="802" y="413" text-anchor="start">MillenniumTNG</text></g>
+										<g><circle class="hyd" cx="892.4" cy="491.7" r="5" /><text x="892" y="517" text-anchor="middle">FLAMINGO</text></g>
+										<g><circle class="hyd" cx="931.8" cy="463.1" r="5" /><text x="919" y="468" text-anchor="end">Frontier-E</text></g>
+										<g><path class="dmo" d="M314.6 128.5L321.0 134.9 314.6 141.3 308.2 134.9Z" /><text x="328" y="140" text-anchor="start">Aquarius</text></g>
+										<g><circle class="dmo" cx="783.5" cy="454.9" r="5" /><text x="770" y="460" text-anchor="end">Millennium</text></g>
+										<g><circle class="dmo" cx="896.5" cy="433.2" r="5" /><text x="909" y="438" text-anchor="start">Uchuu</text></g>
+										<g><circle class="dmo" cx="942.8" cy="460.0" r="5" /><text x="956" y="465" text-anchor="start">Euclid Flagship 2</text></g>
+										<g class="light"><circle class="rhd" cx="510.0" cy="253.1" r="7.5" /><text x="497" y="258" text-anchor="end">SPHINX</text></g>
+										<g class="light"><circle class="rhd" cx="629.8" cy="215.5" r="7.5" /><text x="630" y="182" text-anchor="middle">Cosmic Dawn III</text><text class="aside" x="630" y="201" text-anchor="middle">固定网格</text></g>
+										<g class="light ours"><circle class="ring" cx="192.4" cy="115.6" r="14" /><path class="rhd" d="M192.4 106.0L202.0 115.6 192.4 125.2 182.8 115.6Z" /><text x="208" y="121" text-anchor="start">THESAN-ZOOM</text></g>
+										<g class="light ours"><circle class="ring" cx="631.0" cy="313.4" r="12.5" /><circle class="rhd" cx="631.0" cy="313.4" r="7.5" /><text x="615" y="318" text-anchor="end">THESAN</text></g>
+										<g class="light ours"><circle class="ring" cx="759.1" cy="356.3" r="12.5" /><circle class="rhd" cx="759.1" cy="356.3" r="7.5" /><text x="771" y="383" text-anchor="middle">Lumina</text></g>
 									</g>
 								</svg>
 							</div>
 							<figcaption class="wall-label">
-								<p><cite>十六个盒子</cite> 2015 年至 2026 年部分包含气体的模拟。RAMSES 等网格程序没有列入，因为它们固定的是单元的大小，而不是质量</p>
-								<p>图表：根据下方表格中的论文为本页绘制</p>
+								<p><cite>盒子与放大</cite>标出名字的 24 个模拟，发表于 2005 年至 2026 年。小标记是另外 285 个。金线是计算光的模拟所达到的外缘。放大模拟的宽度大致是精细区<span class="keep">域的宽度</span></p>
+								<p>图表：根据下表所列论文为本页绘制。淡色标记来自 <a href="https://www.christopherlovell.co.uk/cosmo-carta/">Cosmo Carta</a>，作者 Chris Lovell，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><span class="keep">，经筛选</span></p>
 							</figcaption>
 							<details class="runs">
 								<summary>查看图表背后的数据</summary>
 								<table>
-									<thead><tr><th scope="col">模拟</th><th scope="col">年份</th><th scope="col">边长</th><th scope="col">单份气体</th><th scope="col">运行到</th></tr></thead>
-									<tbody>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2023MNRAS.522.3831F/abstract">FIREbox</a></th><td data-name="年份">2023</td><td data-name="边长">22 Mpc</td><td data-name="单份气体">6.3 万个太阳</td><td data-name="运行到">今天</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag375S/abstract">COLIBRE（最小）</a></th><td data-name="年份">2026</td><td data-name="边长">25 Mpc</td><td data-name="单份气体">23 万个太阳</td><td data-name="运行到">今天</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2019MNRAS.490.3196P/abstract">TNG50</a></th><td data-name="年份">2019</td><td data-name="边长">52 Mpc</td><td data-name="单份气体">8.5 万个太阳</td><td data-name="运行到">今天</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.511.4005K/abstract">THESAN</a></th><td data-name="年份">2022</td><td data-name="边长">96 Mpc</td><td data-name="单份气体">58 万个太阳</td><td data-name="运行到">10 亿年</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2015MNRAS.446..521S/abstract">EAGLE</a></th><td data-name="年份">2015</td><td data-name="边长">100 Mpc</td><td data-name="单份气体">180 万个太阳</td><td data-name="运行到">今天</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2019MNRAS.486.2827D/abstract">SIMBA</a></th><td data-name="年份">2019</td><td data-name="边长">147 Mpc</td><td data-name="单份气体">1800 万个太阳</td><td data-name="运行到">今天</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag375S/abstract">COLIBRE（中）</a></th><td data-name="年份">2026</td><td data-name="边长">200 Mpc</td><td data-name="单份气体">180 万个太阳</td><td data-name="运行到">今天</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2019MNRAS.490.3196P/abstract">TNG300</a></th><td data-name="年份">2018</td><td data-name="边长">303 Mpc</td><td data-name="单份气体">1100 万个太阳</td><td data-name="运行到">今天</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.512.3703B/abstract">ASTRID</a></th><td data-name="年份">2022</td><td data-name="边长">369 Mpc</td><td data-name="单份气体">190 万个太阳</td><td data-name="运行到">今天</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag375S/abstract">COLIBRE（最大）</a></th><td data-name="年份">2026</td><td data-name="边长">400 Mpc</td><td data-name="单份气体">1500 万个太阳</td><td data-name="运行到">今天</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.552g1469Z/abstract">Lumina</a></th><td data-name="年份">2026</td><td data-name="边长">500 Mpc</td><td data-name="单份气体">360 万个太阳</td><td data-name="运行到">21 亿年</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2016MNRAS.455.2778F/abstract">BlueTides</a></th><td data-name="年份">2016</td><td data-name="边长">574 Mpc</td><td data-name="单份气体">340 万个太阳</td><td data-name="运行到">6 亿年</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2023MNRAS.524.2539P/abstract">MillenniumTNG</a></th><td data-name="年份">2023</td><td data-name="边长">738 Mpc</td><td data-name="单份气体">3100 万个太阳</td><td data-name="运行到">今天</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2023MNRAS.526.4978S/abstract">FLAMINGO（较精细）</a></th><td data-name="年份">2023</td><td data-name="边长">1,000 Mpc</td><td data-name="单份气体">1.3 亿个太阳</td><td data-name="运行到">今天</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2023MNRAS.526.4978S/abstract">FLAMINGO（较大）</a></th><td data-name="年份">2023</td><td data-name="边长">2,800 Mpc</td><td data-name="单份气体">11 亿个太阳</td><td data-name="运行到">今天</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2025hpcn.conf...25F/abstract">Frontier-E</a></th><td data-name="年份">2025</td><td data-name="边长">4,656 Mpc</td><td data-name="单份气体">3.1 亿个太阳</td><td data-name="运行到">今天</td></tr>
-									</tbody>
+								<thead><tr><th scope="col">模拟</th><th scope="col">年份</th><th scope="col">追踪</th><th scope="col">类型</th><th scope="col">边长</th><th scope="col">单个暗物质粒子</th><th scope="col">运行到</th></tr></thead>
+								<tbody>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2025OJAp....8E.153K/abstract">THESAN-ZOOM（最精细）</a></th><td data-name="年份">2025</td><td data-name="追踪">气体和光</td><td data-name="类型">放大</td><td data-name="边长">0.3 Mpc</td><td data-name="单个暗物质粒子">760 个太阳</td><td data-name="运行到">21 亿年</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2016ApJ...827L..23W/abstract">FIRE</a></th><td data-name="年份">2016</td><td data-name="追踪">气体</td><td data-name="类型">放大</td><td data-name="边长">1.0 Mpc</td><td data-name="单个暗物质粒子">3.5 万个太阳</td><td data-name="运行到">今天</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2017MNRAS.467..179G/abstract">Auriga</a></th><td data-name="年份">2017</td><td data-name="追踪">气体</td><td data-name="类型">放大</td><td data-name="边长">1.6 Mpc</td><td data-name="单个暗物质粒子">30 万个太阳</td><td data-name="运行到">今天</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2008MNRAS.391.1685S/abstract">Aquarius</a></th><td data-name="年份">2008</td><td data-name="追踪">只有引力</td><td data-name="类型">放大</td><td data-name="边长">1.6 Mpc</td><td data-name="单个暗物质粒子">1700 个太阳</td><td data-name="运行到">今天</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2021A%26A...651A.109D/abstract">NewHorizon</a></th><td data-name="年份">2021</td><td data-name="追踪">气体</td><td data-name="类型">放大</td><td data-name="边长">16 Mpc</td><td data-name="单个暗物质粒子">120 万个太阳</td><td data-name="运行到">108 亿年</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.515.2386R/abstract">SPHINX</a></th><td data-name="年份">2022</td><td data-name="追踪">气体和光</td><td data-name="类型">盒子</td><td data-name="边长">20 Mpc</td><td data-name="单个暗物质粒子">25 万个太阳</td><td data-name="运行到">13 亿年</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2023MNRAS.522.3831F/abstract">FIREbox</a></th><td data-name="年份">2023</td><td data-name="追踪">气体</td><td data-name="类型">盒子</td><td data-name="边长">22 Mpc</td><td data-name="单个暗物质粒子">33 万个太阳</td><td data-name="运行到">今天</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2019MNRAS.490.3196P/abstract">TNG50</a></th><td data-name="年份">2019</td><td data-name="追踪">气体</td><td data-name="类型">盒子</td><td data-name="边长">52 Mpc</td><td data-name="单个暗物质粒子">45 万个太阳</td><td data-name="运行到">今天</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.516.3389L/abstract">Cosmic Dawn III</a></th><td data-name="年份">2022</td><td data-name="追踪">气体和光</td><td data-name="类型">盒子</td><td data-name="边长">94 Mpc</td><td data-name="单个暗物质粒子">5.1 万个太阳</td><td data-name="运行到">13 亿年</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.511.4005K/abstract">THESAN</a></th><td data-name="年份">2022</td><td data-name="追踪">气体和光</td><td data-name="类型">盒子</td><td data-name="边长">96 Mpc</td><td data-name="单个暗物质粒子">310 万个太阳</td><td data-name="运行到">10 亿年</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2015MNRAS.446..521S/abstract">EAGLE</a></th><td data-name="年份">2015</td><td data-name="追踪">气体</td><td data-name="类型">盒子</td><td data-name="边长">100 Mpc</td><td data-name="单个暗物质粒子">970 万个太阳</td><td data-name="运行到">今天</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2019MNRAS.486.2827D/abstract">SIMBA</a></th><td data-name="年份">2019</td><td data-name="追踪">气体</td><td data-name="类型">盒子</td><td data-name="边长">147 Mpc</td><td data-name="单个暗物质粒子">9600 万个太阳</td><td data-name="运行到">今天</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag375S/abstract">COLIBRE（较精细）</a></th><td data-name="年份">2026</td><td data-name="追踪">气体</td><td data-name="类型">盒子</td><td data-name="边长">200 Mpc</td><td data-name="单个暗物质粒子">240 万个太阳</td><td data-name="运行到">今天</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2018MNRAS.475..648P/abstract">TNG300</a></th><td data-name="年份">2018</td><td data-name="追踪">气体</td><td data-name="类型">盒子</td><td data-name="边长">303 Mpc</td><td data-name="单个暗物质粒子">5900 万个太阳</td><td data-name="运行到">今天</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.512.3703B/abstract">ASTRID</a></th><td data-name="年份">2022</td><td data-name="追踪">气体</td><td data-name="类型">盒子</td><td data-name="边长">369 Mpc</td><td data-name="单个暗物质粒子">990 万个太阳</td><td data-name="运行到">今天</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag375S/abstract">COLIBRE（较宽）</a></th><td data-name="年份">2026</td><td data-name="追踪">气体</td><td data-name="类型">盒子</td><td data-name="边长">400 Mpc</td><td data-name="单个暗物质粒子">1900 万个太阳</td><td data-name="运行到">今天</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.552g1469Z/abstract">Lumina</a></th><td data-name="年份">2026</td><td data-name="追踪">气体和光</td><td data-name="类型">盒子</td><td data-name="边长">500 Mpc</td><td data-name="单个暗物质粒子">1900 万个太阳</td><td data-name="运行到">21 亿年</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2016MNRAS.455.2778F/abstract">BlueTides</a></th><td data-name="年份">2016</td><td data-name="追踪">气体</td><td data-name="类型">盒子</td><td data-name="边长">574 Mpc</td><td data-name="单个暗物质粒子">1700 万个太阳</td><td data-name="运行到">6 亿年</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2005Natur.435..629S/abstract">Millennium</a></th><td data-name="年份">2005</td><td data-name="追踪">只有引力</td><td data-name="类型">盒子</td><td data-name="边长">685 Mpc</td><td data-name="单个暗物质粒子">12 亿个太阳</td><td data-name="运行到">今天</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2023MNRAS.524.2539P/abstract">MillenniumTNG</a></th><td data-name="年份">2023</td><td data-name="追踪">气体</td><td data-name="类型">盒子</td><td data-name="边长">738 Mpc</td><td data-name="单个暗物质粒子">1.7 亿个太阳</td><td data-name="运行到">今天</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2023MNRAS.526.4978S/abstract">FLAMINGO</a></th><td data-name="年份">2023</td><td data-name="追踪">气体</td><td data-name="类型">盒子</td><td data-name="边长">2,800 Mpc</td><td data-name="单个暗物质粒子">56 亿个太阳</td><td data-name="运行到">今天</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.4210I/abstract">Uchuu</a></th><td data-name="年份">2021</td><td data-name="追踪">只有引力</td><td data-name="类型">盒子</td><td data-name="边长">2,952 Mpc</td><td data-name="单个暗物质粒子">4.8 亿个太阳</td><td data-name="运行到">今天</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2025hpcn.conf...25F/abstract">Frontier-E</a></th><td data-name="年份">2025</td><td data-name="追踪">气体</td><td data-name="类型">盒子</td><td data-name="边长">4,656 Mpc</td><td data-name="单个暗物质粒子">17 亿个太阳</td><td data-name="运行到">今天</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2025A%26A...697A...5E/abstract">Euclid Flagship 2</a></th><td data-name="年份">2025</td><td data-name="追踪">只有引力</td><td data-name="类型">盒子</td><td data-name="边长">5,373 Mpc</td><td data-name="单个暗物质粒子">15 亿个太阳</td><td data-name="运行到">今天</td></tr>
+								</tbody>
 								</table>
-								<p>时间从大爆炸算起。ASTRID 最初提前停止， <a href="https://ui.adsabs.harvard.edu/abs/2025ApJ...991L..19C/abstract">后来又继续运行</a> 到了今天。</p>
+								<p>时间从大爆炸算起。放大模拟的宽度，是与精细区域体积相同的立方体的边长，其中一些是估计值。ASTRID 最初提前停止，<a href="https://ui.adsabs.harvard.edu/abs/2025ApJ...991L..19C/abstract">后来又继续运行</a><span class="keep">到了今天。</span></p>
 							</details>
 						</figure>
 					</div>
+					<figure class="span wall">
+						<div class="film" data-clock="0.00:172 1.50:254 3.00:346 4.50:427 6.00:525 7.50:645 9.04:746 10.54:827 12.04:917 13.54:1017 15.04:1127 16.58:1252" data-credits="18.12">
+							<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/reionization.webp" aria-label="发光的气体泡在 Lumina 模拟的一个切片中生长、相遇并填满整个画面">
+								<source data-src="../videos/tour/phone/reionization.mp4" media="(max-width: 736px), (max-height: 480px)" type="video/mp4">
+								<source data-src="../videos/tour/reionization.mp4" type="video/mp4">
+							</video>
+						</div>
+						<figcaption class="wall-label">
+							<p><cite>迷雾散去</cite> Lumina 模拟中一个宽 500 兆秒差距的切片，展示宇宙最初的 12 亿年。蓝色是寒冷的中性气体。光把氢原子拆开之后，气体从暗红到淡金色发亮，颜色越浅，那里的电离光越强。白点是星系，蓝白色的亮点是类星体，随着黑洞进食而明灭，光芒是画上去的。AREPO，在 Frontier 上运行，20<span class="keep">26 年</span></p>
+							<p>影片：Xuejian Shen 与 <a href="https://lumina-simulation.com/"><span class="keep">Lumina 合作组</span></a></p>
+						</figcaption>
+					</figure>
 					<div class="container columns">
-						<h2>绕开取舍的两种办法</h2>
+						<h2>绕开取舍的<wbr/>两种办法</h2>
 						<div class="room-text">
-							<p>一种办法是提前停下。第一批星系和黑洞点亮之后，改变了它们之间的气体。要追踪这个过程，就必须在模拟运行的同时让光在其中传播。 <a href="https://ui.adsabs.harvard.edu/abs/2018MNRAS.479..994R/abstract">SPHINX</a> 用 RAMSES 在小盒子里以很高的精度做到了这一点。 <a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.516.3389L/abstract">Cosmic Dawn III</a> 的盒子与 THESAN 的差不多大。Lumina 牺牲了一些精度，换来约为 THESAN 144 倍的体积。</p>
-							<p>另一种办法是放大局部，所以 <a href="https://ui.adsabs.harvard.edu/abs/2018MNRAS.480..800H/abstract">FIRE</a>、 <a href="https://ui.adsabs.harvard.edu/abs/2021MNRAS.503.5826A/abstract">VINTERGATAN</a> 和 <a href="https://ui.adsabs.harvard.edu/abs/2025OJAp....8E.153K/abstract">THESAN-ZOOM</a> 不在图中。它们放弃完整的盒子，只模拟少数选定的星系。THESAN-ZOOM 最精细的一次模拟，每份气体相当于 142 个太阳，而 <a href="https://ui.adsabs.harvard.edu/abs/2019MNRAS.490.4447W/abstract">FIRE 的一组矮星系模拟</a> 则精细到 30 个太阳。</p>
-							<p>这些模拟所描述的早期星系，如今正被詹姆斯·韦布空间望远镜看到。 <a href="research3.html">进一步了解这方面的研究</a></p>
+							<p>一种办法是提前停下。第一批星系和黑洞点亮之后，改变了它们之间的气体。要追踪这个过程，就必须在模拟运行的同时让光在其中传播。<a href="https://ui.adsabs.harvard.edu/abs/2018MNRAS.479..994R/abstract">SPHINX</a> 用 RAMSES 在小盒子里以很高的精度做到了这一点。<a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.516.3389L/abstract">Cosmic Dawn III</a> 的盒子与 THESAN 的差不多大，粒子却轻得多。不过它的气体位于大小相同的网格中，按今天的距离计算，每格约 3.8 万光年宽，而 THESAN 和 Lumina 会在气体稠密处缩小网格。Lumina 是这类模拟中最宽的，体积约为 THESAN 的 144 倍。影片中，每个气体泡都从年轻星系周围开始生长，直到与相邻的气<span class="keep">体泡相遇。</span></p>
+							<p>另一种办法是放大局部。图中的菱形放弃完整的盒子，只模拟少数选定的星系。<a href="https://ui.adsabs.harvard.edu/abs/2018MNRAS.480..800H/abstract">FIRE</a> 和 <a href="https://ui.adsabs.harvard.edu/abs/2021MNRAS.503.5826A/abstract">VINTERGATAN</a> 这样模拟类似银河系的星系。<a href="https://ui.adsabs.harvard.edu/abs/2025OJAp....8E.153K/abstract">THESAN-ZOOM</a> 从 THESAN 中挑出一些星系重新模拟，同时追踪它们发出的光。它最精细的一次模拟，每份气体相当于 142 个太阳，而 <a href="https://ui.adsabs.harvard.edu/abs/2019MNRAS.490.4447W/abstract">FIRE 的一组矮星系模拟</a>则精细到 30<span class="keep"> 个太阳。</span></p>
+							<p>这些模拟所描述的早期星系，如今正被詹姆斯·韦布空间望远镜看到。<a href="research3.html">进一步了解这方<span class="keep">面的研究</span></a></p>
+						</div>
+					</div>
+					<figure class="span wall" id="land">
+						<div class="film" data-clock="0.00:400 2.23:502 4.47:581 6.73:653 8.97:718 11.23:780 13.47:837 15.70:892 17.97:944 20.20:995 22.47:1045 24.70:1094 26.97:1140" data-credits="28.2">
+							<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/timeland.webp" aria-label="飞越发光的山丘，光沿着山坡流下，填满最后的黑暗山谷">
+								<source data-src="../videos/tour/phone/timeland.mp4" media="(max-width: 736px), (max-height: 480px)" type="video/mp4">
+								<source data-src="../videos/tour/timeland.mp4" type="video/mp4">
+							</video>
+						</div>
+						<figcaption class="wall-label">
+							<p><cite>光到来的时刻</cite>把 Lumina 的同一个切片画成地形。氢被电离得越早，地势越高，颜色越浅。暗处仍是中性气体，明亮的边缘是光刚刚到达的地方。高度经过平滑处理，细丝是气体。AREPO，在 Frontier 上运行，20<span class="keep">26 年</span></p>
+							<p>影片：Xuejian Shen 与 <a href="https://lumina-simulation.com/"><span class="keep">Lumina 合作组</span></a></p>
+						</figcaption>
+					</figure>
+					<div class="container columns">
+						<h2>光往低处流</h2>
+						<div class="room-text">
+							<p>这些山丘由时间堆成。山顶是星系早早聚集的地方，那里的迷雾最先散去。光从那里一点点进入更空旷的区域，而远离星系群的山谷黑<span class="keep">暗得最久。</span></p>
+							<p>大爆炸后约 6.1 亿年，这个切片有十分之一变得通透，到 8.1 亿年时达到一半。最后的山谷在约 11 亿年<span class="keep">时被填满。</span></p>
+						</div>
+					</div>
+					<figure class="span wall">
+						<div class="film" data-clock="0.00:869 1.54:966 3.08:1073 4.62:1193 6.17:1326 7.71:1473 9.25:1637 10.79:1748 12.33:1842 13.88:1944 15.42:2049 17.00:2162" data-credits="18.54">
+							<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/helium.webp" aria-label="发光的电离氦区域在类星体周围扩展，直到填满整个切片">
+								<source data-src="../videos/tour/phone/helium.mp4" media="(max-width: 736px), (max-height: 480px)" type="video/mp4">
+								<source data-src="../videos/tour/helium.mp4" type="video/mp4">
+							</video>
+						</div>
+						<figcaption class="wall-label">
+							<p><cite>类星体点亮氦</cite> Lumina 的同一个切片，时间从 9 亿年到 22 亿年。紫色气体中的氦还留着两个电子中的一个，橙色气体中的氦已经失去全部电子。AREPO，在 Frontier 上运行，20<span class="keep">26 年</span></p>
+							<p>影片：Xuejian Shen 与 <a href="https://lumina-simulation.com/"><span class="keep">Lumina 合作组</span></a></p>
+						</figcaption>
+					</figure>
+					<div class="container columns">
+						<h2>接下来是氦</h2>
+						<div class="room-text">
+							<p>氢还算容易。要把氦原子的最后一个电子拉走，光的能量必须是电离氢时的四倍，普通恒星几乎发不出这样的光。类星体是正在吞噬气体的黑洞，能大量发出<span class="keep">这样的光。</span></p>
+							<p>类星体很稀少，所以变化是一片一片发生的。每一片都围绕一个或一群类星体生长，最后的空隙在大爆炸后大约二十<span class="keep">亿年合拢。</span></p>
+						</div>
+					</div>
+				</section>
+
+				<section class="room" id="open">
+					<div class="container">
+						<h2>我们还<wbr/>不知道的事</h2>
+						<div class="questions">
+							<div>
+								<h3>黑洞怎么<wbr/>这么快<wbr/>就长得<wbr/>这么大？</h3>
+								<p>韦布望远镜发现，在宇宙最初的二十亿年里，有些黑洞<a href="https://arxiv.org/abs/2308.12331">相对于所在的星系过于沉重</a>，至少按今天的标准来看是这样。模拟必须选定黑洞如何诞生、能以多快的速度进食，而没有人知道哪种选<span class="keep">择是对的。</span></p>
+								<p><a href="#recipes">回到第 4 站：配方</a></p>
+							</div>
+							<div>
+								<h3>最早的星系<wbr/>为什么<wbr/>这么亮？</h3>
+								<p>在宇宙最初的 5 亿年里，韦布望远镜看到的<a href="https://arxiv.org/abs/2311.04279">明亮星系比多数模型预言的更多</a>。也许它们形成恒星的效率比今天的星系更高，也许恒星是突然成批诞生的，也许遮挡光线的<span class="keep">尘埃更少。</span></p>
+								<p><a href="#sky">回到第 8 站：天空</a></p>
+							</div>
+							<div>
+								<h3>暗物质是什么？</h3>
+								<p>本页中几乎所有模拟都把它当作又冷又重、只受引力作用的物质。如果它的粒子更轻，或者会相互碰撞弹开，那么最小的团块就会是另一种样子。模拟能告诉我们该<span class="keep">寻找什么。</span></p>
+								<p><a href="#gravity">回到第 2 站：引<span class="keep">力的作用</span></a></p>
+							</div>
+							<div>
+								<h3>模拟真的能<wbr/>“预言”吗？</h3>
+								<p>亚格子配方带有自由参数，就像机器上的旋钮。各个团队会选定一组真实观测，仔细调节这些旋钮，使结果与之相符。但选择符合哪些观测，本身就有取舍的成分；而调出来的吻合并<span class="keep">不是预言。</span></p>
+								<p>还有一个更深的问题。把同一个模拟做得更精细，<a href="https://arxiv.org/abs/1407.7040">这些旋钮往往要重新调节</a>。物理学中一些最好的理论没有这个问题：小到看不见的一切，只通过少数几个数影响更大的世界。这几个数只需测量一次，其余的便随之确定，无论看得多细。物理学家称这样的理论是“可重整化的”。今天的星系模拟还不是，这限制了它们真正能<span class="keep">预言多少。</span></p>
+								<p><a href="#recipes">回到第 4 站：配方</a></p>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section class="ending" id="end">
+					<div class="film" data-names="0.00:最古老的光|3.80:最早的星系发出的光驱散迷雾|9.10:引力把暗物质聚成星系团|20.80:它的重量弯折了身后星系的光|26.40:真实的星系团，由韦布望远镜拍摄" data-rest="27.2">
+						<video controls muted playsinline preload="none" width="1920" height="1080" poster="../images/tour/closing.webp" aria-label="最古老的光化为发光的气体，接着是暗物质星系团，然后是把光弯成弧线的模拟星系团，最后是一个真实的星系团">
+							<source data-src="../videos/tour/phone/closing.mp4" media="(max-width: 736px), (max-height: 480px)" type="video/mp4">
+							<source data-src="../videos/tour/closing.mp4" type="video/mp4">
+						</video>
+					</div>
+					<div class="container">
+						<div class="ending-text">
+							<h2>而这才是<wbr/>真实的宇宙</h2>
+							<p>这张照片由韦布望远镜拍摄，里面几乎每个光点都是一个星系。模拟必须从微弱的涟漪中长出这样一片天空。目前还没有哪个模拟能做到处处正确，而研究正是从<span class="keep">那里继续。</span></p>
+							<p class="ending-links"><a href="research1.html">了解我的研究</a> <a href="#main-content"><span class="keep">回到开头</span></a></p>
+						</div>
+						<div class="wall-label">
+							<p><cite>半分钟<wbr/>走完全程</cite>各个画面是不同的地方，并不是同一片区域随时间的变化。只有模拟星系团的两个画面是同一个天体。最后一张是 SMACS 0723，一个真实的星系团，带有真<span class="keep">实的光弧</span></p>
+							<p>影片：Xuejian Shen 与 <a href="https://lumina-simulation.com/"><span class="keep">Lumina 合作组</span></a>，其中的天图来自<a href="https://www.cosmos.esa.int/web/planck">欧洲空间局与普朗克合作组</a>。最后一张图片：NASA、ESA、CSA 和 STScI，<a href="https://esawebb.org/images/weic2209a/">CC BY 4.0</a><span class="keep">，经裁剪</span></p>
 						</div>
 					</div>
 				</section>
 			</div>
-
-				<section class="wrapper style1 reading">
-					<div class="container">
-						<h2>延伸阅读</h2>
-						<ul>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2020NatRP...2...42V/abstract">星系形成的宇宙学模拟</a>，综述，Vogelsberger、Marinacci、Torrey 和 Puchwein（2020）</li>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2005Natur.435..629S/abstract">Millennium 模拟</a>，Springel 等（2005）</li>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2005MNRAS.364.1105S/abstract">GADGET-2</a>，Springel（2005）</li>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2002A%26A...385..337T/abstract">RAMSES</a>，Teyssier（2002）</li>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2010MNRAS.401..791S/abstract">AREPO</a>，Springel（2010）</li>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2015MNRAS.450...53H/abstract">GIZMO</a>，Hopkins（2015）</li>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2014Natur.509..177V/abstract">Illustris</a>，Vogelsberger 等（2014）</li>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2018MNRAS.480..800H/abstract">FIRE-2</a>，Hopkins 等（2018）</li>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2019MNRAS.490.3196P/abstract">TNG50</a>，Pillepich 等（2019）</li>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.2199G/abstract">STARFORGE</a>，Grudić 等（2021）</li>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.511.4005K/abstract">THESAN</a>，Kannan 等（2022）</li>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.552g1469Z/abstract">Lumina</a>，Zier 等（2026）</li>
-						</ul>
-					</div>
-				</section>
 
 			</main>
 
@@ -498,7 +1098,7 @@
 							</section>
 							<section class="col-5 col-6-narrower col-12-mobilep">
 								<h3>联系我</h3>
-								<p> 电子邮箱： <a href="mailto:xuejianshen@fas.harvard.edu">xuejianshen@fas.harvard.edu</a> <br /> 电子邮箱： <a href="mailto:jacob.shen@cfa.harvard.edu">jacob.shen@cfa.harvard.edu</a> </p>
+								<p> 电子邮箱：<a href="mailto:xuejianshen@fas.harvard.edu">xuejianshen@fas.harvard.edu</a> <br /> 电子邮箱：<a href="mailto:jacob.shen@cfa.harvard.edu">jacob.shen@cfa.harvard.edu</a> </p>
 							</section>
 						</div>
 					</div>
@@ -523,6 +1123,7 @@
 			<script src="../assets/js/util.js"></script>
 		<script src="../assets/js/main.js"></script>
 		<script src="../assets/js/tour.js"></script>
+		<script src="../assets/js/pulls.js"></script>
 
 	</body>
 </html>

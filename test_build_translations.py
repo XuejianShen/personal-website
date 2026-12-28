@@ -13,6 +13,7 @@ import xml.etree.ElementTree as ET
 
 import build_projects
 import build_translations as translations
+import chinese_text
 
 
 class Inventory(HTMLParser):
@@ -169,6 +170,52 @@ class TranslationTests(unittest.TestCase):
         for english,chinese in translations.PAGE_PAIRS.items():
             self.assertIn(translations.public_url(english),locations)
             self.assertIn(translations.public_url(chinese),locations)
+
+
+class ChineseTextTests(unittest.TestCase):
+    def test_spaces_next_to_chinese_are_dropped_across_inline_tags(self):
+        for before, after in [
+            ('影片： <a href="x">Springel</a> 、 CC', '影片：<a href="x">Springel</a>、CC'),
+            ('是 <strong>哈佛大学</strong> 的', '是<strong>哈佛大学</strong>的'),
+            ('<cite>韦布</cite> 早期宇宙', '<cite>韦布</cite>早期宇宙'),
+            ('<a href="x">Tools</a>和 <a href="y">Font</a>', '<a href="x">Tools</a> 和 <a href="y">Font</a>'),
+            ('见 <a href="x">综述</a>）。 </p>', '见<a href="x">综述</a>）。</p>'),
+        ]:
+            with self.subTest(text=before):
+                self.assertEqual(chinese_text.close_spaces(before), after)
+
+    def test_spaces_that_separate_things_stay(self):
+        for text in ('在 Frontier 上运行', '<a href="x">阅读研究</a> <a href="y">回到开头</a>',
+                     '<span class="stop">4</span> <span>教它</span>', '<p>一</p>\n\t<p>二</p>'):
+            with self.subTest(text=text):
+                self.assertEqual(chinese_text.close_spaces(text), text)
+
+    def test_line_ends_and_numbers_hold_together(self):
+        self.assertEqual(chinese_text.typeset('<p>它们已经存在了 15 亿年之久，直到今天。</p>'),
+                         '<p>它们已经存在了 15\u00a0亿年之久，<span class="keep">直到今天。</span></p>')
+        self.assertEqual(chinese_text.typeset('<p>很短。</p>'), '<p>很短。</p>')
+        self.assertEqual(chinese_text.typeset('<p>共 16 颗恒星</p>'), '<p>共 16<span class="keep">\u00a0颗恒星</span></p>')
+        self.assertEqual(chinese_text.typeset('<p>见<a href="x">让星系停止形成恒星</a>。</p>'),
+                         '<p>见<a href="x">让星系停止<span class="keep">形成恒星</span></a>。</p>')
+        menu = '<li><a href="x">从宇宙的婴儿照开始</a></li>'
+        self.assertEqual(chinese_text.typeset(menu), menu)
+        script = '<script>var a = "中 文，直到今天。</p>";</script>'
+        self.assertEqual(chinese_text.typeset(script), script)
+
+    def test_short_links_in_labels_stay_whole(self):
+        label = '<figcaption class="wall-label"><p>影片：某某。<a href="x">%s</a></p></figcaption>'
+        self.assertEqual(chinese_text.typeset(label % '在导览中观看'),
+                         label % '<span class="keep">在导览中观看</span>')
+
+    def test_break_marks_become_wbr_in_headings_and_vanish_elsewhere(self):
+        self.assertEqual(chinese_text.plain('暗物质的本质¦是什么？'), '暗物质的本质是什么？')
+        for relative in translations.PAGE_PAIRS.values():
+            text = translations.plan_outputs()[translations.ROOT / relative].decode()
+            with self.subTest(page=relative):
+                self.assertNotIn(chinese_text.BREAK, text)
+                outside = re.sub(r'<(h1|h2|h3|cite)\b.*?</\1>', '', text, flags=re.S)
+                outside = re.sub(r'<p class="intro-line">.*?</p>', '', outside, flags=re.S)
+                self.assertEqual(outside.count('<wbr'), 0)
 
 
 if __name__=='__main__':

@@ -1,0 +1,89 @@
+/* Works: films and pictures shown as in a gallery, each with a wall label. Shared by the tour, the home page and the
+   inner pages. assets/js/tour.js runs the films: they play only in view, with one button to pause them. */
+.film { position: relative; background: #000; }
+.film-toggle {
+	position: absolute; right: 14px; bottom: 14px;
+	display: grid; place-items: center; width: 46px; height: 46px; min-width: 0; padding: 0;
+	color: #fff; background: #040815a6; border: 1px solid #fff9; border-radius: 50%;
+	transition: color .25s, border-color .25s;
+}
+.film-toggle:hover { color: var(--gold); border-color: var(--gold); background: #040815; }
+.film-toggle svg { width: 19px; fill: none; stroke: currentColor; stroke-width: 2.3; }
+.film-toggle.is-waiting { width: 58px; height: 58px; }
+.film-toggle.is-waiting svg { fill: currentColor; stroke: none; width: 23px; }
+
+/* The card beside each work. Its paper stays light in both themes. */
+.wall-label {
+	display: block;
+	box-sizing: border-box;
+	width: fit-content;
+	max-width: 31em;
+	margin-top: 16px;
+	padding: 1.05em 1.3em 1.1em;
+	background: #f9f8f4;
+	color: #454e60;
+	font-size: 14px;
+	line-height: 1.5;
+	text-align: left;
+}
+.wall-label cite { display: block; font: 400 1.35em/1.25 var(--serif); font-style: normal; color: #161e2b; margin-bottom: .32em; }
+.night .wall-label p { margin: 0; color: inherit; font-size: inherit; line-height: inherit; max-width: none; }
+.night .wall-label p + p { margin-top: .4em; }
+.night .wall-label a { color: #774613; text-decoration: underline; text-underline-offset: 2px; }
+.night .wall-label a:hover { color: #161e2b; }
+.night .wall-label :focus-visible { outline-color: #774613; }
+
+/* An opening that fills the window: the work behind, the words over its dark side. */
+.inner .opening { position: relative; isolation: isolate; display: flex; flex-direction: column; justify-content: center; min-height: max(560px, 100svh - var(--bar)); padding-block: clamp(56px, 6vw, 104px); }
+.inner .opening--low { min-height: max(440px, 74svh); }
+.opening > .film { overflow: hidden; }
+.opening > .film, .opening > .opening-still { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+.opening > .film video { display: block; width: 100%; height: 100%; object-fit: cover; transition: opacity .6s; }
+.opening > .film.is-turning video { opacity: 0; }
+.inner .opening:before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(90deg, #040815f5 0, #040815d9 34%, #0408153d 66%, #04081500 86%), linear-gradient(0deg, #040815b3, #04081500 26%); }
+.inner .opening:after { content: none; }
+.opening > .container { pointer-events: none; }
+.opening > .container > * { pointer-events: auto; }
+.opening .film-toggle { top: 14px; bottom: auto; }
+.opening > .wall-label { position: absolute; right: var(--gutter); bottom: clamp(24px, 3vw, 48px); max-width: 25em; margin: 0; }
+.inner .opening .page-hero-text { max-width: min(46em, 58%); }
+.inner #main-content .opening .page-hero-text p { max-width: 38em; }
+
+/* The galaxy turns in the middle of its frame, so it moves over to the free side. */
+.group .opening > .film video { object-position: center; transform: translateX(17%); }
+
+/* A work across the full width between two parts of a page. The label hangs over its lower edge. */
+.work { position: relative; margin: 0; background: var(--night); }
+.work > .film video, .work > img { display: block; width: 100%; height: clamp(300px, 78vh, 860px); object-fit: cover; }
+.work > .wall-label { position: absolute; right: 7vw; bottom: 0; transform: translateY(50%); max-width: 27em; margin: 0; }
+.inner #main-content .work + .wrapper { padding-top: clamp(120px, 10vw, 170px); }
+
+.work--last > .wall-label { transform: none; bottom: clamp(24px, 3vw, 48px); }
+@media (max-width: 1100px) { .work .film-toggle { top: 14px; bottom: auto; } }   /* clear of the wall label */
+
+/* Three or four pictures in a row, edge to edge */
+.triptych { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; margin: 0; background: var(--night); position: relative; }
+.triptych img { display: block; width: 100%; height: clamp(220px, 34vw, 620px); object-fit: cover; }
+.triptych--four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.triptych--four img { height: auto; aspect-ratio: 1; }
+.triptych > .wall-label { position: absolute; right: 7vw; bottom: 0; transform: translateY(50%); max-width: 27em; margin: 0; }
+.inner #main-content .triptych + .wrapper { padding-top: clamp(110px, 9vw, 150px); }
+.inner #main-content .triptych--four + .wrapper { padding-top: clamp(150px, 11vw, 180px); }
+
+@media (max-width: 980px) {
+	.inner .opening .page-hero-text { max-width: 74%; }
+}
+@media (max-width: 736px) {
+	.inner .opening, .inner .opening--low { min-height: 0; padding-block: 0 34px; }
+	.opening > .film, .opening > .opening-still { position: relative; height: 74vw; margin-bottom: 26px; }
+	.inner .opening:before { content: none; }
+	.inner .opening .page-hero-text { max-width: none; }
+	.group .opening > .film video { transform: none; }
+	.opening > .wall-label, .work > .wall-label, .triptych > .wall-label { position: static; transform: none; margin: 22px 6vw 0; max-width: 31em; }
+	.work { background: none; }
+	.work > .film video, .work > img { height: 62vw; }
+	.triptych { background: none; }
+	.triptych--four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.triptych > .wall-label { grid-column: 1 / -1; margin-top: 12px; }
+	.inner #main-content :is(.work, .triptych, .triptych--four) + .wrapper { padding-top: 40px; }
+}

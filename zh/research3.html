@@ -39,6 +39,7 @@
 		<link rel="stylesheet" href="../assets/css/research-tabs.css" />
 		<link rel="stylesheet" href="../assets/css/night.css" />
 		<link rel="stylesheet" href="../assets/css/inner.css" />
+		<link rel="stylesheet" href="../assets/css/works.css" />
 	</head>
 	<body class="night inner research3 is-preload">
 		<a class="skip-link" href="#main-content">跳转到主要内容</a>
@@ -63,6 +64,7 @@
 								<li><a href="publications.html">论文</a></li>
 								<li><a href="data.html">数据</a></li>
 								<li><a href="press.html">媒体报道</a></li>
+								<li><a href="simulations.html">模拟之旅</a></li>
 								<li class="language-item"><span class="translation-badge">AI 译文</span><span class="language-choices" role="group" aria-label="语言" translate="no"><a class="language-option" data-language-option data-language-switch translate="no" href="../pages/research3.html" hreflang="en" lang="en" aria-label="English">English</a><a class="language-option is-active" data-language-option data-language-switch translate="no" href="research3.html" hreflang="zh-CN" lang="zh-CN" aria-label="中文（AI 翻译）" aria-current="true">中文</a></span><button type="button" class="theme-toggle" aria-label="深色模式" aria-pressed="false"></button></li>
 							</ul>
 						</nav>
@@ -74,41 +76,53 @@
 			<main id="main-content" tabindex="-1">
 
 			<!-- Main -->
-				<section class="page-hero" style="background-image: url(&#x27;../images/lumina_200cMpc_hero.jpg&#x27;);">
+				<section class="page-hero opening">
+					<div class="film" data-from="5.5" data-until="17.9">
+						<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/reionization.webp" aria-label="发光的气体泡在 Lumina 模拟的一个切片中生长、相遇并填满整个画面">
+							<source data-src="../videos/tour/reionization.mp4" type="video/mp4">
+						</video>
+					</div>
 					<div class="container">
 					<nav class="research-switch" aria-label="研究主题">
 						<a href="research1.html">非标准暗物质</a>
 						<a class="is-active" aria-current="page" href="research3.html">高红移星系与活动星系核</a>
-						<a href="simulations.html">宇宙学模拟</a>
 					</nav>
 					<div class="page-hero-text page-hero-text--center">
-						<h1>宇宙最初十亿年中，星系与超大质量黑洞如何形成和演化？</h1>
-						<p>JWST 揭示了宇宙中此前未知的领域，也对星系形成与超大质量黑洞起源的理论模型提出了新的挑战。</p>
+						<h1>宇宙最初<wbr/>十亿年中，星系与<wbr/>超大质量黑洞<wbr/>如何形成<wbr/>和演化？</h1>
+						<p>JWST 揭示了宇宙中此前未知的领域，也对星系形成与超大质量黑洞起源的理论模型提出了<span class="keep">新的挑战。</span></p>
 					</div>
-					<figure class="page-hero-strip">
-						<picture>
-							<source type="image/webp" srcset="../images/JWST-first-field_480.webp 480w, ../images/JWST-first-field_960.webp 960w" sizes="(max-width: 980px) 32vw, (max-width: 1280px) 317px, (max-width: 1680px) 397px, 464px">
-							<img src="../images/JWST-first-field_960.jpg" srcset="../images/JWST-first-field_480.jpg 480w, ../images/JWST-first-field_960.jpg 960w" sizes="(max-width: 980px) 32vw, (max-width: 1280px) 317px, (max-width: 1680px) 397px, 464px" width="1960" height="2000" alt="James Webb Space Telescope 观测到的首张深场图像" decoding="async">
-						</picture>
-						<picture>
-							<source type="image/webp" srcset="../images/JWST-interacting-galaxy_480.webp 480w, ../images/JWST-interacting-galaxy_960.webp 960w" sizes="(max-width: 980px) 32vw, (max-width: 1280px) 317px, (max-width: 1680px) 397px, 464px">
-							<img src="../images/JWST-interacting-galaxy_960.jpg" srcset="../images/JWST-interacting-galaxy_480.jpg 480w, ../images/JWST-interacting-galaxy_960.jpg 960w" sizes="(max-width: 980px) 32vw, (max-width: 1280px) 317px, (max-width: 1680px) 397px, 464px" width="2000" height="1917" alt="James Webb Space Telescope 观测到的相互作用星系" decoding="async">
-						</picture>
-						<picture>
-							<source type="image/webp" srcset="../images/JWST-interacting-galaxy-2_480.webp 480w, ../images/JWST-interacting-galaxy-2_960.webp 960w" sizes="(max-width: 980px) 32vw, (max-width: 1280px) 317px, (max-width: 1680px) 397px, 464px">
-							<img src="../images/JWST-interacting-galaxy-2_960.jpg" srcset="../images/JWST-interacting-galaxy-2_480.jpg 480w, ../images/JWST-interacting-galaxy-2_960.jpg 960w" sizes="(max-width: 980px) 32vw, (max-width: 1280px) 317px, (max-width: 1680px) 397px, 464px" width="4036" height="4096" alt="James Webb Space Telescope 观测到的相互作用星系的另一幅图像" decoding="async">
-						</picture>
-						<figcaption class="page-hero-credit">版权所有：NASA</figcaption>
-					</figure>
+					</div>
+					<div class="wall-label">
+						<p><cite>迷雾散去</cite> Lumina 的一个切片，展现宇宙最初的 12 亿年。蓝色气体呈中性，红色到金色的气体已被年轻星系的光电离，蓝白色的亮点<span class="keep">是类星体</span></p>
+						<p>影片：Xuejian Shen 与 <a href="https://lumina-simulation.com/"><span class="keep">Lumina 合作组</span></a>。<a href="simulations.html#next"><span class="keep">在导览中观看</span></a></p>
 					</div>
 				</section>
+
+				<figure class="triptych">
+					<picture>
+						<source type="image/webp" srcset="../images/JWST-first-field_480.webp 480w, ../images/JWST-first-field_960.webp 960w" sizes="34vw">
+						<img src="../images/JWST-first-field_960.jpg" srcset="../images/JWST-first-field_480.jpg 480w, ../images/JWST-first-field_960.jpg 960w" sizes="34vw" width="1960" height="2000" alt="James Webb Space Telescope 观测到的首张深场图像" decoding="async">
+					</picture>
+					<picture>
+						<source type="image/webp" srcset="../images/JWST-interacting-galaxy_480.webp 480w, ../images/JWST-interacting-galaxy_960.webp 960w" sizes="34vw">
+						<img src="../images/JWST-interacting-galaxy_960.jpg" srcset="../images/JWST-interacting-galaxy_480.jpg 480w, ../images/JWST-interacting-galaxy_960.jpg 960w" sizes="34vw" width="2000" height="1917" alt="James Webb Space Telescope 观测到的相互作用星系" decoding="async">
+					</picture>
+					<picture>
+						<source type="image/webp" srcset="../images/JWST-interacting-galaxy-2_480.webp 480w, ../images/JWST-interacting-galaxy-2_960.webp 960w" sizes="34vw">
+						<img src="../images/JWST-interacting-galaxy-2_960.jpg" srcset="../images/JWST-interacting-galaxy-2_480.jpg 480w, ../images/JWST-interacting-galaxy-2_960.jpg 960w" sizes="34vw" width="4036" height="4096" alt="James Webb Space Telescope 观测到的相互作用星系的另一幅图像" decoding="async">
+					</picture>
+					<figcaption class="wall-label">
+						<p><cite>韦布的<wbr/>三个视角</cite>星系团 SMACS 0723、斯蒂芬五重星系和<span class="keep">车轮星系</span></p>
+						<p>图像：NASA、ESA、CSA 和 STScI</p>
+					</figcaption>
+				</figure>
 
 				<section class="wrapper style1 research-body">
 					<div class="container">
 				<article class="topic">
 					<div class="topic-intro">
-						<h2>JWST 视野中的高红移星系</h2>
-						<p>随着关键观测设备（例如 <a href="https://webb.nasa.gov/index.html">JWST</a>、 <a href="https://roman.gsfc.nasa.gov/">Roman</a>）的发展，高红移星系无疑将成为未来十年天体物理学研究的热点。这些观测设备将为理解宇宙中第一代星系的形成与演化带来新机会，也为研究和限制基本物理提供新的途径。</p>
+						<h2>JWST 视野中的<wbr/>高红移星系</h2>
+						<p>随着关键观测设备（例如 <a href="https://webb.nasa.gov/index.html">JWST</a>、<a href="https://roman.gsfc.nasa.gov/">Roman</a>）的发展，高红移星系无疑将成为未来十年天体物理学研究的热点。这些观测设备将为理解宇宙中第一代星系的形成与演化带来新机会，也为研究和限制基本物理提供<span class="keep">新的途径。</span></p>
 					</div>
 					<h3 class="projects-heading">研究项目</h3>
 					<div class="project-tabs" data-category="highz_galaxies">
@@ -141,10 +155,27 @@
 						<!-- PROJECTS:END -->
 					</div>
 				</article>
+					</div>
+				</section>
+
+				<figure class="work">
+					<div class="film" data-from="1.5" data-until="18.3">
+						<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/helium.webp" aria-label="发光的电离氦区域在类星体周围扩展，直到填满整个切片">
+							<source data-src="../videos/tour/helium.mp4" type="video/mp4">
+						</video>
+					</div>
+					<figcaption class="wall-label">
+						<p><cite>类星体点亮氦</cite> Lumina 的同一个切片，时间从 9 亿年到 22 亿年。橙色区域是失去全部两个<span class="keep">电子的氦</span></p>
+						<p>影片：Xuejian Shen 与 <a href="https://lumina-simulation.com/"><span class="keep">Lumina 合作组</span></a></p>
+					</figcaption>
+				</figure>
+
+				<section class="wrapper style1 research-body">
+					<div class="container">
 				<article class="topic">
 					<div class="topic-intro">
-						<h2>早期宇宙中的超大质量黑洞与活动星系核</h2>
-						<p>超大质量黑洞（SMBH）被认为在星系和宇宙的演化中发挥着关键作用。吸积物质时，它们表现为活动星系核（AGN）或类星体。这些天体是宇宙中最明亮的对象，能够显著影响其宿主星系的演化以及宇宙的相变过程。然而，这些超大质量黑洞的起源仍然是一个谜。我们希望通过对高红移活动星系核的观测找到答案。</p>
+						<h2>早期宇宙中的<wbr/>超大质量黑洞<wbr/>与活动星系核</h2>
+						<p>超大质量黑洞（SMBH）被认为在星系和宇宙的演化中发挥着关键作用。吸积物质时，它们表现为活动星系核（AGN）或类星体。这些天体是宇宙中最明亮的对象，能够显著影响其宿主星系的演化以及宇宙的相变过程。然而，这些超大质量黑洞的起源仍然是一个谜。我们希望通过对高红移活动星系核的观测<span class="keep">找到答案。</span></p>
 					</div>
 					<h3 class="projects-heading">研究项目</h3>
 					<div class="project-tabs" data-category="smbh">
@@ -190,7 +221,7 @@
 							</section>
 							<section class="col-5 col-6-narrower col-12-mobilep">
 								<h3>联系我</h3>
-								<p> 电子邮箱： <a href="mailto:xuejianshen@fas.harvard.edu">xuejianshen@fas.harvard.edu</a> <br /> 电子邮箱： <a href="mailto:jacob.shen@cfa.harvard.edu">jacob.shen@cfa.harvard.edu</a> </p>
+								<p> 电子邮箱：<a href="mailto:xuejianshen@fas.harvard.edu">xuejianshen@fas.harvard.edu</a> <br /> 电子邮箱：<a href="mailto:jacob.shen@cfa.harvard.edu">jacob.shen@cfa.harvard.edu</a> </p>
 							</section>
 						</div>
 					</div>
@@ -214,6 +245,7 @@
 			<script src="../assets/js/breakpoints.min.js"></script>
 			<script src="../assets/js/util.js"></script>
 		<script src="../assets/js/main.js"></script>
+		<script src="../assets/js/tour.js"></script>
 		<script src="../assets/js/projects-data.zh-CN.js"></script>
 		<script src="../assets/js/research-tabs.js"></script>
 

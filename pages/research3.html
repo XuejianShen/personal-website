@@ -38,6 +38,7 @@
 		<link rel="stylesheet" href="../assets/css/research-tabs.css" />
 		<link rel="stylesheet" href="../assets/css/night.css" />
 		<link rel="stylesheet" href="../assets/css/inner.css" />
+		<link rel="stylesheet" href="../assets/css/works.css" />
 	</head>
 	<body class="night inner research3 is-preload">
 		<a class="skip-link" href="#main-content">Skip to main content</a>
@@ -62,6 +63,7 @@
 								<li><a href="publications.html">Publications</a></li>
 								<li><a href="data.html">Data</a></li>
 								<li><a href="press.html">Press</a></li>
+								<li><a href="simulations.html">Tour</a></li>
 								<li class="language-item"><span class="language-choices" role="group" aria-label="Language" translate="no"><a class="language-option is-active" data-language-option data-language-switch translate="no" href="research3.html" hreflang="en" lang="en" aria-label="English" aria-current="true">English</a><a class="language-option" data-language-option data-language-switch translate="no" href="../zh/research3.html" hreflang="zh-CN" lang="zh-CN" aria-label="中文（AI 翻译）">中文</a></span><button type="button" class="theme-toggle" aria-label="Dark mode" aria-pressed="false"></button></li>
 							</ul>
 						</nav>
@@ -71,34 +73,46 @@
 			<main id="main-content" tabindex="-1">
 
 			<!-- Main -->
-				<section class="page-hero" style="background-image: url('../images/lumina_200cMpc_hero.jpg');">
+				<section class="page-hero opening">
+					<div class="film" data-from="5.5" data-until="17.9">
+						<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/reionization.webp" aria-label="Bubbles of glowing gas grow, meet and fill a slice of the Lumina simulation">
+							<source data-src="../videos/tour/reionization.mp4" type="video/mp4">
+						</video>
+					</div>
 					<div class="container">
 					<nav class="research-switch" aria-label="Research topics">
 						<a href="research1.html">Alternative Dark Matter</a>
 						<a class="is-active" aria-current="page" href="research3.html">High-Redshift Galaxies &amp; AGN</a>
-						<a href="simulations.html">Cosmological Simulations</a>
 					</nav>
 					<div class="page-hero-text page-hero-text--center">
 						<h1>How do Galaxies and SMBHs form and evolve in the First Billion years of the Universe?</h1>
 						<p>JWST has revealed an uncharted territory of the Universe and posed new challenges to theoretical models for galaxy formation & origin of SMBHs.</p>
 					</div>
-					<figure class="page-hero-strip">
-						<picture>
-							<source type="image/webp" srcset="../images/JWST-first-field_480.webp 480w, ../images/JWST-first-field_960.webp 960w" sizes="(max-width: 980px) 32vw, (max-width: 1280px) 317px, (max-width: 1680px) 397px, 464px">
-							<img src="../images/JWST-first-field_960.jpg" srcset="../images/JWST-first-field_480.jpg 480w, ../images/JWST-first-field_960.jpg 960w" sizes="(max-width: 980px) 32vw, (max-width: 1280px) 317px, (max-width: 1680px) 397px, 464px" width="1960" height="2000" alt="The first deep field observed by the James Webb Space Telescope" decoding="async">
-						</picture>
-						<picture>
-							<source type="image/webp" srcset="../images/JWST-interacting-galaxy_480.webp 480w, ../images/JWST-interacting-galaxy_960.webp 960w" sizes="(max-width: 980px) 32vw, (max-width: 1280px) 317px, (max-width: 1680px) 397px, 464px">
-							<img src="../images/JWST-interacting-galaxy_960.jpg" srcset="../images/JWST-interacting-galaxy_480.jpg 480w, ../images/JWST-interacting-galaxy_960.jpg 960w" sizes="(max-width: 980px) 32vw, (max-width: 1280px) 317px, (max-width: 1680px) 397px, 464px" width="2000" height="1917" alt="Interacting galaxies observed by the James Webb Space Telescope" decoding="async">
-						</picture>
-						<picture>
-							<source type="image/webp" srcset="../images/JWST-interacting-galaxy-2_480.webp 480w, ../images/JWST-interacting-galaxy-2_960.webp 960w" sizes="(max-width: 980px) 32vw, (max-width: 1280px) 317px, (max-width: 1680px) 397px, 464px">
-							<img src="../images/JWST-interacting-galaxy-2_960.jpg" srcset="../images/JWST-interacting-galaxy-2_480.jpg 480w, ../images/JWST-interacting-galaxy-2_960.jpg 960w" sizes="(max-width: 980px) 32vw, (max-width: 1280px) 317px, (max-width: 1680px) 397px, 464px" width="4036" height="4096" alt="A second view of interacting galaxies observed by the James Webb Space Telescope" decoding="async">
-						</picture>
-						<figcaption class="page-hero-credit">Copyright @NASA</figcaption>
-					</figure>
+					</div>
+					<div class="wall-label">
+						<p><cite>The fog clears</cite> A slice of Lumina over the first 1.2 billion years. Blue gas is neutral, and red to gold gas has been ionized by light from young galaxies. Blue-white sparks are quasars</p>
+						<p>Film: Xuejian Shen and the <a href="https://lumina-simulation.com/">Lumina collaboration</a>. <a href="simulations.html#next">See it in the tour</a></p>
 					</div>
 				</section>
+
+				<figure class="triptych">
+					<picture>
+						<source type="image/webp" srcset="../images/JWST-first-field_480.webp 480w, ../images/JWST-first-field_960.webp 960w" sizes="34vw">
+						<img src="../images/JWST-first-field_960.jpg" srcset="../images/JWST-first-field_480.jpg 480w, ../images/JWST-first-field_960.jpg 960w" sizes="34vw" width="1960" height="2000" alt="The first deep field observed by the James Webb Space Telescope" decoding="async">
+					</picture>
+					<picture>
+						<source type="image/webp" srcset="../images/JWST-interacting-galaxy_480.webp 480w, ../images/JWST-interacting-galaxy_960.webp 960w" sizes="34vw">
+						<img src="../images/JWST-interacting-galaxy_960.jpg" srcset="../images/JWST-interacting-galaxy_480.jpg 480w, ../images/JWST-interacting-galaxy_960.jpg 960w" sizes="34vw" width="2000" height="1917" alt="Interacting galaxies observed by the James Webb Space Telescope" decoding="async">
+					</picture>
+					<picture>
+						<source type="image/webp" srcset="../images/JWST-interacting-galaxy-2_480.webp 480w, ../images/JWST-interacting-galaxy-2_960.webp 960w" sizes="34vw">
+						<img src="../images/JWST-interacting-galaxy-2_960.jpg" srcset="../images/JWST-interacting-galaxy-2_480.jpg 480w, ../images/JWST-interacting-galaxy-2_960.jpg 960w" sizes="34vw" width="4036" height="4096" alt="A second view of interacting galaxies observed by the James Webb Space Telescope" decoding="async">
+					</picture>
+					<figcaption class="wall-label">
+						<p><cite>Three views from Webb</cite> The cluster SMACS 0723, Stephan’s Quintet and the Cartwheel Galaxy</p>
+						<p>Images: NASA, ESA, CSA, and STScI</p>
+					</figcaption>
+				</figure>
 
 				<section class="wrapper style1 research-body">
 					<div class="container">
@@ -138,6 +152,23 @@
 						<!-- PROJECTS:END -->
 					</div>
 				</article>
+					</div>
+				</section>
+
+				<figure class="work">
+					<div class="film" data-from="1.5" data-until="18.3">
+						<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/helium.webp" aria-label="Glowing patches of ionized helium spread around quasars until they fill the slice">
+							<source data-src="../videos/tour/helium.mp4" type="video/mp4">
+						</video>
+					</div>
+					<figcaption class="wall-label">
+						<p><cite>Quasars light up helium</cite> The same slice of Lumina, from 0.9 to 2.2 billion years. The orange patches are helium that has lost both of its electrons</p>
+						<p>Film: Xuejian Shen and the <a href="https://lumina-simulation.com/">Lumina collaboration</a></p>
+					</figcaption>
+				</figure>
+
+				<section class="wrapper style1 research-body">
+					<div class="container">
 				<article class="topic">
 					<div class="topic-intro">
 						<h2>SMBHs (AGN) in the early Universe</h2>
@@ -211,6 +242,7 @@
 			<script src="../assets/js/breakpoints.min.js"></script>
 			<script src="../assets/js/util.js"></script>
 		<script src="../assets/js/main.js"></script>
+		<script src="../assets/js/tour.js"></script>
 		<script src="../assets/js/projects-data.js"></script>
 		<script src="../assets/js/research-tabs.js"></script>
 

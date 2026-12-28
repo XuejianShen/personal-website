@@ -14,6 +14,7 @@ from urllib.parse import urlsplit, urlunsplit
 import xml.etree.ElementTree as ET
 
 import build_projects
+import chinese_text
 
 ROOT = Path(__file__).resolve().parent
 BASE = 'https://shenxuejian.com/'
@@ -25,7 +26,7 @@ NOTICE = '本中文版本由 AI 翻译，可能存在错误或表述不准确之
 LANG_START = '<!-- LANGUAGES:START -->'
 LANG_END = '<!-- LANGUAGES:END -->'
 VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param', 'source', 'track', 'wbr'}
-TEXT_ATTRIBUTES = {'alt', 'title', 'aria-label', 'data-full-label', 'data-label', 'data-name'}
+TEXT_ATTRIBUTES = {'alt', 'title', 'aria-label', 'data-full-label', 'data-label', 'data-name', 'data-names'}
 
 
 def normalized(value):
@@ -101,7 +102,7 @@ class ChinesePage(HTMLParser):
         self.generated = False
         self.missing = set()
 
-    def translate(self, value):
+    def translate(self, value, heading=False):
         key = normalized(value)
         if not key:
             return value
@@ -110,7 +111,8 @@ class ChinesePage(HTMLParser):
                 self.missing.add(key)
             return value
         match = re.match(r'^(\s*)(.*?)(\s*)$', value, re.S)
-        return match[1] + self.translations[key] + match[3]
+        translated = self.translations[key]
+        return match[1] + (translated if heading else chinese_text.plain(translated)) + match[3]
 
     def local_url(self, value):
         url = urlsplit(value)
@@ -167,13 +169,14 @@ class ChinesePage(HTMLParser):
         elif self.generated:
             self.output.append(html.escape(data, quote=False))
         else:
-            self.output.append(html.escape(self.translate(data), quote=False))
+            heading = any(tag in chinese_text.HEADINGS for tag in self.stack)
+            self.output.append(html.escape(self.translate(data, heading), quote=False).replace(chinese_text.BREAK, '<wbr/>'))
 
     def handle_comment(self, data):
         self.output.append('<!--' + data + '-->')
-        if data.strip() in ('PUBLICATIONS:START', 'PUBLICATION_METRICS:START'):
+        if data.strip() in ('PUBLICATIONS:START', 'PUBLICATION_METRICS:START', 'PUBLICATION_TOTAL:START'):
             self.generated = True
-        elif data.strip() in ('PUBLICATIONS:END', 'PUBLICATION_METRICS:END'):
+        elif data.strip() in ('PUBLICATIONS:END', 'PUBLICATION_METRICS:END', 'PUBLICATION_TOTAL:END'):
             self.generated = False
 
     def handle_decl(self, decl):
@@ -188,7 +191,7 @@ def chinese_page(text, source, destination, translations, snapshot, metrics, chi
         text = build_projects.PROJECT_SUMMARIES.sub('', text)
     parser = ChinesePage(source, destination, translations)
     parser.feed(text)
-    translated = ''.join(parser.output)
+    translated = chinese_text.typeset(''.join(parser.output))
     translated = configure_language(translated, destination, source, destination, chinese=True)
     english_href = posixpath.relpath(source, posixpath.dirname(destination))
     notice = '<aside class="translation-notice" aria-label="AI 翻译说明"><div class="container"><strong>AI 翻译版本</strong><span>' + NOTICE + '</span><a class="translation-original" data-language-switch href="' + english_href + '" lang="en" hreflang="en">查看英文原文</a></div></aside>\n\n\t\t\t'
@@ -199,6 +202,8 @@ def chinese_page(text, source, destination, translations, snapshot, metrics, chi
         translated = build_projects.render_project_summaries(translated, chinese_projects)
     if source == 'pages/publications.html':
         translated = publications.replace_block(translated, publications.START, publications.END, publications.render_publications(snapshot, locale='zh-CN'))
+        if metrics and publications.TOTAL_START in translated:
+            translated = publications.replace_block(translated, publications.TOTAL_START, publications.TOTAL_END, publications.render_total(metrics, len(snapshot['records']), locale='zh-CN'))
     if source == 'index.html':
         if metrics:
             translated = publications.replace_block(translated, publications.METRICS_START, publications.METRICS_END, publications.render_metrics(metrics, locale='zh-CN'))

@@ -32,6 +32,7 @@
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<link rel="stylesheet" href="assets/css/night.css?v=e7ed0588" />
 		<link rel="stylesheet" href="assets/css/home.css" />
+		<link rel="stylesheet" href="assets/css/works.css" />
 		<link rel="stylesheet" href="assets/css/journey.css" />
 		<script type="application/ld+json">
 {
@@ -93,6 +94,7 @@
 								<li><a href="pages/publications.html">Publications</a></li>
 								<li><a href="pages/data.html">Data</a></li>
 								<li><a href="pages/press.html">Press</a></li>
+								<li><a href="pages/simulations.html">Tour</a></li>
 								<li class="language-item"><span class="language-choices" role="group" aria-label="Language" translate="no"><a class="language-option is-active" data-language-option data-language-switch translate="no" href="index.html" hreflang="en" lang="en" aria-label="English" aria-current="true">English</a><a class="language-option" data-language-option data-language-switch translate="no" href="zh/index.html" hreflang="zh-CN" lang="zh-CN" aria-label="中文（AI 翻译）">中文</a></span><button type="button" class="theme-toggle" aria-label="Dark mode" aria-pressed="false"></button></li>
 							</ul>
 						</nav>
@@ -111,10 +113,16 @@
 					<div class="cover-intro">
 						<h1 id="cover-name"><span lang="zh-CN">沈学简</span><span lang="en" translate="no"><span>Xuejian<span class="name-open">(</span>Jacob) Shen</span></span></h1>
 						<p>I’m a theoretical and computational astrophysicist at Harvard&nbsp;CfA. I study the nature of dark matter and how galaxies and supermassive black holes form and evolve.</p>
-						<a id="explore-universe" href="videos/lumina_journey_1080p.mp4" aria-haspopup="dialog">
-							<span class="play-symbol"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5 17 10 5 17.5Z" fill="currentColor"/></svg></span>
-							Explore the Universe
-						</a>
+						<div class="cover-actions">
+							<a id="explore-universe" href="videos/lumina_journey_1080p.mp4" aria-haspopup="dialog">
+								<span class="play-symbol"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5 17 10 5 17.5Z" fill="currentColor"/></svg></span>
+								Explore the Universe
+							</a>
+							<a href="pages/simulations.html">
+								<span class="play-symbol play-symbol--go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+								Take a tour
+							</a>
+						</div>
 					</div>
 
 					<div class="cover-foot">
@@ -155,34 +163,7 @@
 					</div>
 				</section>
 
-				<section class="home-work home-width" id="work" aria-labelledby="work-title">
-					<div class="work-title">
-						<h2 id="work-title">Selected research</h2>
-						<a class="inline-link" href="pages/publications.html">All publications</a>
-					</div>
-					<div class="stories">
-						<a class="story" href="pages/research3.html#uv-variability">
-							<figure><img src="images/JWST-first-field_960.webp" alt="Webb’s First Deep Field" loading="lazy"><figcaption>NASA · ESA · CSA · STScI</figcaption></figure>
-							<span class="kicker">Cosmic dawn</span>
-							<h3>A burst of light</h3>
-							<p>Brief bursts of star formation could explain why Webb sees so many bright galaxies in the early universe.</p>
-						</a>
-						<a class="story" href="pages/research1.html#sidm-dissipative">
-							<figure><img class="dwarf-halo" src="images/dSIDM_dark.png" alt="Simulated dark matter distribution" loading="lazy"></figure>
-							<span class="kicker">Dark matter</span>
-							<h3>When dark matter cools</h3>
-							<p>In our simulations, dark matter that loses energy in collisions gathers more densely at the centers of galaxies.</p>
-						</a>
-						<a class="story" href="pages/research3.html#lumina">
-							<figure><img src="images/home/lumina-heiii.jpg" alt="Warm colors trace regions where quasars have doubly ionized helium in the Lumina simulation." loading="lazy"></figure>
-							<span class="kicker">Lumina · AGN</span>
-							<h3>A black hole census</h3>
-							<p>Can a single model explain how common bright quasars and Webb’s Little Red Dots were in the early universe?</p>
-						</a>
-					</div>
-				</section>
-
-			<!-- Research Highlights -->
+				<!-- Publication numbers -->
 				<section class="wrapper style3 highlights-section" id="publications" aria-labelledby="publications-title">
 					<div class="container">
 						<div class="highlights-row">
@@ -213,6 +194,49 @@
 					</div>
 				</section>
 
+				<section class="home-work home-width" id="work" aria-labelledby="work-title">
+					<div class="work-title">
+						<h2 id="work-title">Selected research</h2>
+						<a class="inline-link" href="pages/publications.html">All publications</a>
+					</div>
+					<div class="stories">
+						<a class="story" href="pages/research3.html#uv-variability">
+							<figure><img src="images/JWST-first-field_960.webp" alt="Webb’s First Deep Field" loading="lazy"><figcaption>NASA · ESA · CSA · STScI</figcaption></figure>
+							<span class="kicker">Cosmic dawn</span>
+							<h3>A burst of light</h3>
+							<p>Brief bursts of star formation could explain why Webb sees so many bright galaxies in the early universe.</p>
+						</a>
+						<a class="story" href="pages/research1.html#sidm-dissipative">
+							<figure><img class="dwarf-halo" src="images/dSIDM_dark.png" alt="Simulated dark matter distribution" loading="lazy"></figure>
+							<span class="kicker">Dark matter</span>
+							<h3>When dark matter cools</h3>
+							<p>In our simulations, dark matter that loses energy in collisions gathers more densely at the centers of galaxies.</p>
+						</a>
+						<a class="story" href="pages/research3.html#lumina">
+							<figure><img src="images/home/lumina-heiii.jpg" alt="Warm colors trace regions where quasars have doubly ionized helium in the Lumina simulation." loading="lazy"></figure>
+							<span class="kicker">Lumina · AGN</span>
+							<h3>A black hole census</h3>
+							<p>Can a single model explain how common bright quasars and Webb’s Little Red Dots were in the early universe?</p>
+						</a>
+					</div>
+				</section>
+
+				<section class="home-tour" aria-labelledby="tour-title">
+					<img src="images/tour/lens.webp" srcset="images/tour/lens-1000.webp 1000w, images/tour/lens.webp 1920w, images/tour/lens-3840.webp 3840w" sizes="100vw" width="1920" height="1080" alt="Pale galaxies of a cluster on black, with long orange arcs curving around them" loading="lazy" decoding="async">
+					<div class="home-width">
+						<div class="home-tour-text">
+							<span class="kicker">Tour</span>
+							<h2 id="tour-title">How do you build a universe in a computer?</h2>
+							<p>Eight stops through cosmological simulations, with films, a chart of the field and the people who began it. No equations needed.</p>
+							<a class="inline-link" href="pages/simulations.html">Take the tour</a>
+						</div>
+					</div>
+					<div class="wall-label">
+						<p><cite>Lumina through a cosmic lens</cite> Galaxies of the young universe, bent into arcs by the dark matter of a nearer cluster. A simulation, not a photograph</p>
+						<p>Image: Xuejian Shen and the <a href="https://lumina-simulation.com/">Lumina collaboration</a></p>
+					</div>
+				</section>
+
 			<!-- Gallery -->
 				<section class="wrapper style1 gallery-section" id="gallery">
 					<div class="container">
@@ -221,6 +245,20 @@
 							<p>Open a film or image to see the full view and credits.</p>
 						</header>
 						<div class="gallery-grid" data-preview-on-hover>
+
+							<figure class="gallery-item gallery-item--large" data-type="video">
+								<a class="gallery-tile" href="./videos/tour/assembly.mp4" data-full-label="Open video (18 MB)" target="_blank" rel="noopener noreferrer">
+									<video class="gallery-video-lazy" muted loop playsinline preload="none" poster="./images/tour/assembly.webp">
+										<source data-src="./videos/tour/assembly.mp4" type="video/mp4">
+									</video>
+									<span class="gallery-badge" aria-hidden="true">Video</span>
+									<span class="gallery-tile-title">A cluster assembles</span>
+								</a>
+								<figcaption class="gallery-meta" hidden>
+									<span class="gallery-meta-title">Dark matter falls together into the heaviest cluster of a simulated box, from 270 million years after the Big Bang to today</span>
+									<span class="gallery-meta-credit">Copyright @the <a href="https://lumina-simulation.com/">Lumina collaboration</a></span>
+								</figcaption>
+							</figure>
 
 							<figure class="gallery-item" data-type="video">
 								<a class="gallery-tile" href="https://images.lumina-simulation.com/Lumina_zoom_fullbox_4k_60fps.mp4" data-full-label="4K 60 fps original (542 MB)" target="_blank" rel="noopener noreferrer">
@@ -322,6 +360,45 @@
 								<figcaption class="gallery-meta" hidden>
 									<span class="gallery-meta-title">A proto-cluster in the IllustrisTNG simulation (post-processed with SKIRT)</span>
 									<span class="gallery-meta-credit">Copyright @Xuejian Shen</span>
+								</figcaption>
+							</figure>
+
+							<figure class="gallery-item" data-type="video">
+								<a class="gallery-tile" href="./videos/tour/reionization.mp4" data-full-label="Open video (11 MB)" target="_blank" rel="noopener noreferrer">
+									<video class="gallery-video-lazy" muted loop playsinline preload="none" poster="./images/tour/reionization.webp">
+										<source data-src="./videos/tour/reionization.mp4" type="video/mp4">
+									</video>
+									<span class="gallery-badge" aria-hidden="true">Video</span>
+									<span class="gallery-tile-title">The fog clears</span>
+								</a>
+								<figcaption class="gallery-meta" hidden>
+									<span class="gallery-meta-title">Light from the first galaxies ionizes the hydrogen in a slice of Lumina, over the first 1.2 billion years</span>
+									<span class="gallery-meta-credit">Copyright @the <a href="https://lumina-simulation.com/">Lumina collaboration</a></span>
+								</figcaption>
+							</figure>
+
+							<figure class="gallery-item gallery-item--wide" data-type="image">
+								<a class="gallery-tile" href="./images/tour/lens-full.webp" data-full-label="Open image" target="_blank" rel="noopener noreferrer">
+									<img src="./images/tour/lens.webp" alt="Pale galaxies of a cluster on black, with long orange arcs curving around them" loading="lazy">
+									<span class="gallery-tile-title">Lumina through a cosmic lens</span>
+								</a>
+								<figcaption class="gallery-meta" hidden>
+									<span class="gallery-meta-title">Lumina’s early galaxies as Webb might see them through a massive cluster, whose dark matter bends their light into arcs</span>
+									<span class="gallery-meta-credit">Copyright @the <a href="https://lumina-simulation.com/">Lumina collaboration</a></span>
+								</figcaption>
+							</figure>
+
+							<figure class="gallery-item" data-type="video">
+								<a class="gallery-tile" href="./videos/tour/helium.mp4" data-full-label="Open video (10 MB)" target="_blank" rel="noopener noreferrer">
+									<video class="gallery-video-lazy" muted loop playsinline preload="none" poster="./images/tour/helium.webp">
+										<source data-src="./videos/tour/helium.mp4" type="video/mp4">
+									</video>
+									<span class="gallery-badge" aria-hidden="true">Video</span>
+									<span class="gallery-tile-title">Quasars light up helium</span>
+								</a>
+								<figcaption class="gallery-meta" hidden>
+									<span class="gallery-meta-title">Quasars strip the last electron from helium in the same slice of Lumina, from 0.9 to 2.2 billion years</span>
+									<span class="gallery-meta-credit">Copyright @the <a href="https://lumina-simulation.com/">Lumina collaboration</a></span>
 								</figcaption>
 							</figure>
 

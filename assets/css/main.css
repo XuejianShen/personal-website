@@ -5168,3 +5168,11 @@ html[lang^="zh"] .gallery-tile-title {
 html[lang^="zh"] .page-hero-text h1 {
 	text-wrap: balance;
 }
+/* Chinese headings break only where the translation allows it (see chinese_text.py), never inside a word. */
+html[lang^="zh"] :is(h1, h2, h3, cite, .intro-line) {
+	word-break: keep-all;
+	overflow-wrap: anywhere;
+}
+html[lang^="zh"] :is(.keep, time) {
+	white-space: nowrap;
+}

@@ -38,6 +38,7 @@
 		<link rel="stylesheet" href="../assets/css/research-tabs.css" />
 		<link rel="stylesheet" href="../assets/css/night.css" />
 		<link rel="stylesheet" href="../assets/css/inner.css" />
+		<link rel="stylesheet" href="../assets/css/works.css" />
 	</head>
 	<body class="night inner research1 is-preload">
 		<a class="skip-link" href="#main-content">Skip to main content</a>
@@ -62,6 +63,7 @@
 								<li><a href="publications.html">Publications</a></li>
 								<li><a href="data.html">Data</a></li>
 								<li><a href="press.html">Press</a></li>
+								<li><a href="simulations.html">Tour</a></li>
 								<li class="language-item"><span class="language-choices" role="group" aria-label="Language" translate="no"><a class="language-option is-active" data-language-option data-language-switch translate="no" href="research1.html" hreflang="en" lang="en" aria-label="English" aria-current="true">English</a><a class="language-option" data-language-option data-language-switch translate="no" href="../zh/research1.html" hreflang="zh-CN" lang="zh-CN" aria-label="中文（AI 翻译）">中文</a></span><button type="button" class="theme-toggle" aria-label="Dark mode" aria-pressed="false"></button></li>
 							</ul>
 						</nav>
@@ -71,17 +73,25 @@
 			<main id="main-content" tabindex="-1">
 
 			<!-- Main -->
-				<section class="page-hero" style="background-image: url('../images/filaments.jpg');">
+				<section class="page-hero opening">
+					<div class="film" data-from="4" data-until="28.9">
+						<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/assembly.webp" aria-label="Dark matter clumps stream together and merge into one giant cluster">
+							<source data-src="../videos/tour/assembly.mp4" type="video/mp4">
+						</video>
+					</div>
 					<div class="container">
 					<nav class="research-switch" aria-label="Research topics">
 						<a class="is-active" aria-current="page" href="research1.html">Alternative Dark Matter</a>
 						<a href="research3.html">High-Redshift Galaxies &amp; AGN</a>
-						<a href="simulations.html">Cosmological Simulations</a>
 					</nav>
 					<div class="page-hero-text dark-matter-intro">
 							<h1>What is the Nature of Dark Matter?</h1>
 							<p>Dark matter has long been assumed to be collisionless cold (CDM), with classical candidates like Weakly-Interacting Massive Particles (WIMPs) and the QCD axion. However, <a href="https://scixplorer.org/abs/2017ARA%26A..55..343B/abstract">small-scale challenges</a> found in cosmic structure formation are suggesting richer phenomenology of dark matter (see more recent  <a href="https://scixplorer.org/abs/2026PhRvL.136n1001Y/abstract">evidence</a>). I am interested in a wide range of models beyond CDM, and I use state-of-the-art cosmological (hydrodynamical) simulations to explore structure & galaxy formation in these models.</p>
 					</div>
+					</div>
+					<div class="wall-label">
+						<p><cite>A cluster assembles</cite> Dark matter around the heaviest cluster in a box 500 megaparsecs wide, from 270 million years after the Big Bang to today</p>
+						<p>Film: Xuejian Shen and the <a href="https://lumina-simulation.com/">Lumina collaboration</a>. <a href="simulations.html#gravity">See it in the tour</a></p>
 					</div>
 				</section>
 
@@ -132,6 +142,22 @@
 						<!-- PROJECTS:END -->
 					</div>
 				</article>
+					</div>
+				</section>
+
+				<figure class="triptych triptych--four">
+					<img src="../images/dark-matter-cdm.webp" width="960" height="960" alt="Gas in cold dark matter, with many fine threads" loading="lazy" decoding="async">
+					<img src="../images/dark-matter-wdm.webp" width="960" height="960" alt="The same gas in warm dark matter, with fewer fine threads" loading="lazy" decoding="async">
+					<img src="../images/dark-matter-fdm.webp" width="960" height="960" alt="The same gas in fuzzy dark matter, smooth and with wide gaps" loading="lazy" decoding="async">
+					<img src="../images/dark-matter-sdao.webp" width="960" height="960" alt="The same gas in interacting dark matter, with fewer fine threads" loading="lazy" decoding="async">
+					<figcaption class="wall-label">
+						<p><cite>Four kinds of dark matter</cite> The same patch of the early universe with cold (CDM), warm (WDM), fuzzy (FDM) and interacting (sDAO) dark matter. The last three have fewer small clumps, so the gas is smoother. Blue halves show neutral hydrogen, and orange halves show temperature</p>
+						<p>Image: Xuejian Shen, from the THESAN-HR simulations</p>
+					</figcaption>
+				</figure>
+
+				<section class="wrapper style1 research-body">
+					<div class="container">
 				<article class="topic">
 					<div class="topic-intro topic-intro--with-figure">
 						<div class="topic-text">
@@ -214,6 +240,7 @@
 			<script src="../assets/js/breakpoints.min.js"></script>
 			<script src="../assets/js/util.js"></script>
 		<script src="../assets/js/main.js"></script>
+		<script src="../assets/js/tour.js"></script>
 		<script src="../assets/js/projects-data.js"></script>
 		<script src="../assets/js/research-tabs.js"></script>
 

@@ -230,6 +230,16 @@ class RenderTests(unittest.TestCase):
         with self.assertRaises(refresh.RefreshError):
             refresh.replace_block(shell.replace(refresh.END, ""), refresh.START, refresh.END, "new")
 
+    def test_total_counts_every_paper_and_the_papers_listed_below(self):
+        metrics = refresh.metrics_for([paper(citations=n) for n in [9, 5, 3]], [paper(citations=9)], "2026-11-18")
+        english = refresh.render_total(metrics, 1)
+        self.assertIn('>3</span> publications in total', english)
+        self.assertIn('>1</span> selected papers below', english)
+        self.assertIn(refresh.FULL_LIBRARY, english)
+        chinese = refresh.render_total(metrics, 1, locale="zh-CN")
+        self.assertIn('共 <span class="pub-totals-number">3</span> 篇论文', chinese)
+        self.assertIn('href="#first-author-papers"', chinese)
+
     def test_metrics_do_not_infer_first_corresponding_roles(self):
         full = [paper(citations=n) for n in [9, 5, 3, 2, 0]]
         metrics = refresh.metrics_for(full, full[:2], "2026-11-18")

@@ -37,6 +37,7 @@
 		<link rel="stylesheet" href="../assets/css/main.css" />
 		<link rel="stylesheet" href="../assets/css/night.css" />
 		<link rel="stylesheet" href="../assets/css/inner.css" />
+		<link rel="stylesheet" href="../assets/css/works.css" />
 		<link rel="stylesheet" href="../assets/css/tour.css" />
 	</head>
 	<body class="night inner simulations is-preload">
@@ -57,11 +58,12 @@
 							<ul>
 								<li><a href="../index.html">Home</a></li>
 								<li><a href="about_me.html">About me</a></li>
-								<li class="current"><a aria-current="page" href="research1.html">Research</a></li>
+								<li><a href="research1.html">Research</a></li>
 								<li><a href="group.html">Group</a></li>
 								<li><a href="publications.html">Publications</a></li>
 								<li><a href="data.html">Data</a></li>
 								<li><a href="press.html">Press</a></li>
+								<li class="current"><a aria-current="page" href="simulations.html">Tour</a></li>
 								<li class="language-item"><span class="language-choices" role="group" aria-label="Language" translate="no"><a class="language-option is-active" data-language-option data-language-switch translate="no" href="simulations.html" hreflang="en" lang="en" aria-label="English" aria-current="true">English</a><a class="language-option" data-language-option data-language-switch translate="no" href="../zh/simulations.html" hreflang="zh-CN" lang="zh-CN" aria-label="中文（AI 翻译）">中文</a></span><button type="button" class="theme-toggle" aria-label="Dark mode" aria-pressed="false"></button></li>
 							</ul>
 						</nav>
@@ -75,15 +77,11 @@
 				<section class="entrance">
 					<div class="film">
 						<video controls muted loop playsinline preload="none" width="1600" height="900" poster="../images/tour/birth.webp" aria-label="A galaxy forms in TNG50, first as gas, then as stars">
-							<source src="../videos/tour/birth.mp4" type="video/mp4">
+							<source data-src="../videos/tour/birth.mp4" type="video/mp4">
 						</video>
 					</div>
 					<div class="container">
-						<nav class="research-switch" aria-label="Research topics">
-							<a href="research1.html">Alternative Dark Matter</a>
-							<a href="research3.html">High-Redshift Galaxies &amp; AGN</a>
-							<a class="is-active" aria-current="page" href="simulations.html">Cosmological Simulations</a>
-						</nav>
+						<p class="kicker">A guided tour for everyone</p>
 						<div class="entrance-text">
 							<h1>How do you build a universe in a computer?</h1>
 							<p>Take the oldest light in the sky, add gravity, gas and stars, and let more than thirteen billion years run on a supercomputer. This tour follows the work in eight stops and ends with a test against the real sky.</p>
@@ -97,11 +95,11 @@
 
 				<nav class="route" aria-label="Stops on the tour">
 					<div class="container">
-						<p class="route-note">Every work here has a wall label. Where a museum would write oil on canvas, these give the particles, the code and the computer.</p>
+						<p class="route-note">Every film and picture here has a small label, like the ones in a museum. A museum label might say ‘oil on canvas’. Ours say how many particles were used, which code ran them, and on which computer.</p>
 						<ol>
 							<li><a href="#seeds">Start from the baby picture</a></li>
 							<li><a href="#gravity">Let gravity pull</a></li>
-							<li><a href="#gas">Divide the gas</a></li>
+							<li><a href="#gas">Follow the gas</a></li>
 							<li><a href="#recipes">Teach it what it cannot see</a></li>
 							<li><a href="#scale">Choose a box or a zoom</a></li>
 							<li><a href="#machine">Hand it to the machine</a></li>
@@ -112,18 +110,24 @@
 				</nav>
 
 				<section class="room" id="seeds">
-					<div class="container split">
+					<div class="container columns">
+						<h2><span class="stop">1</span> <span>Start from the baby picture</span></h2>
 						<div class="room-text">
-							<h2><span class="stop">1</span> <span>Start from the baby picture</span></h2>
-							<p>This is the whole sky in microwaves, lit by the oldest light there is. It set out about 380,000 years after the Big Bang, when the Universe was almost perfectly smooth. The patches differ by about one part in 100,000, and every galaxy grew from ripples like these.</p>
-							<p>A simulation does not copy this map. It borrows the statistics of the ripples and draws a new universe of the same kind, the way two coastlines can share a style but not a shape. The Illustris team drew 100 of them before choosing one that was not unusual.</p>
-							<p>The ripples are pressed into an even spread of particles. One way to make that spread is to run gravity backwards, so that the particles push each other apart until the forces between them all but vanish. The result is called a glass.</p>
+							<p>This is the oldest light there is. It set out about 380,000 years after the Big Bang and reaches us from every direction. When it was found in 1965, it looked the same all over the sky. Sharper instruments have since shown faint patches, warmer or cooler by about one part in 100,000.</p>
+							<p>Those patches are the seeds of everything. Where matter was slightly denser, gravity pulled in more, and in time the dense spots grew into galaxies.</p>
+							<p>A simulation begins with seeds like these. The map tells astronomers how strong the ripples are, large and small. The computer draws random ripples of the same strength, then shifts billions of evenly spaced particles very slightly to match. The result is not exactly our own patch of the Universe, but one that could have been.</p>
 						</div>
+					</div>
+					<div class="container">
 						<figure>
-							<img src="../images/tour/cmb.webp" width="2048" height="1024" alt="Oval map of the whole sky covered in small gold and blue patches, the temperature ripples of the cosmic microwave background" loading="lazy" decoding="async">
+							<div class="film" data-names="0.0:1965, Penzias &amp; Wilson|3.6:1992, COBE|7.6:2003, WMAP|11.6:2013, Planck">
+								<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/cmb.webp" aria-label="The oldest light over the whole sky, first as an even glow, then in ever finer patches as each mission maps it">
+									<source data-src="../videos/tour/cmb.mp4" type="video/mp4">
+								</video>
+							</div>
 							<figcaption class="wall-label">
-								<p><cite>The oldest light in the Universe</cite> Nine years of measurements by the WMAP satellite, 2012. Recolored for this page, gold where the sky is slightly warmer and blue where it is slightly cooler</p>
-								<p>Image: <a href="https://map.gsfc.nasa.gov/media/121238/index.html">NASA / WMAP Science Team</a></p>
+								<p><cite>The baby picture comes into focus</cite> The whole sky in microwaves, unrolled into an oval. Gold is slightly warmer and blue slightly cooler. The circle magnifies one small patch. The years mark each first result. The maps come from later releases with more data</p>
+								<p>Film: made for this page from public maps by <a href="https://lambda.gsfc.nasa.gov/product/cobe/">NASA / COBE</a>, <a href="https://lambda.gsfc.nasa.gov/product/wmap/dr5/ilc_map_info.html">NASA / WMAP Science Team</a> and <a href="https://www.cosmos.esa.int/web/planck">ESA and the Planck Collaboration</a></p>
 							</figcaption>
 						</figure>
 					</div>
@@ -131,22 +135,124 @@
 
 				<section class="room room--flush" id="gravity">
 					<figure class="span">
-						<div class="film">
-							<video controls muted loop playsinline preload="none" width="1024" height="576" poster="../images/tour/web.webp" aria-label="Zoom into the cosmic web of the Millennium simulation">
-								<source src="../videos/tour/web.mp4" type="video/mp4">
+						<div class="film" data-width="0.00:500 0.80:500 1.53:484 2.27:439.2 2.97:376.9 10.00:60.82 16.67:10.8 17.40:9.264 18.10:8.502 18.80:8.277 19.97:8.277" data-credits="21.5">
+							<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/descent.webp" aria-label="Zoom through dark matter threads into a cluster of galaxies">
+								<source data-src="../videos/tour/phone/descent.mp4" media="(max-width: 736px), (max-height: 480px)" type="video/mp4">
+								<source data-src="../videos/tour/descent.mp4" type="video/mp4">
 							</video>
 						</div>
 						<figcaption class="wall-label">
-							<p><cite>The cosmic web</cite> 10,077,696,000 dark matter particles, GADGET-2, 2005. None of this is light. Brighter means more dark matter. The bar gives the scale as the camera closes in on a cluster of galaxies</p>
-							<p>Film: <a href="https://wwwmpa.mpa-garching.mpg.de/galform/virgo/millennium/">Springel et al. (2005)</a>, Virgo Consortium, shortened, sped up and cropped</p>
+							<p><cite>Into the cosmic web</cite> 27 billion dark matter particles, GADGET-4, 2025. The camera closes in on the heaviest cluster in the box, as it would be today. Dark matter gives off no light, so the colors only show how much of it there is. The palest places hold the most</p>
+							<p>Film: Xuejian Shen and the <a href="https://lumina-simulation.com/">Lumina collaboration</a></p>
 						</figcaption>
 					</figure>
 					<div class="container columns">
 						<h2><span class="stop">2</span> <span>Let gravity pull</span></h2>
 						<div class="room-text">
-							<p>Most of the matter in the Universe is dark. It gives off no light and feels little but gravity, which makes it the simplest thing to simulate and the scaffolding for everything else.</p>
-							<p>Simple does not mean cheap. The ten billion particles of the Millennium simulation all pull on one another, which makes fifty billion billion pairs. Volker Springel’s GADGET code avoids counting them all. It treats a distant crowd of particles as a single heavy one, and hands the longest distances to a grid.</p>
-							<p>What comes out is the cosmic web. Matter drains from the voids into threads, and gathers where the threads cross. Galaxies form along them like dew.</p>
+							<p>Most of the matter in the Universe is dark (we call it “dark matter”). It gives off no light and feels little but gravity, which makes it the simplest thing to simulate and the scaffolding for everything else.</p>
+							<p>Simple does not mean cheap. Every particle pulls on every other. Ten billion particles make fifty billion billion pairs, and adding them all up at every step would take far too long. So codes take shortcuts, and two of them are shown below. They made it possible to run the Millennium simulation, with its ten billion particles, in 2005. It used GADGET, a code written by Volker Springel.</p>
+							<p>What comes out is the cosmic web. Matter leaves the emptier regions and collects in long threads, called filaments. It then flows along the threads and piles up where they meet. Galaxies form along them like dew.</p>
+						</div>
+					</div>
+					<div class="container">
+						<div class="room-head">
+							<h2>How to add up gravity</h2>
+							<p>The white dot is one particle among 24,000. How hard is it pulled, and which way? Move the dot and watch what each method has to add up.</p>
+						</div>
+						<figure class="pulls">
+							<div class="pulls-stage" data-src="../assets/data/pulls.bin">
+								<img src="../images/tour/pulls.webp" width="1920" height="1080" alt="Blue threads of dark matter with bright clumps where they cross" loading="lazy" decoding="async">
+								<canvas tabindex="0" role="img" aria-label="A white dot among dark matter particles, with lines to everything that is added up for it. The arrow keys move the dot"></canvas>
+							</div>
+							<p class="film-clock pulls-count"></p>
+							<div class="pulls-ways">
+								<section>
+									<h3><button type="button" data-way="pairs" disabled>Every pair</button></h3>
+									<div>
+										<p>Add the pull of every other particle, one by one. This is exact, but twice the particles make four times the work.</p>
+										<p>Early work: <a href="https://ui.adsabs.harvard.edu/abs/1960ZA.....50..184V/abstract">von Hoerner (1960)</a>, <a href="https://ui.adsabs.harvard.edu/abs/1963MNRAS.126..223A/abstract">Aarseth (1963)</a></p>
+									</div>
+								</section>
+								<section>
+									<h3><button type="button" data-way="tree" disabled>A tree</button></h3>
+									<div>
+										<p>Cut space into boxes, and cut every crowded box again. A box that looks small from the dot counts as one heavy particle.</p>
+										<p>Early work: <a href="https://ui.adsabs.harvard.edu/abs/1986Natur.324..446B/abstract">Barnes and Hut (1986)</a></p>
+									</div>
+								</section>
+								<section>
+									<h3><button type="button" data-way="grid" disabled>A tree and a grid</button></h3>
+									<div>
+										<p>Use the tree only inside the ring. Farther out the pull is smooth, so one coarse grid can carry it for all particles at once. This is called TreePM.</p>
+										<p>Early work: <a href="https://doi.org/10.1201/9781439822050">Hockney and Eastwood (1988)</a> for the grid, <a href="https://ui.adsabs.harvard.edu/abs/1995ApJS...98..355X/abstract">Xu (1995)</a> and <a href="https://ui.adsabs.harvard.edu/abs/2002JApA...23..185B/abstract">Bagla (2002)</a> for joining the two</p>
+										<p>Codes include <a href="https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.2871S/abstract">GADGET</a> and <a href="https://ui.adsabs.harvard.edu/abs/2010MNRAS.401..791S/abstract">AREPO</a></p>
+									</div>
+								</section>
+							</div>
+							<figcaption class="wall-label">
+								<p><cite>One particle’s sums</cite> Dark matter from the run at the top of this room, two billion years after the Big Bang, in a view 71 megaparsecs wide, or about 230 million light-years. One megaparsec is 3.26 million light-years. Your browser builds the tree and walks it as you watch, in two dimensions instead of three. For every pair, one line in eight is drawn</p>
+								<p>Figure: Xuejian Shen and the <a href="https://lumina-simulation.com/">Lumina collaboration</a></p>
+							</figcaption>
+						</figure>
+					</div>
+					<div class="container split split--art-first">
+						<figure class="native">
+							<div class="film">
+								<video controls muted loop playsinline preload="none" width="1024" height="768" poster="../images/tour/web.webp" aria-label="Zoom into the cosmic web of the Millennium simulation">
+									<source data-src="../videos/tour/phone/web.mp4" media="(max-width: 736px), (max-height: 480px)" type="video/mp4">
+									<source data-src="../videos/tour/web.mp4" type="video/mp4">
+								</video>
+							</div>
+							<figcaption class="wall-label">
+								<p><cite>The cosmic web</cite> 10,077,696,000 dark matter particles, GADGET-2, 2005. The bar gives the scale as the camera closes in on a cluster of galaxies</p>
+								<p>Film: <a href="https://wwwmpa.mpa-garching.mpg.de/galform/virgo/millennium/">Springel et al. (2005)</a>, Virgo Consortium, shortened and sped up</p>
+							</figcaption>
+						</figure>
+						<div class="room-text">
+							<h3>The same journey, twenty years earlier</h3>
+							<p>The Millennium team first filmed a zoom like this in 2005. Each of their particles weighed as much as 1.2 billion suns. In the newer run at the top of this room, a particle weighs 180 million, so smaller clumps survive as the camera closes in.</p>
+							<p>The clumps matter. Each one that is heavy enough can hold a galaxy.</p>
+						</div>
+					</div>
+					<figure class="span wall">
+						<div class="film" data-clock="0.00:270 0.97:461 1.93:699 2.93:993 3.93:1333 4.97:1731 6.17:2252 7.60:2950 9.37:3914 11.63:5293 15.10:7617 23.97:13809 28.97:13809" data-credits="29.5">
+							<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/assembly.webp" aria-label="Dark matter clumps stream together and merge into one giant cluster">
+								<source data-src="../videos/tour/phone/assembly.mp4" media="(max-width: 736px), (max-height: 480px)" type="video/mp4">
+								<source data-src="../videos/tour/assembly.mp4" type="video/mp4">
+							</video>
+						</div>
+						<figcaption class="wall-label">
+							<p><cite>A cluster assembles</cite> The heaviest cluster of the same run and the matter around it, from 270 million years after the Big Bang to today. The view turns slowly and closes in from 95 to 53 megaparsecs, with the expansion of space left out. Motion between the saved snapshots is filled in</p>
+							<p>Film: Xuejian Shen and the <a href="https://lumina-simulation.com/">Lumina collaboration</a></p>
+						</figcaption>
+					</figure>
+					<div class="container columns">
+						<h2>The same cluster, over time</h2>
+						<div class="room-text">
+							<p>Gravity builds from the bottom up. Small clumps form first. They fall along the threads, meet, and merge into larger ones.</p>
+							<p>This cluster now weighs as much as three million billion suns. Seven billion years ago its largest piece held only about a tenth of that. The rest arrived in a rush of collisions, and the last of them are still settling.</p>
+						</div>
+					</div>
+					<div class="container columns">
+						<h2>It began with light bulbs</h2>
+						<div class="room-text">
+							<p>In 1941, Erik Holmberg wanted to know what happens when two galaxies pass close to each other. He had no computer, so he built each galaxy from 37 light bulbs. Light fades with distance just as gravity does, so the brightness at each bulb told him how hard it was pulled.</p>
+							<p>Computers took over in the 1960s, and the crowds have grown ever since. These are a few of the steps, out of many.</p>
+							<ol class="milestones">
+								<li><span>1941</span> <p><a href="https://ui.adsabs.harvard.edu/abs/1941ApJ....94..385H/abstract">Erik Holmberg</a> lets two galaxies pass each other, built from 37 light bulbs each</p></li>
+								<li><span>1960</span> <p><a href="https://ui.adsabs.harvard.edu/abs/1960ZA.....50..184V/abstract">Sebastian von Hoerner</a> makes the first such run on a computer, with 16 stars</p></li>
+								<li><span>1963</span> <p><a href="https://ui.adsabs.harvard.edu/abs/1963MNRAS.126..223A/abstract">Sverre Aarseth</a> follows clusters of up to 100 galaxies</p></li>
+								<li><span>1970</span> <p><a href="https://ui.adsabs.harvard.edu/abs/1970AJ.....75...13P/abstract">James Peebles</a> builds a cluster of galaxies from 300 particles</p></li>
+								<li><span>1974</span> <p><a href="https://ui.adsabs.harvard.edu/abs/1974ApJ...187..425P/abstract">William Press and Paul Schechter</a> work out how many clumps of each size should form, and test it with 1,000 particles</p></li>
+								<li><span>1983</span> <p><a href="https://ui.adsabs.harvard.edu/abs/1983MNRAS.204..891K/abstract">Anatoly Klypin and Sergei Shandarin</a> are among the first to see a web take shape in three dimensions</p></li>
+								<li><span>1985</span> <p><a href="https://ui.adsabs.harvard.edu/abs/1985ApJ...292..371D/abstract">Marc Davis, George Efstathiou, Carlos Frenk and Simon White</a> test cold dark matter against maps of real galaxies, with 32,768 particles</p></li>
+								<li><span>1986</span> <p><a href="https://ui.adsabs.harvard.edu/abs/1986Natur.324..446B/abstract">Josh Barnes and Piet Hut</a> publish the tree, the trick of treating a distant crowd as one</p></li>
+								<li><span>1996</span> <p><a href="https://ui.adsabs.harvard.edu/abs/1996ApJ...462..563N/abstract">Julio Navarro, Carlos Frenk and Simon White</a> find that clumps of dark matter, from dwarf galaxies to clusters, share one simple shape</p></li>
+								<li><span>2005</span> <p><a href="https://ui.adsabs.harvard.edu/abs/2005Natur.435..629S/abstract">The Millennium simulation</a> reaches 10 billion particles</p></li>
+								<li><span>2008</span> <p><a href="https://ui.adsabs.harvard.edu/abs/2008MNRAS.391.1685S/abstract">The Aquarius Project</a> spends more than a billion particles on the dark matter around one galaxy like ours, and finds nearly 300,000 clumps inside it</p></li>
+								<li><span>2017</span> <p><a href="https://doi.org/10.1186/s40668-017-0021-1">Douglas Potter, Joachim Stadel and Romain Teyssier</a> reach 2 trillion particles, to help prepare for the Euclid space telescope</p></li>
+								<li><span>2025</span> <p><a href="https://ui.adsabs.harvard.edu/abs/2025hpcn.conf...25F/abstract">Frontier-E</a> reaches 4 trillion, half of them gas</p></li>
+							</ol>
 						</div>
 					</div>
 				</section>
@@ -154,38 +260,43 @@
 				<section class="room" id="gas">
 					<div class="container">
 						<div class="room-head">
-							<h2><span class="stop">3</span> <span>Divide the gas</span></h2>
-							<p>Gas is harder than dark matter. It has pressure, it shocks and it swirls, and a computer can only follow it in pieces. How to cut it up is the choice that sets the codes apart. Here one galaxy is divided four ways, a quarter for each.</p>
+							<h2><span class="stop">3</span> <span>Follow the gas</span></h2>
+							<p>Gas is harder to simulate than dark matter. Each piece of it feels gravity, but also pushes on its neighbors. That stirs up shock waves, swirls and turbulence. There are four main ways to represent gas in a computer. Here one galaxy shows them all, a quarter for each.</p>
+							<p>The codes named below are only examples. Some, like GIZMO, can use more than one method.</p>
 						</div>
 						<div class="quarters">
 							<div class="film">
 								<video controls muted loop playsinline preload="none" width="1080" height="1080" poster="../images/tour/four-ways.webp" aria-label="One turning galaxy, with each quarter divided by a different method">
-									<source src="../videos/tour/four-ways.mp4" type="video/mp4">
+									<source data-src="../videos/tour/four-ways.mp4" type="video/mp4">
 								</video>
 							</div>
 							<section class="quarter">
 								<h3>Smoothed particles</h3>
 								<p>Parcels of gas move freely, and each one is blurred over its neighbors. The circles show how far the blur reaches.</p>
-								<p>GADGET, by <a href="https://ui.adsabs.harvard.edu/abs/2005MNRAS.364.1105S/abstract">Volker Springel</a></p>
+								<p>Early work: <a href="https://ui.adsabs.harvard.edu/abs/1977AJ.....82.1013L/abstract">Lucy (1977)</a>, <a href="https://ui.adsabs.harvard.edu/abs/1977MNRAS.181..375G/abstract">Gingold and Monaghan (1977)</a></p>
+								<p>Codes include <a href="https://ui.adsabs.harvard.edu/abs/2005MNRAS.364.1105S/abstract">GADGET</a> and <a href="https://ui.adsabs.harvard.edu/abs/2024MNRAS.530.2378S/abstract">SWIFT</a></p>
 							</section>
 							<section class="quarter">
 								<h3>Adaptive grid</h3>
-								<p>Space is cut into boxes that stay put while the gas flows through. Where more detail is needed, a box splits into smaller ones.</p>
-								<p>RAMSES, by <a href="https://ui.adsabs.harvard.edu/abs/2002A%26A...385..337T/abstract">Romain Teyssier</a></p>
+								<p>Space is cut into cells that stay put while the gas flows through. Where more detail is needed, a cell splits into smaller ones.</p>
+								<p>Early work: <a href="https://ui.adsabs.harvard.edu/abs/1984JCoPh..53..484B/abstract">Berger and Oliger (1984)</a>, <a href="https://ui.adsabs.harvard.edu/abs/1989JCoPh..82...64B/abstract">Berger and Colella (1989)</a></p>
+								<p>Codes include <a href="https://ui.adsabs.harvard.edu/abs/2002A%26A...385..337T/abstract">RAMSES</a> and <a href="https://ui.adsabs.harvard.edu/abs/2014ApJS..211...19B/abstract">ENZO</a></p>
 							</section>
 							<section class="quarter">
 								<h3>Moving mesh</h3>
 								<p>Each point claims the space nearest to it. The points drift with the gas, so the cells bend and change neighbors but never tangle.</p>
-								<p>AREPO, by <a href="https://ui.adsabs.harvard.edu/abs/2010MNRAS.401..791S/abstract">Volker Springel</a></p>
+								<p>Early work: <a href="https://ui.adsabs.harvard.edu/abs/1995MNRAS.277..655W/abstract">Whitehurst (1995)</a> and others</p>
+								<p>Codes include <a href="https://ui.adsabs.harvard.edu/abs/2010MNRAS.401..791S/abstract">AREPO</a> and <a href="https://ui.adsabs.harvard.edu/abs/2016A%26C....16..109V/abstract">Shadowfax</a></p>
 							</section>
 							<section class="quarter">
 								<h3>Mesh-free</h3>
-								<p>Particles carry the gas, but they push on each other across soft shared borders, as cells would. There is no mesh to build.</p>
-								<p>GIZMO, by <a href="https://ui.adsabs.harvard.edu/abs/2015MNRAS.450...53H/abstract">Philip Hopkins</a></p>
+								<p>Particles carry the gas, but they push on each other across soft shared borders, as cells would. There is no mesh to build explicitly.</p>
+								<p>Early work: <a href="https://doi.org/10.1137/S0036142903427718">Lanson and Vila (2008)</a>, <a href="https://ui.adsabs.harvard.edu/abs/2011MNRAS.414..129G/abstract">Gaburov and Nitadori (2011)</a></p>
+								<p>Codes include <a href="https://ui.adsabs.harvard.edu/abs/2015MNRAS.450...53H/abstract">GIZMO</a> and <a href="https://ui.adsabs.harvard.edu/abs/2018MNRAS.473.1603H/abstract">GANDALF</a></p>
 							</section>
 						</div>
 						<div class="wall-label">
-							<p><cite>One galaxy, four ways</cite> An illustration made for this page from a picture of one simulated galaxy. It shows how each method divides space, and is not output from the four codes</p>
+							<p><cite>One galaxy, four ways</cite> An illustration made for this page from a picture of one simulated galaxy. It shows how each method divides space</p>
 							<p>Film: Xuejian Shen</p>
 						</div>
 						<div class="pair pair--wide pair--next">
@@ -199,10 +310,18 @@
 							<figure>
 								<img src="../images/tour/horizon-grid.webp" width="1200" height="1200" alt="Close view of the rim of one orange bubble. Its edge climbs in square steps, while small green galaxies nearby are drawn smoothly" loading="lazy" decoding="async">
 								<figcaption class="wall-label">
-									<p><cite>The grid shows itself</cite> The edge of the large bubble at the far left of the wide map, seen up close. The steps are the grid’s largest boxes. Around the small galaxies the boxes have split until they are too fine to see</p>
+									<p><cite>The grid shows itself</cite> The edge of the large bubble at the far left of the wide map, seen up close. The steps are the grid’s largest cells. Around the small galaxies the cells have split until they are too fine to see</p>
 									<p>Image: from the same map, cropped</p>
 								</figcaption>
 							</figure>
+						</div>
+					</div>
+					<div class="container columns">
+						<h2>A question from 1959</h2>
+						<div class="room-text">
+							<p>Gas makes shocks, sudden jumps that are hard to follow in pieces. In 1959 the mathematician <a href="https://www.mathnet.ru/eng/sm4873">Sergei Godunov</a> found a way in. At the border between two pieces, imagine that a wall between two even gases has just been pulled away, and work out what flows across. This is the Riemann problem, first studied by Bernhard Riemann a century earlier. The part of a code that answers it is called a Riemann solver. RAMSES, AREPO and GIZMO still ask that question at every border, at every step.</p>
+							<p>Smoothed particles took a road of their own. Where particles rush toward each other, the code adds a kind of friction, called artificial viscosity. It turns motion into heat, as a real shock does, and spreads the jump over a few particles. The method was invented in 1977 to model stars as balls of gas, and later found its way to galaxies.</p>
+							<p>By 1988, <a href="https://ui.adsabs.harvard.edu/abs/1988MNRAS.235..911E/abstract">August Evrard</a> was following gas and dark matter together in three dimensions. In 1992, two teams asked such simulations where galaxies form, in papers printed back to back. <a href="https://ui.adsabs.harvard.edu/abs/1992ApJ...399L.109K/abstract">Neal Katz, Lars Hernquist and David Weinberg</a> used smoothed particles, the first method above. <a href="https://ui.adsabs.harvard.edu/abs/1992ApJ...399L.113C/abstract">Renyue Cen and Jeremiah Ostriker</a> used a simpler version of the second, a grid whose cells are all the same size and never split.</p>
 						</div>
 					</div>
 				</section>
@@ -212,7 +331,7 @@
 						<figure>
 							<div class="film">
 								<video controls muted loop playsinline preload="none" width="1080" height="1080" poster="../images/tour/cluster.webp" aria-label="A turn around a newborn star cluster in STARFORGE">
-									<source src="../videos/tour/cluster.mp4" type="video/mp4">
+									<source data-src="../videos/tour/cluster.mp4" type="video/mp4">
 								</video>
 							</div>
 							<figcaption class="wall-label">
@@ -222,14 +341,15 @@
 						</figure>
 						<div class="room-text">
 							<h2><span class="stop">4</span> <span>Teach it what it cannot see</span></h2>
-							<p>In a simulation of whole galaxies, single stars are far too small to appear. One star particle in TNG50 stands for about 85,000 suns’ worth of stars born together. So the code carries recipes for the net effect of what it cannot resolve. They are called subgrid models.</p>
-							<p>The recipes decide how galaxies look. Young stars and supernovae blow gas back out, and black holes heat or push the gas around the largest galaxies. Leave that out, and gas turns into stars far too easily. When the <a href="https://ui.adsabs.harvard.edu/abs/2018MNRAS.480..800H/abstract">FIRE team</a> switched off supernovae in one small galaxy, it made more than 100 times too many stars.</p>
-							<p>They can matter more than the way the gas is divided. When <a href="https://ui.adsabs.harvard.edu/abs/2016ApJ...833..202K/abstract">nine codes ran the same isolated galaxy</a> with shared recipes, the results depended more on the recipes than on the code.</p>
-							<p>Some groups come at the problem from below. STARFORGE follows a single cloud in which stars form one by one, to learn what the recipes ought to say.</p>
+							<p>Gravity and flowing gas alone do not make a realistic galaxy. Gas also has to cool and turn into stars. Some of it feeds black holes. Stars and black holes then push back on the gas around them (we call it “feedback”).</p>
+							<p>Much of this happens on scales too small for the computer to follow. When a simulation holds many galaxies, one star particle often stands for many thousands of stars born together. So the code uses recipes for the overall effect of what it cannot see. They are called subgrid models. These recipes decide how galaxies look.</p>
+							<p>There is no single right recipe. Teams write their own, and often adjust them until the simulated galaxies look like real ones. The details matter. When <a href="https://arxiv.org/abs/1610.03066">nine codes ran the same galaxy</a>, the way each one applied the recipes made more difference than the code itself.</p>
+							<p>To learn what the recipes ought to say, some groups simulate the small scales directly. <a href="https://arxiv.org/abs/2010.11254">STARFORGE</a>, for one, follows a single cloud in which stars form one by one.</p>
 						</div>
 					</div>
 					<div class="container">
 						<figure>
+							<p class="swipe">Scroll sideways to see the rest</p>
 							<div class="strip"><img src="../images/tour/outflow.webp" width="2032" height="400" alt="Five views of gas around a galaxy. Two dark cavities open on either side of it, grow, and break up" loading="lazy" decoding="async"></div>
 							<figcaption class="wall-label">
 								<p><cite>A black hole clears its surroundings</cite> Gas around one TNG50 galaxy at the start and after 100, 170, 270 and 370 million years. Brighter means more gas</p>
@@ -237,13 +357,59 @@
 							</figcaption>
 						</figure>
 					</div>
+					<figure class="span wall" id="fields">
+						<div class="film" data-clock="0.00:1477 2.40:1731 4.80:2030 7.20:2313 9.60:2505 12.00:2713 14.40:2924 16.80:3164">
+							<video controls muted loop playsinline preload="none" width="1920" height="1020" poster="../images/tour/fields.webp" aria-label="Glowing threads of magnetic field brighten and spread around young galaxies">
+								<source data-src="../videos/tour/phone/fields.mp4" media="(max-width: 736px), (max-height: 480px)" type="video/mp4">
+								<source data-src="../videos/tour/fields.mp4" type="video/mp4">
+							</video>
+						</div>
+						<figcaption class="wall-label">
+							<p><cite>Magnetic fields take hold</cite> The strength of the magnetic field in a small piece of TNG100, from 1.5 to 3.2 billion years after the Big Bang. It is weak in the blue and purple threads, and strong in the orange and white knots, where galaxies form</p>
+							<p>Film: Mark Vogelsberger, <a href="https://www.tng-project.org/media/">TNG Collaboration</a>, shortened, sped up, and cropped</p>
+						</figcaption>
+					</figure>
+					<div class="container columns">
+						<h2>Six things that shape a galaxy</h2>
+						<div class="room-text">
+							<p>Beyond gravity and flowing gas, many things matter, and each one costs computing time. Here are six of them. There are more, such as dust grains and neutrinos. Every team decides which of them to follow step by step, which to hand to a recipe, and which to leave out.</p>
+						</div>
+					</div>
+					<div class="container">
+						<div class="questions questions--three">
+							<div>
+								<h3>Cooling gas</h3>
+								<p>Gas has to lose heat before it can collapse into stars, and it does so by shining (radiative processes). Dying stars leave behind elements such as carbon and oxygen, which speed this up. At a million degrees, gas as rich in them as the Sun <a href="https://ui.adsabs.harvard.edu/abs/1993ApJS...88..253S/abstract">cools about twenty times faster</a> than gas with none.</p>
+							</div>
+							<div>
+								<h3>Stars that push back</h3>
+								<p>Young stars heat and push the gas around them with light and wind. The heaviest explode within a few tens of millions of years. A big box cannot resolve any of this, so <a href="https://arxiv.org/abs/1703.02970">the TNG recipe</a> launches a wind straight from the gas that is forming stars.</p>
+							</div>
+							<div>
+								<h3>Black holes</h3>
+								<p>Boxes like these cannot show how the first black holes were born. TNG plants one of about a million suns in every galaxy that has grown heavy enough. It then feeds on gas, and the energy it gives back can <a href="https://arxiv.org/abs/1710.04659">stop a large galaxy from making stars</a>.</p>
+							</div>
+							<div>
+								<h3>Magnetic fields</h3>
+								<p>Nobody knows where the first ones came from. TNG starts with <a href="https://arxiv.org/abs/1707.03396">a tiny field</a>, and moving gas winds it up. Even then, a galaxy’s field is roughly 100,000 times weaker than Earth’s. <a href="https://arxiv.org/abs/1701.07028">One study</a> finds that it hardly changes how a galaxy like ours grows. <a href="https://arxiv.org/abs/1703.02970">Another</a> finds that it matters in large galaxies.</p>
+							</div>
+							<div>
+								<h3>Cosmic rays</h3>
+								<p>Exploding stars throw some particles out at almost the speed of light. In our galaxy these carry about as much energy as the magnetic field does, and <a href="https://arxiv.org/abs/2306.03141">they may help to drive winds</a>. How they travel is poorly understood, so most big boxes leave them out.</p>
+							</div>
+							<div>
+								<h3>Light</h3>
+								<p>Light from stars and quasars heats gas and strips electrons from its atoms. To follow it through the gas takes a great deal of computing, so most runs assume the same faint glow everywhere. <a href="#next">Three films near the end of the tour</a> show what happens when light is followed.</p>
+							</div>
+						</div>
+					</div>
 				</section>
 
 				<section class="room" id="scale">
 					<div class="container">
 						<div class="room-head">
 							<h2><span class="stop">5</span> <span>Choose a box or a zoom</span></h2>
-							<p>A big box holds thousands of galaxies and shows what is typical. A zoom spends the whole budget on one galaxy and shows how it works. To make one, run the box cheaply, pick a galaxy, trace its matter back to the beginning, and fill that patch with far finer particles.</p>
+							<p>A big box holds millions of galaxies and shows what is typical. A zoom spends the whole budget on one galaxy and shows how it forms and evolves. Everything around that galaxy stays coarse, but its gravity still counts. Some zooms go much further. They keep splitting the gas as it falls toward the center, so detail is added only where it is needed. <a href="https://arxiv.org/abs/2309.13115">One such run</a>, shown below, reaches from the cosmic web down to the accretion disk of gas around a single black hole. On the way, it has to switch subgrid physics recipes.</p>
 						</div>
 						<div class="pair pair--wide">
 							<figure>
@@ -256,7 +422,7 @@
 							<figure>
 								<div class="film">
 									<video controls muted loop playsinline preload="none" width="900" height="900" poster="../images/tour/plunge.webp" aria-label="Zoom from the cosmic web down to the disk of gas around a black hole">
-										<source src="../videos/tour/plunge.mp4" type="video/mp4">
+										<source data-src="../videos/tour/plunge.mp4" type="video/mp4">
 									</video>
 								</div>
 								<figcaption class="wall-label">
@@ -279,8 +445,9 @@
 					<div class="container columns">
 						<h2><span class="stop">6</span> <span>Hand it to the machine</span></h2>
 						<div class="room-text">
-							<p>Then it runs, for anything from a week to many months. Space is shared out among thousands of processors, and time moves in uneven steps. Gas in a crowded place needs steps far shorter than gas in a void.</p>
-							<p>MillenniumTNG kept 122,880 cores busy for 57 days and needed 180 terabytes of memory to hold its universe. Frontier-E took nearly all of Frontier for just over a week, and wrote more than 100 petabytes of data along the way.</p>
+							<p>Then it runs, for anything from a week to many months. The job is far too big for one computer, so space is shared out among hundreds of thousands of processors. Each one looks after its own patch and keeps trading information with the others.</p>
+							<p>The largest runs fill some of the biggest supercomputers in the world. Speed is not all they need. The whole simulated universe has to fit in memory at once, and the results have to be stored.</p>
+							<p>Two examples show the scale. MillenniumTNG kept 122,880 cores busy for 57 days and needed 180 terabytes of memory to hold its universe. Frontier-E took nearly all of Frontier, a supercomputer in Tennessee, for just over a week, and wrote more than 100 petabytes of data along the way.</p>
 						</div>
 					</div>
 					<div class="container runs">
@@ -299,17 +466,31 @@
 					</div>
 				</section>
 
-				<section class="room" id="light">
+				<section class="room room--flush" id="light">
+					<figure class="span">
+						<div class="film" data-names="0.00:Dark matter|3.40:Gas|8.00:Temperature|12.60:Heavy elements|17.20:Stars|21.80:Doubly ionized helium" data-credits="26.60">
+							<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/views.webp" aria-label="One patch of a simulated universe, wiped from dark matter through gas, temperature, heavy elements and stars to helium">
+								<source data-src="../videos/tour/phone/views.mp4" media="(max-width: 736px), (max-height: 480px)" type="video/mp4">
+								<source data-src="../videos/tour/views.mp4" type="video/mp4">
+							</video>
+						</div>
+						<figcaption class="wall-label">
+							<p><cite>One universe, many views</cite> One patch of Lumina 1.5 billion years after the Big Bang, shown as dark matter, gas, temperature, heavy elements, stars and ionized helium in turn. The view closes in from 70 to 35 megaparsecs</p>
+							<p>Film: Xuejian Shen and the <a href="https://lumina-simulation.com/">Lumina collaboration</a></p>
+						</figcaption>
+					</figure>
 					<div class="container split">
 						<div class="room-text">
 							<h2><span class="stop">7</span> <span>Turn matter into light</span></h2>
-							<p>A finished run is a list of positions, masses and temperatures. To see it as a telescope would, each star particle is given the light of stars of its age. A second program then follows that light as dust scatters and absorbs it on the way to a camera.</p>
-							<p>The brown lanes in these galaxies are dust, and the blue patches are young stars. Nobody painted them. They sit where the simulation put them.</p>
+							<p>A finished run is a very long list of numbers, such as the position, mass and temperature of every piece. Each quantity can be drawn as a map of the same place. A telescope sees none of them directly. It sees light.</p>
+							<p>Usually, a second kind of code works out the light. Stars shine according to their age and what they are made of. Gas shines too, from radio waves to X-rays, and each kind of light picks out gas in a different state. The code then follows the light on its way out, while gas and dust absorb it, scatter it, or send it on in another color.</p>
+							<p>This is called radiative transfer. A picture in starlight, a map of glowing hydrogen and an X-ray view of a hot cluster each need their own methods.</p>
+							<p>The galaxies shown here are pictures in starlight. The brown lanes are dust, and the blue patches are young stars. Nobody painted them in. They sit where the simulation put them.</p>
 						</div>
 						<figure>
 							<div class="film">
 								<video controls muted loop playsinline preload="none" width="1080" height="1080" poster="../images/tour/starlight.webp" aria-label="Two simulated galaxies collide and settle into one spiral">
-									<source src="../videos/tour/starlight.mp4" type="video/mp4">
+									<source data-src="../videos/tour/starlight.mp4" type="video/mp4">
 								</video>
 							</div>
 							<figcaption class="wall-label">
@@ -347,6 +528,36 @@
 							<p>That is how the field moves forward. A model is tuned on a short list of facts, tested on everything else, and rebuilt where it fails.</p>
 						</div>
 					</div>
+					<figure class="span wall" id="deep">
+						<img src="../images/tour/deep.webp" srcset="../images/tour/deep-1000.webp 1000w, ../images/tour/deep.webp 1920w, ../images/tour/deep-3840.webp 3840w" sizes="100vw" width="1920" height="1080" alt="Hundreds of small white, cream and blue galaxies scattered over black, and red points of light with six long spikes" loading="lazy" decoding="async">
+						<figcaption class="wall-label">
+							<p><cite>Lumina’s deep sky</cite> An imitation of a picture by a Webb with a mirror three times as wide. It holds more than a thousand galaxies, all from the first 2.2 billion years. The patch is about one fourteenth as wide as the full Moon. Nearer galaxies, which fill much of a real picture, are left out, and quasar light is a rough estimate</p>
+							<p>Image: Xuejian Shen and the <a href="https://lumina-simulation.com/">Lumina collaboration</a>, made with <a href="https://arxiv.org/abs/2508.03888">Synthesizer</a>, BPASS, Cloudy and STPSF. <a href="../images/tour/deep-full.webp" target="_blank" rel="noopener">Open it at full size</a></p>
+						</figcaption>
+					</figure>
+					<div class="container columns">
+						<h2>Now it is Lumina’s turn</h2>
+						<div class="room-text">
+							<p>This is the same test with our own simulation. We begin with the stars that formed in it. A recipe gives every group of stars the light it should shed at its age. The growth of space stretches that light on its way to us, and a model of Webb’s cameras records it.</p>
+							<p>Galaxies this young are small and often clumpy, because many are still merging. Blue spots mark their youngest stars.</p>
+							<p>The points with long spikes are quasars (massive black holes swallowing gas). The spikes are not real objects in the sky. They are made inside the telescope. Light bends slightly at the edges of Webb’s six-sided mirror pieces and at the struts in front of them, which spreads a very bright point into a star shape. Our model of the cameras copies this effect.</p>
+						</div>
+					</div>
+					<figure class="span wall" id="lens">
+						<img src="../images/tour/lens.webp" srcset="../images/tour/lens-1000.webp 1000w, ../images/tour/lens.webp 1920w, ../images/tour/lens-3840.webp 3840w" sizes="100vw" width="1920" height="1080" alt="Pale galaxies of a cluster on black, with long orange arcs curving around them" loading="lazy" decoding="async">
+						<figcaption class="wall-label">
+							<p><cite>Lumina through a cosmic lens</cite> An imitation of a picture by a Webb with a mirror twice as wide. The orange arcs and specks are Lumina’s galaxies in the first 2.2 billion years. Their light is bent by the dark matter of the heaviest cluster of stop 2, as it was five billion years ago. That run has no stars, so the pale galaxies and the glow between them are painted, most of them on its clumps of dark matter. We picked the viewing angle and the patch of sky behind to give long arcs. The finest texture in the arcs is random, galaxies in between are left out, and quasar light is a rough estimate</p>
+							<p>Image: Xuejian Shen and the <a href="https://lumina-simulation.com/">Lumina collaboration</a>, made with <a href="https://arxiv.org/abs/2508.03888">Synthesizer</a>, BPASS, Cloudy and STPSF. <a href="../images/tour/lens-full.webp" target="_blank" rel="noopener">Open it at full size</a></p>
+						</figcaption>
+					</figure>
+					<div class="container columns">
+						<h2>Let gravity hold the lens</h2>
+						<div class="room-text">
+							<p>Mass bends the path of light. A big cluster holds so much of it that it works as a lens. Galaxies far behind it look larger and brighter, and some are pulled into long arcs.</p>
+							<p>Some also appear more than once. In the broken ring near the top, look for a bright patch with a red dot beside it. You can find it at the top of the ring, on its right side, and again inside it on the left. All three are the same galaxy, whose light reaches us by several paths. The dot is its quasar.</p>
+							<p>Real clusters do the same. Astronomers weigh them by their arcs, dark matter included, and use them to find galaxies that would otherwise be too faint for Webb. The tour ends on one of these clusters.</p>
+						</div>
+					</div>
 				</section>
 
 				<section class="room" id="next">
@@ -354,121 +565,510 @@
 						<div class="room-head">
 							<h2>Where the field stands</h2>
 							<p>Every simulation strikes a bargain. A wide box catches rare giants and gives a fair average. Fine detail shows how each galaxy works. No computer can yet afford both, so one corner of this chart is empty.</p>
+							<p>The physics costs time too. The simplest runs follow gravity alone. Others add gas, and with it stars and black holes. The most demanding also follow light as it travels through the gas.</p>
+							<p>To look up any of these runs, or hundreds more, open <a href="https://www.christopherlovell.co.uk/cosmo-carta/">Cosmo Carta</a>, an interactive map kept by the astronomer Chris Lovell.</p>
 						</div>
 						<figure class="field">
 							<ul class="keys">
-								<li><span class="key"></span>Runs to the present day</li>
-								<li><span class="key key--early"></span>Stops while the Universe is young</li>
-								<li><span class="key key--ours"></span>THESAN and Lumina, which I work on</li>
+								<li><span class="key key--dmo"></span>Gravity only</li>
+								<li><span class="key key--hyd"></span>Gravity and gas</li>
+								<li><span class="key key--rhd"></span>Gravity, gas and light</li>
+								<li><span class="key key--box"></span>A whole box</li>
+								<li><span class="key key--zoom"></span>A zoom into one patch</li>
+								<li><span class="key key--ours"></span>Simulations I work on</li>
 							</ul>
+							<p class="swipe swipe--chart">Scroll sideways to see the rest</p>
 							<div class="chart" tabindex="0" role="group" aria-label="Chart of simulated boxes">
-								<svg viewBox="0 0 1100 640" role="img" aria-label="Chart of sixteen simulated boxes by width and by the mass of one parcel of gas. Wider boxes tend to have heavier parcels. The corner that is both wide and finely detailed is empty.">
+								<svg viewBox="0 0 1100 640" role="img" aria-label="Chart of twenty-four named simulations, and many more as faint marks, by width and by the mass of one dark matter particle. Wider ones tend to have heavier particles. The corner that is both wide and finely detailed is empty. The runs that follow light stand out in gold, and Lumina is the widest of them.">
 									<g class="grid">
-										<path d="M100 92H1080"/>
-										<path d="M100 196H1080"/>
-										<path d="M100 300H1080"/>
-										<path d="M100 404H1080"/>
-										<path d="M100 508H1080"/>
+										<path d="M100 67H1080"/>
+										<path d="M100 177H1080"/>
+										<path d="M100 286H1080"/>
+										<path d="M100 396H1080"/>
+										<path d="M100 505H1080"/>
 										<path d="M100 40V560"/>
-										<path d="M427 40V560"/>
-										<path d="M753 40V560"/>
-										<path d="M1080 40V560"/>
+										<path d="M278 40V560"/>
+										<path d="M456 40V560"/>
+										<path d="M635 40V560"/>
+										<path d="M813 40V560"/>
+										<path d="M991 40V560"/>
 									</g>
 									<g class="ticks">
-										<text x="88" y="97" text-anchor="end">100,000</text>
-										<text x="88" y="201" text-anchor="end">1 million</text>
-										<text x="88" y="305" text-anchor="end">10 million</text>
-										<text x="88" y="409" text-anchor="end">100 million</text>
-										<text x="88" y="513" text-anchor="end">1 billion</text>
-										<text x="100" y="586" text-anchor="middle">10</text>
-										<text x="427" y="586" text-anchor="middle">100</text>
-										<text x="753" y="586" text-anchor="middle">1,000</text>
-										<text x="1100" y="586" text-anchor="end">10,000</text>
+										<text x="88" y="72" text-anchor="end">100</text>
+										<text x="88" y="182" text-anchor="end">10,000</text>
+										<text x="88" y="291" text-anchor="end">1 million</text>
+										<text x="88" y="401" text-anchor="end">100 million</text>
+										<text x="88" y="510" text-anchor="end">10 billion</text>
+										<text x="100" y="586" text-anchor="middle">0.1</text>
+										<text x="278" y="586" text-anchor="middle">1</text>
+										<text x="456" y="586" text-anchor="middle">10</text>
+										<text x="635" y="586" text-anchor="middle">100</text>
+										<text x="813" y="586" text-anchor="middle">1,000</text>
+										<text x="991" y="586" text-anchor="middle">10,000</text>
 									</g>
-									<text class="axis" x="0" y="18">Mass of one parcel of gas, in suns. Finer detail is higher up</text>
-									<text class="axis" x="1080" y="622" text-anchor="end">Width of the box, in megaparsecs</text>
+									<text class="axis" x="0" y="18">Mass of one dark matter particle, in suns. Lighter ones are higher up</text>
+									<text class="axis" x="1080" y="622" text-anchor="end">Width of the box or of the zoomed patch, in megaparsecs</text>
 									<text class="corner" x="1064" y="82" text-anchor="end">No one has reached this corner yet</text>
+									<defs><linearGradient id="reach" gradientUnits="userSpaceOnUse" x1="250" y1="520" x2="560" y2="200"><stop offset="0" stop-color="#f2b134" stop-opacity="0"/><stop offset="1" stop-color="#f2b134" stop-opacity=".17"/></linearGradient></defs>
+									<path class="reach" d="M100 41.0H185.0V115.6H192.4V136.6H278.2V165.1H280.7V165.3H305.8V198.5H383.4V202.2H417.4V215.5H629.8V261.3H630.1V313.4H631.0V341.9H662.1V356.3H759.1V560H100Z"/>
+									<path class="edge" d="M100 41.0H185.0V115.6H192.4V136.6H278.2V165.1H280.7V165.3H305.8V198.5H383.4V202.2H417.4V215.5H629.8V261.3H630.1V313.4H631.0V341.9H662.1V356.3H759.1V560"/>
+									<text class="edge-name" x="646" y="252">Runs with light have come this far</text>
+									<g class="others">
+										<circle class="dmo" cx="482.0" cy="492.0" r="2.8"><title>Frenk-1988-EFLAT, 1988</title></circle>
+										<circle class="dmo" cx="515.0" cy="411.0" r="2.8"><title>ART-LCDM15-1999, 1999</title></circle>
+										<circle class="dmo" cx="515.0" cy="460.0" r="2.8"><title>ART-LCDM15-1997, 1997</title></circle>
+										<circle class="dmo" cx="541.0" cy="237.0" r="2.8"><title>Cosmogrid, 2013</title></circle>
+										<circle class="dmo" cx="541.0" cy="384.0" r="2.8"><title>Bode-2001-WDM, 2001</title></circle>
+										<circle class="dmo" cx="609.0" cy="411.0" r="2.8"><title>Reed-2003, 2003</title></circle>
+										<circle class="dmo" cx="623.0" cy="461.0" r="2.8"><title>ART-LCDM60, 1999</title></circle>
+										<circle class="dmo" cx="635.0" cy="258.0" r="2.8"><title>COLIBRE-L100m5_DMO, 2025</title></circle>
+										<circle class="dmo" cx="635.0" cy="484.0" r="2.8"><title>Klypin-1997-CDM, 1997</title></circle>
+										<circle class="dmo" cx="635.0" cy="525.0" r="2.8"><title>Gelb+Bertschinger-1994, 1994</title></circle>
+										<circle class="dmo" cx="637.0" cy="325.0" r="2.8"><title>nu2GC-H2, 2015</title></circle>
+										<circle class="dmo" cx="645.0" cy="432.0" r="2.8"><title>ART-LCDM80, 2004</title></circle>
+										<circle class="dmo" cx="659.0" cy="445.0" r="2.8"><title>HOT1, 2004</title></circle>
+										<circle class="dmo" cx="662.0" cy="341.0" r="2.8"><title>Millennium-II, 2009</title></circle>
+										<circle class="dmo" cx="662.0" cy="448.0" r="2.8"><title>Jing+Suto-2002-L100, 2002</title></circle>
+										<circle class="dmo" cx="662.0" cy="497.0" r="2.8"><title>Jing-1998-L100, 1998</title></circle>
+										<circle class="dmo" cx="665.0" cy="433.0" r="2.8"><title>CAMELS-SAM, 2023</title></circle>
+										<circle class="dmo" cx="666.0" cy="485.0" r="2.8"><title>Gross-1998, 1998</title></circle>
+										<circle class="dmo" cx="666.0" cy="501.0" r="2.8"><title>GalICS-2003, 2003</title></circle>
+										<circle class="dmo" cx="670.0" cy="472.0" r="2.8"><title>GIF2, 2004</title></circle>
+										<circle class="dmo" cx="675.0" cy="522.0" r="2.8"><title>GIF-SCDM, 1999</title></circle>
+										<circle class="dmo" cx="688.0" cy="307.0" r="2.8"><title>COLIBRE-L200m6_DMO, 2025</title></circle>
+										<circle class="dmo" cx="688.0" cy="472.0" r="2.8"><title>Yahagi-2004-L140, 2004</title></circle>
+										<circle class="dmo" cx="688.0" cy="519.0" r="2.8"><title>Dietrich+Hartlap-2010, 2010</title></circle>
+										<circle class="dmo" cx="689.0" cy="522.0" r="2.8"><title>GIF-LCDM, 1999</title></circle>
+										<circle class="dmo" cx="691.0" cy="293.0" r="2.8"><title>Shin-Uchuu, 2021</title></circle>
+										<circle class="dmo" cx="692.0" cy="424.0" r="2.8"><title>TCS-2012, 2012</title></circle>
+										<circle class="dmo" cx="719.0" cy="400.0" r="2.8"><title>Sahyadri, 2026</title></circle>
+										<circle class="dmo" cx="726.0" cy="553.0" r="2.8"><title>Sato-2009, 2009</title></circle>
+										<circle class="dmo" cx="728.0" cy="505.0" r="2.8"><title>Petri-2016, 2016</title></circle>
+										<circle class="dmo" cx="730.0" cy="560.0" r="2.8"><title>Virgo-LCDM, 1998</title></circle>
+										<circle class="dmo" cx="733.0" cy="411.0" r="2.8"><title>Bolshoi, 2011</title></circle>
+										<circle class="dmo" cx="736.0" cy="415.0" r="2.8"><title>Bolshoi-Planck, 2016</title></circle>
+										<circle class="dmo" cx="742.0" cy="357.0" r="2.8"><title>COLIBRE-L400m7_DMO, 2025</title></circle>
+										<circle class="dmo" cx="744.0" cy="494.0" r="2.8"><title>HOT2, 2004</title></circle>
+										<circle class="dmo" cx="747.0" cy="526.0" r="2.8"><title>Jing-2002-L300, 2002 (+1)</title></circle>
+										<circle class="dmo" cx="752.0" cy="481.0" r="2.8"><title>Wambsganss-2004-TPM, 2004</title></circle>
+										<circle class="dmo" cx="757.0" cy="534.0" r="2.8"><title>e-MANTIS, 2024</title></circle>
+										<circle class="dmo" cx="759.0" cy="410.0" r="2.8"><title>Lumina-DM-3000, 2026</title></circle>
+										<circle class="dmo" cx="759.0" cy="459.0" r="2.8"><title>Lumina-DM-1500, 2026</title></circle>
+										<circle class="dmo" cx="772.0" cy="433.0" r="2.8"><title>mini-Uchuu, 2021</title></circle>
+										<circle class="dmo" cx="773.0" cy="404.0" r="2.8"><title>SMDPL, 2016</title></circle>
+										<circle class="dmo" cx="773.0" cy="447.0" r="2.8"><title>Chinchilla, 2019</title></circle>
+										<circle class="dmo" cx="774.0" cy="381.0" r="2.8"><title>Iliev-2014-L425, 2014</title></circle>
+										<circle class="dmo" cx="783.0" cy="559.0" r="2.8"><title>Virgo-VLS, 2001</title></circle>
+										<circle class="dmo" cx="786.0" cy="457.0" r="2.8"><title>MS-W7, 2013</title></circle>
+										<circle class="dmo" cx="789.0" cy="460.0" r="2.8"><title>VVV-L0, 2020</title></circle>
+										<circle class="dmo" cx="789.0" cy="512.0" r="2.8"><title>FORGE, 2022</title></circle>
+										<circle class="dmo" cx="789.0" cy="514.0" r="2.8"><title>MassiveNuS, 2018</title></circle>
+										<circle class="dmo" cx="790.0" cy="476.0" r="2.8"><title>AbacusSummit-small, 2021</title></circle>
+										<circle class="dmo" cx="792.0" cy="337.0" r="2.8"><title>Ultramarine, 2022</title></circle>
+										<circle class="dmo" cx="795.0" cy="406.0" r="2.8"><title>P-Millennium, 2019</title></circle>
+										<circle class="dmo" cx="798.0" cy="424.0" r="2.8"><title>nu2GC-M, 2015</title></circle>
+										<circle class="dmo" cx="805.0" cy="527.0" r="2.8"><title>DEUSS-648, 2010</title></circle>
+										<circle class="dmo" cx="813.0" cy="446.0" r="2.8"><title>FLAMINGO-L1_m8_DMO, 2023</title></circle>
+										<circle class="dmo" cx="813.0" cy="496.0" r="2.8"><title>FLAMINGO-L1_m9_DMO, 2023</title></circle>
+										<circle class="dmo" cx="813.0" cy="545.0" r="2.8"><title>FLAMINGO-L1_m10_DMO, 2023</title></circle>
+										<circle class="dmo" cx="816.0" cy="442.0" r="2.8"><title>Roadrunner-Universe, 2009</title></circle>
+										<circle class="dmo" cx="820.0" cy="544.0" r="2.8"><title>HOT-1024, 2004</title></circle>
+										<circle class="dmo" cx="824.0" cy="448.0" r="2.8"><title>ds14_g_800, 2014</title></circle>
+										<circle class="dmo" cx="833.0" cy="405.0" r="2.8"><title>Q-Continuum, 2015</title></circle>
+										<circle class="dmo" cx="833.0" cy="555.0" r="2.8"><title>Coyote-Universe, 2010</title></circle>
+										<circle class="dmo" cx="840.0" cy="475.0" r="2.8"><title>Jubilee-1Gpc, 2013</title></circle>
+										<circle class="dmo" cx="840.0" cy="510.0" r="2.8"><title>MultiDark-MDR1, 2012</title></circle>
+										<circle class="dmo" cx="840.0" cy="560.0" r="2.8"><title>Indra, 2021 (+1)</title></circle>
+										<circle class="dmo" cx="843.0" cy="387.0" r="2.8"><title>Farpoint, 2022</title></circle>
+										<circle class="dmo" cx="843.0" cy="485.0" r="2.8"><title>Kun, 2025</title></circle>
+										<circle class="dmo" cx="843.0" cy="515.0" r="2.8"><title>DarkQuest-HR, 2019</title></circle>
+										<circle class="dmo" cx="844.0" cy="431.0" r="2.8"><title>Discovery, 2025</title></circle>
+										<circle class="dmo" cx="844.0" cy="470.0" r="2.8"><title>MDPL2, 2016</title></circle>
+										<circle class="dmo" cx="844.0" cy="488.0" r="2.8"><title>EuclidEmulator2, 2021</title></circle>
+										<circle class="dmo" cx="844.0" cy="544.0" r="2.8"><title>Aemulus-nu, 2023</title></circle>
+										<circle class="dmo" cx="851.0" cy="424.0" r="2.8"><title>nu2GC-L, 2015</title></circle>
+										<circle class="dmo" cx="858.0" cy="442.0" r="2.8"><title>TianNu, 2017</title></circle>
+										<circle class="dmo" cx="860.0" cy="553.0" r="2.8"><title>BASICC, 2008</title></circle>
+										<circle class="dmo" cx="861.0" cy="531.0" r="2.8"><title>EuclidEmulator1, 2019</title></circle>
+										<circle class="dmo" cx="870.0" cy="507.0" r="2.8"><title>Mira-Titan, 2016</title></circle>
+										<circle class="dmo" cx="878.0" cy="497.0" r="2.8"><title>ds14_g_1600, 2014</title></circle>
+										<circle class="dmo" cx="891.0" cy="507.0" r="2.8"><title>Horizon-4pi, 2009</title></circle>
+										<circle class="dmo" cx="892.0" cy="446.0" r="2.8"><title>FLAMINGO-10K, 2025</title></circle>
+										<circle class="dmo" cx="892.0" cy="496.0" r="2.8"><title>FLAMINGO-L2p8_m9_DMO, 2023</title></circle>
+										<circle class="dmo" cx="897.0" cy="476.0" r="2.8"><title>AbacusSummit-base, 2021</title></circle>
+										<circle class="dmo" cx="898.0" cy="450.0" r="2.8"><title>MTNG3000, 2025</title></circle>
+										<circle class="dmo" cx="914.0" cy="433.0" r="2.8"><title>HyperMillennium, 2025</title></circle>
+										<circle class="dmo" cx="914.0" cy="535.0" r="2.8"><title>BigMDPL, 2016</title></circle>
+										<circle class="dmo" cx="922.0" cy="501.0" r="2.8"><title>Millennium-XXL, 2012</title></circle>
+										<circle class="dmo" cx="927.0" cy="511.0" r="2.8"><title>Horizon-Run-4, 2015</title></circle>
+										<circle class="dmo" cx="927.0" cy="539.0" r="2.8"><title>MICE-GC, 2015</title></circle>
+										<circle class="dmo" cx="928.0" cy="443.0" r="2.8"><title>Cosmo-π, 2020</title></circle>
+										<circle class="dmo" cx="929.0" cy="474.0" r="2.8"><title>Outer Rim, 2019</title></circle>
+										<circle class="dmo" cx="932.0" cy="467.0" r="2.8"><title>FRONTIER-E-GO, 2026</title></circle>
+										<circle class="dmo" cx="938.0" cy="483.0" r="2.8"><title>Last Journey, 2021</title></circle>
+										<circle class="dmo" cx="946.0" cy="531.0" r="2.8"><title>HalfDome, 2024</title></circle>
+										<circle class="dmo" cx="946.0" cy="545.0" r="2.8"><title>FLAMINGO-L5p6_m10_DMO, 2023</title></circle>
+										<circle class="dmo" cx="947.0" cy="481.0" r="2.8"><title>Flagship-1, 2017</title></circle>
+										<circle class="dmo" cx="999.0" cy="555.0" r="2.8"><title>AbacusSummit-huge, 2021</title></circle>
+										<circle class="dmo" cx="1003.0" cy="547.0" r="2.8"><title>Dark Sky, 2014</title></circle>
+										<path class="dmo" d="M315.0 173.4L318.6 177.0 315.0 180.6 311.4 177.0Z"><title>Aquarius-L2, 2008</title></path>
+										<path class="dmo" d="M350.0 243.4L353.6 247.0 350.0 250.6 346.4 247.0Z"><title>ELVIS, 2014</title></path>
+										<path class="dmo" d="M395.0 261.4L398.6 265.0 395.0 268.6 391.4 265.0Z"><title>Symphony, 2023</title></path>
+										<path class="dmo" d="M454.0 279.4L457.6 283.0 454.0 286.6 450.4 283.0Z"><title>Phoenix-A-1, 2012</title></path>
+										<path class="dmo" d="M454.0 328.4L457.6 332.0 454.0 335.6 450.4 332.0Z"><title>Phoenix-L2, 2012</title></path>
+										<path class="dmo" d="M483.0 128.4L486.6 132.0 483.0 135.6 479.4 132.0Z"><title>VVV-L2, 2020</title></path>
+										<path class="dmo" d="M563.0 239.4L566.6 243.0 563.0 246.6 559.4 243.0Z"><title>COCO, 2016</title></path>
+										<path class="dmo" d="M621.0 275.4L624.6 279.0 621.0 282.6 617.4 279.0Z"><title>VVV-L1, 2020</title></path>
+										<circle class="hyd" cx="385.0" cy="165.0" r="2.8"><title>FiBY_S, 2013</title></circle>
+										<circle class="hyd" cx="397.0" cy="294.0" r="2.8"><title>CMOR-1994, 1994</title></circle>
+										<circle class="hyd" cx="400.0" cy="264.0" r="2.8"><title>SH03-R4, 2003</title></circle>
+										<circle class="hyd" cx="403.0" cy="319.0" r="2.8"><title>Yepes-1997, 1997</title></circle>
+										<circle class="hyd" cx="453.0" cy="355.0" r="2.8"><title>Machacek-2000, 2000</title></circle>
+										<circle class="hyd" cx="453.0" cy="366.0" r="2.8"><title>Zhang-1997, 1997</title></circle>
+										<circle class="hyd" cx="456.0" cy="419.0" r="2.8"><title>Tissera-1997, 1997</title></circle>
+										<circle class="hyd" cx="474.0" cy="291.0" r="2.8"><title>EAGLE-L012N0376, 2015</title></circle>
+										<circle class="hyd" cx="484.0" cy="313.0" r="2.8"><title>SH03-Q5, 2003</title></circle>
+										<circle class="hyd" cx="493.0" cy="259.0" r="2.8"><title>FiBY_L, 2017</title></circle>
+										<circle class="hyd" cx="493.0" cy="450.0" r="2.8"><title>Evrard-1994, 1994 (+1)</title></circle>
+										<circle class="hyd" cx="498.0" cy="390.0" r="2.8"><title>Murali-2002-L11, 2002</title></circle>
+										<circle class="hyd" cx="498.0" cy="445.0" r="2.8"><title>Dave-1999, 1999</title></circle>
+										<circle class="hyd" cx="501.0" cy="296.0" r="2.8"><title>MUFASA-m12.5n512, 2019</title></circle>
+										<circle class="hyd" cx="507.0" cy="512.0" r="2.8"><title>Ryu-1990, 1990</title></circle>
+										<circle class="hyd" cx="510.0" cy="257.0" r="2.8"><title>EAGLE-L020N1024, 2020</title></circle>
+										<circle class="hyd" cx="518.0" cy="211.0" r="2.8"><title>FIREbox-HR, 2025</title></circle>
+										<circle class="hyd" cx="518.0" cy="474.0" r="2.8"><title>Theuns-1998, 1998</title></circle>
+										<circle class="hyd" cx="518.0" cy="475.0" r="2.8"><title>Hernquist-1996, 1996</title></circle>
+										<circle class="hyd" cx="518.0" cy="524.0" r="2.8"><title>KHW-1992, 1992 (+1)</title></circle>
+										<circle class="hyd" cx="527.0" cy="291.0" r="2.8"><title>EAGLE-L025N0752, 2015</title></circle>
+										<circle class="hyd" cx="527.0" cy="340.0" r="2.8"><title>EAGLE-L025N0376, 2015</title></circle>
+										<circle class="hyd" cx="529.0" cy="310.0" r="2.8"><title>Magneticum-Box5xhr, 2015</title></circle>
+										<circle class="hyd" cx="537.0" cy="326.0" r="2.8"><title>Viel-2013-WDM, 2013</title></circle>
+										<circle class="hyd" cx="538.0" cy="326.0" r="2.8"><title>Vogelsberger-2012-L20, 2012</title></circle>
+										<circle class="hyd" cx="540.0" cy="281.0" r="2.8"><title>Sherwood-Relics, 2023</title></circle>
+										<circle class="hyd" cx="545.0" cy="347.0" r="2.8"><title>Nagamine-2004-N864L22, 2004</title></circle>
+										<circle class="hyd" cx="546.0" cy="307.0" r="2.8"><title>FiBY_XL, 2017</title></circle>
+										<circle class="hyd" cx="551.0" cy="440.0" r="2.8"><title>Weinberg-2004-L22, 2004</title></circle>
+										<circle class="hyd" cx="552.0" cy="291.0" r="2.8"><title>E-MOSAICS-L034N1034, 2020</title></circle>
+										<circle class="hyd" cx="554.0" cy="342.0" r="2.8"><title>Illustris-L25n512, 2013</title></circle>
+										<circle class="hyd" cx="554.0" cy="361.0" r="2.8"><title>Sijacki-2007-R3, 2007</title></circle>
+										<circle class="hyd" cx="555.0" cy="296.0" r="2.8"><title>SIMBA-m25n1024, 2019</title></circle>
+										<circle class="hyd" cx="555.0" cy="345.0" r="2.8"><title>MUFASA-m25n512, 2019</title></circle>
+										<circle class="hyd" cx="555.0" cy="394.0" r="2.8"><title>CAMELS-1st gen, 2021</title></circle>
+										<circle class="hyd" cx="556.0" cy="399.0" r="2.8"><title>DREAMS-WDM-box, 2025</title></circle>
+										<circle class="hyd" cx="558.0" cy="297.0" r="2.8"><title>WDM-CHIPS, 2023</title></circle>
+										<circle class="hyd" cx="558.0" cy="367.0" r="2.8"><title>Nagamine-2001-N768L25, 2001</title></circle>
+										<circle class="hyd" cx="564.0" cy="533.0" r="2.8"><title>Carlberg-1990, 1990</title></circle>
+										<circle class="hyd" cx="566.0" cy="255.0" r="2.8"><title>BonFIRE, 2026</title></circle>
+										<circle class="hyd" cx="574.0" cy="360.0" r="2.8"><title>Dave-2013-r32n512, 2013</title></circle>
+										<circle class="hyd" cx="578.0" cy="374.0" r="2.8"><title>BHCosmo-D6, 2008</title></circle>
+										<circle class="hyd" cx="578.0" cy="399.0" r="2.8"><title>SH03-D5, 2003</title></circle>
+										<circle class="hyd" cx="581.0" cy="258.0" r="2.8"><title>COLIBRE-L050m5, 2026</title></circle>
+										<circle class="hyd" cx="581.0" cy="340.0" r="2.8"><title>EAGLE-L050N0752, 2015</title></circle>
+										<circle class="hyd" cx="594.0" cy="379.0" r="2.8"><title>FABLE, 2018</title></circle>
+										<circle class="hyd" cx="605.0" cy="380.0" r="2.8"><title>Magneticum-Box4uhr, 2015</title></circle>
+										<circle class="hyd" cx="605.0" cy="410.0" r="2.8"><title>Dave-2011-r48n384, 2011</title></circle>
+										<circle class="hyd" cx="607.0" cy="431.0" r="2.8"><title>Keres-2009-L50, 2009</title></circle>
+										<circle class="hyd" cx="607.0" cy="498.0" r="2.8"><title>Kay-2003, 2003</title></circle>
+										<circle class="hyd" cx="608.0" cy="341.0" r="2.8"><title>Smith-2011-L50N1024, 2011</title></circle>
+										<circle class="hyd" cx="609.0" cy="345.0" r="2.8"><title>SIMBA-m50n1024, 2019 (+1)</title></circle>
+										<circle class="hyd" cx="609.0" cy="394.0" r="2.8"><title>CAMELS-2nd gen, 2026</title></circle>
+										<circle class="hyd" cx="609.0" cy="395.0" r="2.8"><title>MUFASA-m50n512, 2019</title></circle>
+										<circle class="hyd" cx="609.0" cy="399.0" r="2.8"><title>BHCosmo-E6, 2008</title></circle>
+										<circle class="hyd" cx="609.0" cy="449.0" r="2.8"><title>Cen+Ostriker-1999-L50, 1999</title></circle>
+										<circle class="hyd" cx="611.0" cy="346.0" r="2.8"><title>CHIPS, 2022</title></circle>
+										<circle class="hyd" cx="611.0" cy="396.0" r="2.8"><title>CROCODILE-L50N512, 2024</title></circle>
+										<circle class="hyd" cx="614.0" cy="494.0" r="2.8"><title>Dave-2001-L50, 2001</title></circle>
+										<circle class="hyd" cx="622.0" cy="406.0" r="2.8"><title>Puchwein+Springel-2013, 2013</title></circle>
+										<circle class="hyd" cx="623.0" cy="421.0" r="2.8"><title>Viel-2004, 2004</title></circle>
+										<circle class="hyd" cx="629.0" cy="466.0" r="2.8"><title>Oppenheimer+Dave-2008, 2008</title></circle>
+										<circle class="hyd" cx="631.0" cy="513.0" r="2.8"><title>Cen+Gnedin+Ostriker-1993, 1993</title></circle>
+										<circle class="hyd" cx="635.0" cy="258.0" r="2.8"><title>COLIBRE-L100m5, 2025</title></circle>
+										<circle class="hyd" cx="635.0" cy="467.0" r="2.8"><title>Bryan+Norman-1998, 1998</title></circle>
+										<circle class="hyd" cx="635.0" cy="519.0" r="2.8"><title>Pearce-1999, 1999</title></circle>
+										<circle class="hyd" cx="637.0" cy="416.0" r="2.8"><title>Tornatore-2010, 2010</title></circle>
+										<circle class="hyd" cx="639.0" cy="330.0" r="2.8"><title>Illustris-1, 2014</title></circle>
+										<circle class="hyd" cx="639.0" cy="379.0" r="2.8"><title>Illustris-2, 2014</title></circle>
+										<circle class="hyd" cx="639.0" cy="429.0" r="2.8"><title>Illustris-3, 2014</title></circle>
+										<circle class="hyd" cx="640.0" cy="524.0" r="2.8"><title>Yoshikawa-2001, 2001</title></circle>
+										<circle class="hyd" cx="642.0" cy="334.0" r="2.8"><title>TNG100, 2018</title></circle>
+										<circle class="hyd" cx="645.0" cy="277.0" r="2.8"><title>Nyx-L80N4096, 2015</title></circle>
+										<circle class="hyd" cx="651.0" cy="437.0" r="2.8"><title>Cen+Ostriker-2006, 2006</title></circle>
+										<circle class="hyd" cx="654.0" cy="550.0" r="2.8"><title>Cen+Ostriker-1992, 1992</title></circle>
+										<circle class="hyd" cx="660.0" cy="428.0" r="2.8"><title>Jaacks-2012-N600L100, 2012</title></circle>
+										<circle class="hyd" cx="661.0" cy="437.0" r="2.8"><title>Zhang+Pen+Trac-2004, 2004</title></circle>
+										<circle class="hyd" cx="661.0" cy="531.0" r="2.8"><title>Muanwong-2001, 2001</title></circle>
+										<circle class="hyd" cx="661.0" cy="542.0" r="2.8"><title>Cen+Ostriker-1994, 1994</title></circle>
+										<circle class="hyd" cx="662.0" cy="352.0" r="2.8"><title>MassiveBlack-II, 2015</title></circle>
+										<circle class="hyd" cx="662.0" cy="425.0" r="2.8"><title>Shimizu-2011, 2011</title></circle>
+										<circle class="hyd" cx="662.0" cy="441.0" r="2.8"><title>Ryu-2003, 2003</title></circle>
+										<circle class="hyd" cx="662.0" cy="448.0" r="2.8"><title>G6, 2004</title></circle>
+										<circle class="hyd" cx="662.0" cy="477.0" r="2.8"><title>SH03-G5, 2003</title></circle>
+										<circle class="hyd" cx="662.0" cy="491.0" r="2.8"><title>ANTILLES, 2023</title></circle>
+										<circle class="hyd" cx="662.0" cy="494.0" r="2.8"><title>Teyssier-2002, 2002</title></circle>
+										<circle class="hyd" cx="662.0" cy="499.0" r="2.8"><title>Cen+Ostriker-1999, 1999</title></circle>
+										<circle class="hyd" cx="662.0" cy="506.0" r="2.8"><title>SH03-G4, 2003</title></circle>
+										<circle class="hyd" cx="665.0" cy="380.0" r="2.8"><title>XFABLE-100, 2025</title></circle>
+										<circle class="hyd" cx="665.0" cy="396.0" r="2.8"><title>CROCODILE-L100N1024, 2024</title></circle>
+										<circle class="hyd" cx="665.0" cy="411.0" r="2.8"><title>Sejong, 2020</title></circle>
+										<circle class="hyd" cx="666.0" cy="394.0" r="2.8"><title>Obsidian, 2024</title></circle>
+										<circle class="hyd" cx="671.0" cy="534.0" r="2.8"><title>Cen+Ostriker-1993, 1993</title></circle>
+										<circle class="hyd" cx="676.0" cy="506.0" r="2.8"><title>Kay-2004, 2004</title></circle>
+										<circle class="hyd" cx="676.0" cy="554.0" r="2.8"><title>Bryan-1994-CHDM, 1994</title></circle>
+										<circle class="hyd" cx="681.0" cy="380.0" r="2.8"><title>Magneticum-Box3uhr, 2015</title></circle>
+										<circle class="hyd" cx="681.0" cy="450.0" r="2.8"><title>Magneticum-Box3hr, 2015</title></circle>
+										<circle class="hyd" cx="682.0" cy="408.0" r="2.8"><title>MTNG185, 2023</title></circle>
+										<circle class="hyd" cx="688.0" cy="524.0" r="2.8"><title>Springel-2001-134A, 2001</title></circle>
+										<circle class="hyd" cx="713.0" cy="495.0" r="2.8"><title>Borgani-2004, 2004</title></circle>
+										<circle class="hyd" cx="715.0" cy="441.0" r="2.8"><title>cosmo-OWLS-L200, 2014</title></circle>
+										<circle class="hyd" cx="716.0" cy="506.0" r="2.8"><title>CLEF, 2007</title></circle>
+										<circle class="hyd" cx="718.0" cy="445.0" r="2.8"><title>CROCODILE-L200N1024, 2025</title></circle>
+										<circle class="hyd" cx="738.0" cy="463.0" r="2.8"><title>CRK-HACC-L256, 2025</title></circle>
+										<circle class="hyd" cx="752.0" cy="523.0" r="2.8"><title>Battaglia-2010, 2010</title></circle>
+										<circle class="hyd" cx="759.0" cy="450.0" r="2.8"><title>Magneticum-Box2hr, 2015</title></circle>
+										<circle class="hyd" cx="768.0" cy="488.0" r="2.8"><title>Cui-2012, 2012</title></circle>
+										<circle class="hyd" cx="772.0" cy="495.0" r="2.8"><title>cosmo-OWLS, 2014</title></circle>
+										<circle class="hyd" cx="783.0" cy="521.0" r="2.8"><title>Millennium-Gas, 2008</title></circle>
+										<circle class="hyd" cx="805.0" cy="450.0" r="2.8"><title>Magneticum-Box2bhr, 2015</title></circle>
+										<circle class="hyd" cx="813.0" cy="442.0" r="2.8"><title>FLAMINGO-L1_m8, 2023</title></circle>
+										<circle class="hyd" cx="813.0" cy="492.0" r="2.8"><title>FLAMINGO-L1_m9, 2023</title></circle>
+										<circle class="hyd" cx="813.0" cy="541.0" r="2.8"><title>FLAMINGO-L1_m10, 2023</title></circle>
+										<circle class="hyd" cx="831.0" cy="520.0" r="2.8"><title>Magneticum-Box1, 2015</title></circle>
+										<circle class="hyd" cx="916.0" cy="520.0" r="2.8"><title>Magneticum-Box0, 2015</title></circle>
+										<path class="hyd" d="M120.0 58.4L123.6 62.0 120.0 65.6 116.4 62.0Z"><title>LYRA, 2022</title></path>
+										<path class="hyd" d="M141.0 56.4L144.6 60.0 141.0 63.6 137.4 60.0Z"><title>LYRA-ultra-faints, 2026</title></path>
+										<path class="hyd" d="M203.0 187.4L206.6 191.0 203.0 194.6 199.4 191.0Z"><title>Marvelous Massive Dwarfs, 2026</title></path>
+										<path class="hyd" d="M261.0 173.4L264.6 177.0 261.0 180.6 257.4 177.0Z"><title>FirstLight, 2017</title></path>
+										<path class="hyd" d="M276.0 187.4L279.6 191.0 276.0 194.6 272.4 191.0Z"><title>DCJL-Mint, 2021</title></path>
+										<path class="hyd" d="M276.0 236.4L279.6 240.0 276.0 243.6 272.4 240.0Z"><title>DCJL-NearMint, 2019</title></path>
+										<path class="hyd" d="M298.0 295.4L301.6 299.0 298.0 302.6 294.4 299.0Z"><title>NIHAO, 2015</title></path>
+										<path class="hyd" d="M315.0 163.4L318.6 167.0 315.0 170.6 311.4 167.0Z"><title>Marvel-ous Dwarfs, 2021</title></path>
+										<path class="hyd" d="M315.0 206.4L318.6 210.0 315.0 213.6 311.4 210.0Z"><title>Auriga-L3, 2017</title></path>
+										<path class="hyd" d="M319.0 296.4L322.6 300.0 319.0 303.6 315.4 300.0Z"><title>DREAMS-CDM-MW-zooms, 2025</title></path>
+										<path class="hyd" d="M335.0 295.4L338.6 299.0 335.0 302.6 331.4 299.0Z"><title>DREAMS-WDM-MW-zooms, 2025</title></path>
+										<path class="hyd" d="M386.0 211.4L389.6 215.0 386.0 218.6 382.4 215.0Z"><title>APOSTLE-L1, 2016</title></path>
+										<path class="hyd" d="M386.0 270.4L389.6 274.0 386.0 277.6 382.4 274.0Z"><title>APOSTLE-L2, 2016</title></path>
+										<path class="hyd" d="M403.0 155.4L406.6 159.0 403.0 162.6 399.4 159.0Z"><title>CampFIRE-800, 2026</title></path>
+										<path class="hyd" d="M403.0 202.4L406.6 206.0 403.0 209.6 399.4 206.0Z"><title>CampFIRE-6k, 2026</title></path>
+										<path class="hyd" d="M416.0 237.4L419.6 241.0 416.0 244.6 412.4 241.0Z"><title>HESTIA-8192, 2020</title></path>
+										<path class="hyd" d="M445.0 391.4L448.6 395.0 445.0 398.6 441.4 395.0Z"><title>CAMELS-zoomGZ, 2024</title></path>
+										<path class="hyd" d="M447.0 228.4L450.6 232.0 447.0 235.6 443.4 232.0Z"><title>SEEDZ, 2026</title></path>
+										<path class="hyd" d="M454.0 287.4L457.6 291.0 454.0 294.6 450.4 291.0Z"><title>HESTIA-4096, 2020</title></path>
+										<path class="hyd" d="M454.0 380.4L457.6 384.0 454.0 387.6 450.4 384.0Z"><title>TNG-Cluster, 2024</title></path>
+										<path class="hyd" d="M481.0 453.4L484.6 457.0 481.0 460.6 477.4 457.0Z"><title>MUSIC-2, 2013</title></path>
+										<path class="hyd" d="M522.0 491.4L525.6 495.0 522.0 498.6 518.4 495.0Z"><title>MACSIS, 2017</title></path>
+										<path class="hyd" d="M525.0 336.4L528.6 340.0 525.0 343.6 521.4 340.0Z"><title>Hydrangea, 2017</title></path>
+										<path class="hyd" d="M525.0 363.4L528.6 367.0 525.0 370.6 521.4 367.0Z"><title>CLONE-Virgo, 2021</title></path>
+										<path class="hyd" d="M550.0 336.4L553.6 340.0 550.0 343.6 546.4 340.0Z"><title>FLARES, 2021</title></path>
+										<path class="hyd" d="M555.0 461.4L558.6 465.0 555.0 468.6 551.4 465.0Z"><title>The Three Hundred, 2018</title></path>
+										<path class="hyd" d="M563.0 384.4L566.6 388.0 563.0 391.6 559.4 388.0Z"><title>GIMIC, 2009</title></path>
+										<path class="hyd" d="M706.0 383.4L709.6 387.0 706.0 390.6 702.4 387.0Z"><title>Horizon-Run-5, 2021</title></path>
+										<circle class="rhd" cx="278.0" cy="137.0" r="4"><title>Wise-2012, 2012</title></circle>
+										<circle class="rhd" cx="278.0" cy="139.0" r="4"><title>AEOS, 2025</title></circle>
+										<circle class="rhd" cx="306.0" cy="165.0" r="4"><title>Ricotti-2008-S1, 2008</title></circle>
+										<circle class="rhd" cx="359.0" cy="271.0" r="4"><title>Gnedin+Ostriker-1997, 1997</title></circle>
+										<circle class="rhd" cx="359.0" cy="312.0" r="4"><title>Gnedin+Abel-2001, 2001</title></circle>
+										<circle class="rhd" cx="413.0" cy="316.0" r="4"><title>Gnedin-2000, 2000</title></circle>
+										<circle class="rhd" cx="444.0" cy="291.0" r="4"><title>Finlator-2011-r6, 2011</title></circle>
+										<circle class="rhd" cx="469.0" cy="269.0" r="4"><title>THESAN-HR, 2024</title></circle>
+										<circle class="rhd" cx="484.0" cy="376.0" r="4"><title>Petkova+Springel-2011, 2011</title></circle>
+										<circle class="rhd" cx="487.0" cy="281.0" r="4"><title>SPICE, 2024</title></circle>
+										<circle class="rhd" cx="500.0" cy="292.0" r="4"><title>Aurora-L012N0512, 2017</title></circle>
+										<circle class="rhd" cx="501.0" cy="294.0" r="4"><title>Technicolor Dawn, 2018</title></circle>
+										<circle class="rhd" cx="510.0" cy="269.0" r="4"><title>So-2014, 2014</title></circle>
+										<circle class="rhd" cx="554.0" cy="341.0" r="4"><title>Aurora-L025N0512, 2017</title></circle>
+										<circle class="rhd" cx="593.0" cy="330.0" r="4"><title>CROC-B40, 2014</title></circle>
+										<circle class="rhd" cx="607.0" cy="391.0" r="4"><title>Aurora-L050N0512, 2017</title></circle>
+										<circle class="rhd" cx="630.0" cy="261.0" r="4"><title>CoDa-I, 2016</title></circle>
+										<circle class="rhd" cx="630.0" cy="265.0" r="4"><title>CoDa-II, 2020</title></circle>
+										<circle class="rhd" cx="631.0" cy="363.0" r="4"><title>THESAN-2, 2022</title></circle>
+										<circle class="rhd" cx="661.0" cy="391.0" r="4"><title>Aurora-L100N1024, 2017</title></circle>
+										<circle class="rhd" cx="662.0" cy="342.0" r="4"><title>Battaglia-2013-RadHydro, 2013</title></circle>
+										<circle class="rhd" cx="662.0" cy="363.0" r="4"><title>Trac+Cen+Loeb-2008, 2008</title></circle>
+										<path class="rhd" d="M185.0 35.9L190.1 41.0 185.0 46.1 179.9 41.0Z"><title>Greif-2010, 2010</title></path>
+										<path class="rhd" d="M281.0 159.9L286.1 165.0 281.0 170.1 275.9 165.0Z"><title>THESAN-ZOOM-8x, 2025</title></path>
+										<path class="rhd" d="M377.0 225.9L382.1 231.0 377.0 236.1 371.9 231.0Z"><title>SERRA, 2022</title></path>
+										<path class="rhd" d="M383.0 192.9L388.1 198.0 383.0 203.1 377.9 198.0Z"><title>MEGATRON, 2025 (+1)</title></path>
+										<path class="rhd" d="M388.0 208.9L393.1 214.0 388.0 219.1 382.9 214.0Z"><title>THESAN-ZOOM-4x, 2025</title></path>
+										<path class="rhd" d="M404.0 196.9L409.1 202.0 404.0 207.1 398.9 202.0Z"><title>Renaissance-Rarepeak, 2015</title></path>
+										<path class="rhd" d="M417.0 196.9L422.1 202.0 417.0 207.1 411.9 202.0Z"><title>Renaissance-Normal, 2015 (+1)</title></path>
+										<path class="rhd" d="M516.0 285.9L521.1 291.0 516.0 296.1 510.9 291.0Z"><title>Obelisk, 2021</title></path>
+									</g>
 									<g class="points">
-										<g><circle cx="212.5" cy="71.1" r="6"/><text x="226" y="76" text-anchor="start">FIREbox</text></g>
-										<g><circle cx="230.0" cy="129.6" r="6"/><text x="243" y="135" text-anchor="start">COLIBRE</text></g>
-										<g><circle cx="333.1" cy="84.7" r="6"/><text x="346" y="90" text-anchor="start">TNG50</text></g>
-										<g><circle cx="426.7" cy="222.8" r="6"/><text x="414" y="228" text-anchor="end">EAGLE</text></g>
-										<g><circle cx="481.3" cy="327.0" r="6"/><text x="468" y="332" text-anchor="end">SIMBA</text></g>
-										<g><circle cx="525.0" cy="223.5" r="6"/><text x="525" y="211" text-anchor="middle">COLIBRE</text></g>
-										<g><circle cx="583.8" cy="304.3" r="6"/><text x="571" y="309" text-anchor="end">TNG300</text></g>
-										<g><circle cx="611.9" cy="224.3" r="6"/><text x="612" y="211" text-anchor="middle">ASTRID</text></g>
-										<g><circle cx="623.3" cy="317.4" r="6"/><text x="636" y="322" text-anchor="start">COLIBRE</text></g>
-										<g class="early"><circle cx="674.6" cy="251.1" r="6"/><text x="688" y="256" text-anchor="start">BlueTides</text></g>
-										<g><circle cx="710.2" cy="351.1" r="6"/><text x="723" y="356" text-anchor="start">MillenniumTNG</text></g>
-										<g><circle cx="753.3" cy="417.2" r="6"/><text x="766" y="422" text-anchor="start">FLAMINGO</text></g>
-										<g><circle cx="899.4" cy="511.1" r="6"/><text x="912" y="516" text-anchor="start">FLAMINGO</text></g>
-										<g><circle cx="971.6" cy="455.5" r="6"/><text x="985" y="461" text-anchor="start">Frontier-E</text></g>
-										<g class="ours early"><circle cx="420.1" cy="171.4" r="8"/><text x="405" y="176" text-anchor="end">THESAN</text></g>
-										<g class="ours early"><circle cx="655.0" cy="253.9" r="8"/><text x="655" y="282" text-anchor="middle">Lumina</text></g>
+										<g><path class="hyd" d="M275.8 200.2L282.2 206.6 275.8 213.0 269.4 206.6Z"/><text x="263" y="212" text-anchor="end">FIRE</text></g>
+										<g><path class="hyd" d="M314.6 251.3L321.0 257.7 314.6 264.1 308.2 257.7Z"/><text x="302" y="263" text-anchor="end">Auriga</text></g>
+										<g><path class="hyd" d="M492.7 284.2L499.1 290.6 492.7 297.0 486.3 290.6Z"/><text x="480" y="296" text-anchor="end">NewHorizon</text></g>
+										<g><circle class="hyd" cx="517.7" cy="260.2" r="5"/><text x="524" y="282" text-anchor="start">FIREbox</text></g>
+										<g><circle class="hyd" cx="583.5" cy="267.3" r="5"/><text x="596" y="272" text-anchor="start">TNG50</text></g>
+										<g><circle class="hyd" cx="634.5" cy="340.3" r="5"/><text x="622" y="345" text-anchor="end">EAGLE</text></g>
+										<g><circle class="hyd" cx="664.4" cy="394.8" r="5"/><text x="651" y="400" text-anchor="end">SIMBA</text></g>
+										<g><circle class="hyd" cx="688.2" cy="307.3" r="5"/><text x="688" y="294" text-anchor="middle">COLIBRE</text></g>
+										<g><circle class="hyd" cx="735.6" cy="340.8" r="5"/><text x="736" y="328" text-anchor="middle">ASTRID</text></g>
+										<g><circle class="hyd" cx="741.8" cy="356.8" r="5"/><text x="729" y="362" text-anchor="end">COLIBRE</text></g>
+										<g><circle class="hyd" cx="769.8" cy="353.9" r="5"/><text x="783" y="359" text-anchor="start">BlueTides</text></g>
+										<g><circle class="hyd" cx="720.2" cy="383.2" r="5"/><text x="720" y="408" text-anchor="middle">TNG300</text></g>
+										<g><circle class="hyd" cx="789.2" cy="408.4" r="5"/><text x="802" y="413" text-anchor="start">MillenniumTNG</text></g>
+										<g><circle class="hyd" cx="892.4" cy="491.7" r="5"/><text x="892" y="517" text-anchor="middle">FLAMINGO</text></g>
+										<g><circle class="hyd" cx="931.8" cy="463.1" r="5"/><text x="919" y="468" text-anchor="end">Frontier-E</text></g>
+										<g><path class="dmo" d="M314.6 128.5L321.0 134.9 314.6 141.3 308.2 134.9Z"/><text x="328" y="140" text-anchor="start">Aquarius</text></g>
+										<g><circle class="dmo" cx="783.5" cy="454.9" r="5"/><text x="770" y="460" text-anchor="end">Millennium</text></g>
+										<g><circle class="dmo" cx="896.5" cy="433.2" r="5"/><text x="909" y="438" text-anchor="start">Uchuu</text></g>
+										<g><circle class="dmo" cx="942.8" cy="460.0" r="5"/><text x="956" y="465" text-anchor="start">Euclid Flagship 2</text></g>
+										<g class="light"><circle class="rhd" cx="510.0" cy="253.1" r="7.5"/><text x="497" y="258" text-anchor="end">SPHINX</text></g>
+										<g class="light"><circle class="rhd" cx="629.8" cy="215.5" r="7.5"/><text x="630" y="182" text-anchor="middle">Cosmic Dawn III</text><text class="aside" x="630" y="201" text-anchor="middle">on a fixed grid</text></g>
+										<g class="light ours"><circle class="ring" cx="192.4" cy="115.6" r="14"/><path class="rhd" d="M192.4 106.0L202.0 115.6 192.4 125.2 182.8 115.6Z"/><text x="208" y="121" text-anchor="start">THESAN-ZOOM</text></g>
+										<g class="light ours"><circle class="ring" cx="631.0" cy="313.4" r="12.5"/><circle class="rhd" cx="631.0" cy="313.4" r="7.5"/><text x="615" y="318" text-anchor="end">THESAN</text></g>
+										<g class="light ours"><circle class="ring" cx="759.1" cy="356.3" r="12.5"/><circle class="rhd" cx="759.1" cy="356.3" r="7.5"/><text x="771" y="383" text-anchor="middle">Lumina</text></g>
 									</g>
 								</svg>
 							</div>
 							<figcaption class="wall-label">
-								<p><cite>Sixteen boxes</cite> A selection of simulations with gas, from 2015 to 2026. Grid codes such as RAMSES are missing because they fix the size of a cell and not its mass</p>
-								<p>Chart: drawn for this page from the papers in the table below</p>
+								<p><cite>Boxes and zooms</cite> Twenty-four simulations by name, from 2005 to 2026. The small marks are 285 more. The gold line is the outer edge of the runs that follow light. For a zoom, the width is roughly that of the patch in fine detail</p>
+								<p>Chart: drawn for this page from the papers in the table below. Faint marks: <a href="https://www.christopherlovell.co.uk/cosmo-carta/">Cosmo Carta</a> by Chris Lovell, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, filtered</p>
 							</figcaption>
 							<details class="runs">
 								<summary>See the numbers behind the chart</summary>
 								<table>
-									<thead><tr><th scope="col">Simulation</th><th scope="col">Year</th><th scope="col">Width</th><th scope="col">One parcel of gas</th><th scope="col">Runs until</th></tr></thead>
-									<tbody>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2023MNRAS.522.3831F/abstract">FIREbox</a></th><td data-name="Year">2023</td><td data-name="Width">22 Mpc</td><td data-name="One parcel of gas">63,000 suns</td><td data-name="Runs until">Today</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag375S/abstract">COLIBRE, smallest</a></th><td data-name="Year">2026</td><td data-name="Width">25 Mpc</td><td data-name="One parcel of gas">230,000 suns</td><td data-name="Runs until">Today</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2019MNRAS.490.3196P/abstract">TNG50</a></th><td data-name="Year">2019</td><td data-name="Width">52 Mpc</td><td data-name="One parcel of gas">85,000 suns</td><td data-name="Runs until">Today</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.511.4005K/abstract">THESAN</a></th><td data-name="Year">2022</td><td data-name="Width">96 Mpc</td><td data-name="One parcel of gas">580,000 suns</td><td data-name="Runs until">1 billion years</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2015MNRAS.446..521S/abstract">EAGLE</a></th><td data-name="Year">2015</td><td data-name="Width">100 Mpc</td><td data-name="One parcel of gas">1.8 million suns</td><td data-name="Runs until">Today</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2019MNRAS.486.2827D/abstract">SIMBA</a></th><td data-name="Year">2019</td><td data-name="Width">147 Mpc</td><td data-name="One parcel of gas">18 million suns</td><td data-name="Runs until">Today</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag375S/abstract">COLIBRE, middle</a></th><td data-name="Year">2026</td><td data-name="Width">200 Mpc</td><td data-name="One parcel of gas">1.8 million suns</td><td data-name="Runs until">Today</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2019MNRAS.490.3196P/abstract">TNG300</a></th><td data-name="Year">2018</td><td data-name="Width">303 Mpc</td><td data-name="One parcel of gas">11 million suns</td><td data-name="Runs until">Today</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.512.3703B/abstract">ASTRID</a></th><td data-name="Year">2022</td><td data-name="Width">369 Mpc</td><td data-name="One parcel of gas">1.9 million suns</td><td data-name="Runs until">Today</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag375S/abstract">COLIBRE, widest</a></th><td data-name="Year">2026</td><td data-name="Width">400 Mpc</td><td data-name="One parcel of gas">15 million suns</td><td data-name="Runs until">Today</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.552g1469Z/abstract">Lumina</a></th><td data-name="Year">2026</td><td data-name="Width">500 Mpc</td><td data-name="One parcel of gas">3.6 million suns</td><td data-name="Runs until">2.1 billion years</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2016MNRAS.455.2778F/abstract">BlueTides</a></th><td data-name="Year">2016</td><td data-name="Width">574 Mpc</td><td data-name="One parcel of gas">3.4 million suns</td><td data-name="Runs until">0.6 billion years</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2023MNRAS.524.2539P/abstract">MillenniumTNG</a></th><td data-name="Year">2023</td><td data-name="Width">738 Mpc</td><td data-name="One parcel of gas">31 million suns</td><td data-name="Runs until">Today</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2023MNRAS.526.4978S/abstract">FLAMINGO, finer</a></th><td data-name="Year">2023</td><td data-name="Width">1,000 Mpc</td><td data-name="One parcel of gas">130 million suns</td><td data-name="Runs until">Today</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2023MNRAS.526.4978S/abstract">FLAMINGO, wider</a></th><td data-name="Year">2023</td><td data-name="Width">2,800 Mpc</td><td data-name="One parcel of gas">1.1 billion suns</td><td data-name="Runs until">Today</td></tr>
-										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2025hpcn.conf...25F/abstract">Frontier-E</a></th><td data-name="Year">2025</td><td data-name="Width">4,656 Mpc</td><td data-name="One parcel of gas">310 million suns</td><td data-name="Runs until">Today</td></tr>
-									</tbody>
+								<thead><tr><th scope="col">Simulation</th><th scope="col">Year</th><th scope="col">Follows</th><th scope="col">Kind</th><th scope="col">Width</th><th scope="col">One dark matter particle</th><th scope="col">Runs until</th></tr></thead>
+								<tbody>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2025OJAp....8E.153K/abstract">THESAN-ZOOM, finest</a></th><td data-name="Year">2025</td><td data-name="Follows">Gas and light</td><td data-name="Kind">Zoom</td><td data-name="Width">0.3 Mpc</td><td data-name="One dark matter particle">760 suns</td><td data-name="Runs until">2.1 billion years</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2016ApJ...827L..23W/abstract">FIRE</a></th><td data-name="Year">2016</td><td data-name="Follows">Gas</td><td data-name="Kind">Zoom</td><td data-name="Width">1.0 Mpc</td><td data-name="One dark matter particle">35,000 suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2017MNRAS.467..179G/abstract">Auriga</a></th><td data-name="Year">2017</td><td data-name="Follows">Gas</td><td data-name="Kind">Zoom</td><td data-name="Width">1.6 Mpc</td><td data-name="One dark matter particle">300,000 suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2008MNRAS.391.1685S/abstract">Aquarius</a></th><td data-name="Year">2008</td><td data-name="Follows">Gravity only</td><td data-name="Kind">Zoom</td><td data-name="Width">1.6 Mpc</td><td data-name="One dark matter particle">1,700 suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2021A%26A...651A.109D/abstract">NewHorizon</a></th><td data-name="Year">2021</td><td data-name="Follows">Gas</td><td data-name="Kind">Zoom</td><td data-name="Width">16 Mpc</td><td data-name="One dark matter particle">1.2 million suns</td><td data-name="Runs until">10.8 billion years</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.515.2386R/abstract">SPHINX</a></th><td data-name="Year">2022</td><td data-name="Follows">Gas and light</td><td data-name="Kind">Box</td><td data-name="Width">20 Mpc</td><td data-name="One dark matter particle">250,000 suns</td><td data-name="Runs until">1.3 billion years</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2023MNRAS.522.3831F/abstract">FIREbox</a></th><td data-name="Year">2023</td><td data-name="Follows">Gas</td><td data-name="Kind">Box</td><td data-name="Width">22 Mpc</td><td data-name="One dark matter particle">330,000 suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2019MNRAS.490.3196P/abstract">TNG50</a></th><td data-name="Year">2019</td><td data-name="Follows">Gas</td><td data-name="Kind">Box</td><td data-name="Width">52 Mpc</td><td data-name="One dark matter particle">450,000 suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.516.3389L/abstract">Cosmic Dawn III</a></th><td data-name="Year">2022</td><td data-name="Follows">Gas and light</td><td data-name="Kind">Box</td><td data-name="Width">94 Mpc</td><td data-name="One dark matter particle">51,000 suns</td><td data-name="Runs until">1.3 billion years</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.511.4005K/abstract">THESAN</a></th><td data-name="Year">2022</td><td data-name="Follows">Gas and light</td><td data-name="Kind">Box</td><td data-name="Width">96 Mpc</td><td data-name="One dark matter particle">3.1 million suns</td><td data-name="Runs until">1 billion years</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2015MNRAS.446..521S/abstract">EAGLE</a></th><td data-name="Year">2015</td><td data-name="Follows">Gas</td><td data-name="Kind">Box</td><td data-name="Width">100 Mpc</td><td data-name="One dark matter particle">9.7 million suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2019MNRAS.486.2827D/abstract">SIMBA</a></th><td data-name="Year">2019</td><td data-name="Follows">Gas</td><td data-name="Kind">Box</td><td data-name="Width">147 Mpc</td><td data-name="One dark matter particle">96 million suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag375S/abstract">COLIBRE, finer</a></th><td data-name="Year">2026</td><td data-name="Follows">Gas</td><td data-name="Kind">Box</td><td data-name="Width">200 Mpc</td><td data-name="One dark matter particle">2.4 million suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2018MNRAS.475..648P/abstract">TNG300</a></th><td data-name="Year">2018</td><td data-name="Follows">Gas</td><td data-name="Kind">Box</td><td data-name="Width">303 Mpc</td><td data-name="One dark matter particle">59 million suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.512.3703B/abstract">ASTRID</a></th><td data-name="Year">2022</td><td data-name="Follows">Gas</td><td data-name="Kind">Box</td><td data-name="Width">369 Mpc</td><td data-name="One dark matter particle">9.9 million suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag375S/abstract">COLIBRE, wider</a></th><td data-name="Year">2026</td><td data-name="Follows">Gas</td><td data-name="Kind">Box</td><td data-name="Width">400 Mpc</td><td data-name="One dark matter particle">19 million suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.552g1469Z/abstract">Lumina</a></th><td data-name="Year">2026</td><td data-name="Follows">Gas and light</td><td data-name="Kind">Box</td><td data-name="Width">500 Mpc</td><td data-name="One dark matter particle">19 million suns</td><td data-name="Runs until">2.1 billion years</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2016MNRAS.455.2778F/abstract">BlueTides</a></th><td data-name="Year">2016</td><td data-name="Follows">Gas</td><td data-name="Kind">Box</td><td data-name="Width">574 Mpc</td><td data-name="One dark matter particle">17 million suns</td><td data-name="Runs until">0.6 billion years</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2005Natur.435..629S/abstract">Millennium</a></th><td data-name="Year">2005</td><td data-name="Follows">Gravity only</td><td data-name="Kind">Box</td><td data-name="Width">685 Mpc</td><td data-name="One dark matter particle">1.2 billion suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2023MNRAS.524.2539P/abstract">MillenniumTNG</a></th><td data-name="Year">2023</td><td data-name="Follows">Gas</td><td data-name="Kind">Box</td><td data-name="Width">738 Mpc</td><td data-name="One dark matter particle">170 million suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2023MNRAS.526.4978S/abstract">FLAMINGO</a></th><td data-name="Year">2023</td><td data-name="Follows">Gas</td><td data-name="Kind">Box</td><td data-name="Width">2,800 Mpc</td><td data-name="One dark matter particle">5.6 billion suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.4210I/abstract">Uchuu</a></th><td data-name="Year">2021</td><td data-name="Follows">Gravity only</td><td data-name="Kind">Box</td><td data-name="Width">2,952 Mpc</td><td data-name="One dark matter particle">480 million suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2025hpcn.conf...25F/abstract">Frontier-E</a></th><td data-name="Year">2025</td><td data-name="Follows">Gas</td><td data-name="Kind">Box</td><td data-name="Width">4,656 Mpc</td><td data-name="One dark matter particle">1.7 billion suns</td><td data-name="Runs until">Today</td></tr>
+										<tr><th scope="row"><a href="https://ui.adsabs.harvard.edu/abs/2025A%26A...697A...5E/abstract">Euclid Flagship 2</a></th><td data-name="Year">2025</td><td data-name="Follows">Gravity only</td><td data-name="Kind">Box</td><td data-name="Width">5,373 Mpc</td><td data-name="One dark matter particle">1.5 billion suns</td><td data-name="Runs until">Today</td></tr>
+								</tbody>
 								</table>
-								<p>Times are counted from the Big Bang. ASTRID first stopped early and <a href="https://ui.adsabs.harvard.edu/abs/2025ApJ...991L..19C/abstract">has since been continued</a> to the present day.</p>
+								<p>Times are counted from the Big Bang. The width of a zoom is the side of a cube with the same volume as the patch in fine detail, and some of these are estimates. ASTRID first stopped early and <a href="https://ui.adsabs.harvard.edu/abs/2025ApJ...991L..19C/abstract">has since been continued</a> to the present day.</p>
 							</details>
 						</figure>
 					</div>
+					<figure class="span wall">
+						<div class="film" data-clock="0.00:172 1.50:254 3.00:346 4.50:427 6.00:525 7.50:645 9.04:746 10.54:827 12.04:917 13.54:1017 15.04:1127 16.58:1252" data-credits="18.12">
+							<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/reionization.webp" aria-label="Bubbles of glowing gas grow, meet and fill a slice of the Lumina simulation">
+								<source data-src="../videos/tour/phone/reionization.mp4" media="(max-width: 736px), (max-height: 480px)" type="video/mp4">
+								<source data-src="../videos/tour/reionization.mp4" type="video/mp4">
+							</video>
+						</div>
+						<figcaption class="wall-label">
+							<p><cite>The fog clears</cite> A slice of Lumina 500 megaparsecs wide, over the first 1.2 billion years. Blue gas is cold and neutral. It glows red to pale gold where light has broken its hydrogen atoms apart, and the paler it is, the more of that light fills it. White points are galaxies. Blue-white sparks are quasars, which flicker as their black holes feed. Their rays are drawn. AREPO, on Frontier, 2026</p>
+							<p>Film: Xuejian Shen and the <a href="https://lumina-simulation.com/">Lumina collaboration</a></p>
+						</figcaption>
+					</figure>
 					<div class="container columns">
 						<h2>Two ways past the bargain</h2>
 						<div class="room-text">
-							<p>One way is to stop early. The first galaxies and black holes lit up and changed the gas between them, and to follow that, light has to travel through the simulation while it runs. <a href="https://ui.adsabs.harvard.edu/abs/2018MNRAS.479..994R/abstract">SPHINX</a> does this with RAMSES in small boxes with fine detail. <a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.516.3389L/abstract">Cosmic Dawn III</a> fills a box about as wide as THESAN’s. Lumina gives up some detail for a volume about 144 times that of THESAN.</p>
-							<p>The other way is to zoom, which is why <a href="https://ui.adsabs.harvard.edu/abs/2018MNRAS.480..800H/abstract">FIRE</a>, <a href="https://ui.adsabs.harvard.edu/abs/2021MNRAS.503.5826A/abstract">VINTERGATAN</a> and <a href="https://ui.adsabs.harvard.edu/abs/2025OJAp....8E.153K/abstract">THESAN-ZOOM</a> are not on the chart. They give up the full box for a few chosen galaxies. The finest THESAN-ZOOM run has parcels of 142 suns, and <a href="https://ui.adsabs.harvard.edu/abs/2019MNRAS.490.4447W/abstract">one set of FIRE dwarf galaxies</a> gets down to 30.</p>
+							<p>One way is to stop early. The first galaxies and black holes lit up and changed the gas between them, and to follow that, light has to travel through the simulation while it runs. <a href="https://ui.adsabs.harvard.edu/abs/2018MNRAS.479..994R/abstract">SPHINX</a> does this with RAMSES in small boxes with fine detail. <a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.516.3389L/abstract">Cosmic Dawn III</a> fills a box about as wide as THESAN’s with much lighter particles. Its gas, though, sits on a grid of equal cells, each about 38,000 light-years wide in today’s distances, while THESAN and Lumina shrink their cells where gas is dense. Lumina is the widest run of this kind, with a volume about 144 times that of THESAN. In the film, each bubble starts around young galaxies, then grows until it meets its neighbors.</p>
+							<p>The other way is to zoom. The diamonds on the chart give up the full box for a few chosen galaxies. <a href="https://ui.adsabs.harvard.edu/abs/2018MNRAS.480..800H/abstract">FIRE</a> and <a href="https://ui.adsabs.harvard.edu/abs/2021MNRAS.503.5826A/abstract">VINTERGATAN</a> do this for galaxies like the Milky Way. <a href="https://ui.adsabs.harvard.edu/abs/2025OJAp....8E.153K/abstract">THESAN-ZOOM</a> returns to galaxies picked from THESAN and follows their light as well. Its finest run has parcels of gas of 142 suns, and <a href="https://ui.adsabs.harvard.edu/abs/2019MNRAS.490.4447W/abstract">one set of FIRE dwarf galaxies</a> gets down to 30.</p>
 							<p>The early galaxies that these runs describe are now being seen by the James Webb Space Telescope. <a href="research3.html">Read more about that research</a></p>
+						</div>
+					</div>
+					<figure class="span wall" id="land">
+						<div class="film" data-clock="0.00:400 2.23:502 4.47:581 6.73:653 8.97:718 11.23:780 13.47:837 15.70:892 17.97:944 20.20:995 22.47:1045 24.70:1094 26.97:1140" data-credits="28.2">
+							<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/timeland.webp" aria-label="Flight over glowing hills while light runs down their slopes and fills the last dark valleys">
+								<source data-src="../videos/tour/phone/timeland.mp4" media="(max-width: 736px), (max-height: 480px)" type="video/mp4">
+								<source data-src="../videos/tour/timeland.mp4" type="video/mp4">
+							</video>
+						</div>
+						<figcaption class="wall-label">
+							<p><cite>When the light arrived</cite> The same slice of Lumina, drawn as land. The earlier its hydrogen was ionized, the higher and paler the ground. Dark ground is still neutral, and the bright edge is where the light is just arriving. Heights are smoothed, and the fine threads are the gas. AREPO, on Frontier, 2026</p>
+							<p>Film: Xuejian Shen and the <a href="https://lumina-simulation.com/">Lumina collaboration</a></p>
+						</figcaption>
+					</figure>
+					<div class="container columns">
+						<h2>Light ran downhill</h2>
+						<div class="room-text">
+							<p>These hills are made of time. The summits are places where galaxies crowded together early and cleared the fog around them first. From there the light worked its way out into emptier regions, and the valleys, far from any crowd, stayed dark the longest.</p>
+							<p>A tenth of this slice was clear about 610 million years after the Big Bang, and half of it by 810 million. The last valleys filled at about 1.1 billion.</p>
+						</div>
+					</div>
+					<figure class="span wall">
+						<div class="film" data-clock="0.00:869 1.54:966 3.08:1073 4.62:1193 6.17:1326 7.71:1473 9.25:1637 10.79:1748 12.33:1842 13.88:1944 15.42:2049 17.00:2162" data-credits="18.54">
+							<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/helium.webp" aria-label="Glowing patches of ionized helium spread around quasars until they fill the slice">
+								<source data-src="../videos/tour/phone/helium.mp4" media="(max-width: 736px), (max-height: 480px)" type="video/mp4">
+								<source data-src="../videos/tour/helium.mp4" type="video/mp4">
+							</video>
+						</div>
+						<figcaption class="wall-label">
+							<p><cite>Quasars light up helium</cite> The same slice of Lumina, from 0.9 to 2.2 billion years. Helium in the violet gas still holds one of its two electrons. In the orange gas it has lost both. AREPO, on Frontier, 2026</p>
+							<p>Film: Xuejian Shen and the <a href="https://lumina-simulation.com/">Lumina collaboration</a></p>
+						</figcaption>
+					</figure>
+					<div class="container columns">
+						<h2>Then helium</h2>
+						<div class="room-text">
+							<p>Hydrogen was the easy part. Pulling the last electron off a helium atom takes light four times as energetic, and ordinary stars make very little of it. Quasars, which are black holes swallowing gas, make plenty.</p>
+							<p>They are rare, so the change comes in patches. Each one grows around a quasar, or a crowd of them, and the last gaps close about two billion years after the Big Bang.</p>
+						</div>
+					</div>
+				</section>
+
+				<section class="room" id="open">
+					<div class="container">
+						<h2>What we still don’t know</h2>
+						<div class="questions">
+							<div>
+								<h3>How did black holes grow so big so soon?</h3>
+								<p>Webb finds black holes in the first two billion years that are <a href="https://arxiv.org/abs/2308.12331">too heavy for the galaxies around them</a>, at least by the standards of today. A simulation has to choose how its black holes begin and how fast they can feed. Nobody knows the right choice.</p>
+								<p><a href="#recipes">Back to stop 4, the recipes</a></p>
+							</div>
+							<div>
+								<h3>Why are the first galaxies so bright?</h3>
+								<p>In the first 500 million years, Webb sees <a href="https://arxiv.org/abs/2311.04279">more bright galaxies than most models predicted</a>. Perhaps they made stars more eagerly than galaxies do now, or in sudden bursts, or with less dust in the way.</p>
+								<p><a href="#sky">Back to stop 8, the sky</a></p>
+							</div>
+							<div>
+								<h3>What is dark matter?</h3>
+								<p>Nearly every run on this page treats it as cold and heavy, and lets it feel nothing but gravity. If its particles were lighter, or bounced off each other, the smallest clumps would look different. Simulations show what to look for.</p>
+								<p><a href="#gravity">Back to stop 2, the pull of gravity</a></p>
+							</div>
+							<div>
+								<h3>Can simulations really “predict”?</h3>
+								<p>Subgrid recipes come with free parameters, like dials on a machine. Teams set these dials with care, by matching a chosen set of real observations. But which observations to match is partly a matter of choice, and a match that was tuned is not a prediction.</p>
+								<p>There is a deeper problem. Run the same simulation in finer detail, and <a href="https://arxiv.org/abs/1407.7040">the dials often have to be set again</a>. Some of the best theories in physics avoid this. In them, everything too small to see affects the larger world only through a few numbers. Measure those once, and the rest follows, however closely you look. Physicists call such a theory renormalizable. Today’s galaxy simulations are not, and this limits how much they can truly predict.</p>
+								<p><a href="#recipes">Back to stop 4, the recipes</a></p>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section class="ending" id="end">
+					<div class="film" data-names="0.00:The oldest light|3.80:Light from the first galaxies clears the fog|9.10:Gravity gathers dark matter into a cluster|20.80:Its weight bends the light of galaxies behind it|26.40:A real cluster, seen by Webb" data-rest="27.2">
+						<video controls muted playsinline preload="none" width="1920" height="1080" poster="../images/tour/closing.webp" aria-label="The oldest light turns into glowing gas, then a cluster of dark matter, then a simulated cluster that bends light into arcs, and at last a real one">
+							<source data-src="../videos/tour/phone/closing.mp4" media="(max-width: 736px), (max-height: 480px)" type="video/mp4">
+							<source data-src="../videos/tour/closing.mp4" type="video/mp4">
+						</video>
+					</div>
+					<div class="container">
+						<div class="ending-text">
+							<h2>And here is the real Universe</h2>
+							<p>The Webb telescope took this picture, and almost every speck in it is a galaxy. A simulation has to grow a sky like this from faint ripples. None of them gets everything right yet, and that is where the work goes on.</p>
+							<p class="ending-links"><a href="research1.html">Read about my research</a> <a href="#main-content">Back to the start</a></p>
+						</div>
+						<div class="wall-label">
+							<p><cite>The whole tour in half a minute</cite> The steps are different places, not one patch followed through time. Only the two views of the simulated cluster show the same one. The last picture is SMACS 0723, a real cluster with real arcs</p>
+							<p>Film: Xuejian Shen and the <a href="https://lumina-simulation.com/">Lumina collaboration</a>, with a map by <a href="https://www.cosmos.esa.int/web/planck">ESA and the Planck Collaboration</a>. Last picture: NASA, ESA, CSA, and STScI, <a href="https://esawebb.org/images/weic2209a/">CC BY 4.0</a>, cropped</p>
 						</div>
 					</div>
 				</section>
 			</div>
-
-				<section class="wrapper style1 reading">
-					<div class="container">
-						<h2>Further reading</h2>
-						<ul>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2020NatRP...2...42V/abstract">Cosmological simulations of galaxy formation</a>, a review by Vogelsberger, Marinacci, Torrey and Puchwein (2020)</li>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2005Natur.435..629S/abstract">The Millennium simulation</a>, Springel et al. (2005)</li>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2005MNRAS.364.1105S/abstract">GADGET-2</a>, Springel (2005)</li>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2002A%26A...385..337T/abstract">RAMSES</a>, Teyssier (2002)</li>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2010MNRAS.401..791S/abstract">AREPO</a>, Springel (2010)</li>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2015MNRAS.450...53H/abstract">GIZMO</a>, Hopkins (2015)</li>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2014Natur.509..177V/abstract">Illustris</a>, Vogelsberger et al. (2014)</li>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2018MNRAS.480..800H/abstract">FIRE-2</a>, Hopkins et al. (2018)</li>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2019MNRAS.490.3196P/abstract">TNG50</a>, Pillepich et al. (2019)</li>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.2199G/abstract">STARFORGE</a>, Grudić et al. (2021)</li>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.511.4005K/abstract">THESAN</a>, Kannan et al. (2022)</li>
-							<li><a href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.552g1469Z/abstract">Lumina</a>, Zier et al. (2026)</li>
-						</ul>
-					</div>
-				</section>
 
 			</main>
 
@@ -520,6 +1120,7 @@
 			<script src="../assets/js/util.js"></script>
 		<script src="../assets/js/main.js"></script>
 		<script src="../assets/js/tour.js"></script>
+		<script src="../assets/js/pulls.js"></script>
 
 	</body>
 </html>

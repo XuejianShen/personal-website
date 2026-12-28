@@ -25,6 +25,8 @@ START = "<!-- PUBLICATIONS:START -->"
 END = "<!-- PUBLICATIONS:END -->"
 METRICS_START = "<!-- PUBLICATION_METRICS:START -->"
 METRICS_END = "<!-- PUBLICATION_METRICS:END -->"
+TOTAL_START = "<!-- PUBLICATION_TOTAL:START -->"
+TOTAL_END = "<!-- PUBLICATION_TOTAL:END -->"
 FIELDS = "bibcode,alternate_bibcode,title,author,year,pubdate,pub,volume,issue,page,eid,doi,identifier,doctype,property,citation_count"
 
 # Paper identifiers map to resource anchors on the Data Sharing page.
@@ -302,6 +304,17 @@ def render_metrics(metrics, locale="en"):
         '\t\t<span class="highlight-sub">' + ("SciX 指标" if chinese else "SciX metrics") + '</span>', '\t</div>', '</div>'])
 
 
+def render_total(metrics, selected_count, locale="en"):
+    """The number of all papers, for the top of the publications page."""
+    if locale not in ("en", "zh-CN"):
+        raise RefreshError("Unsupported total locale: " + locale)
+    chinese = locale == "zh-CN"
+    link = "https://scixplorer.org/public-libraries/" + FULL_LIBRARY
+    return '\n'.join(['<div class="pub-totals">',
+        '\t<a href="' + html.escape(link) + '" target="_blank" rel="noopener">' + ("共 " if chinese else "") + '<span class="pub-totals-number">' + format(metrics["publication_count"], ",") + '</span> ' + ("篇论文" if chinese else "publications in total") + '</a>',
+        '\t<a href="#first-author-papers">' + ("下方精选 " if chinese else "") + '<span class="pub-totals-number">' + format(selected_count, ",") + '</span> ' + ("篇" if chinese else "selected papers below") + '</a>', '</div>'])
+
+
 def include_translations(writes):
     """Plan both language versions from prospective data before changing files."""
     outputs = dict(writes)
@@ -377,6 +390,8 @@ def main(argv=None):
             snapshot["records"] = reconcile([item["metadata"] for item in snapshot["records"]], snapshot)
         page = page_path.read_text(encoding="utf-8")
         rendered_page = replace_block(page, START, END, render_publications(snapshot))
+        if metrics and (TOTAL_START in rendered_page or TOTAL_END in rendered_page):
+            rendered_page = replace_block(rendered_page, TOTAL_START, TOTAL_END, render_total(metrics, len(snapshot["records"])))
         writes = [(page_path, rendered_page.replace("\n", "\r\n").encode("utf-8"))]
         if not args.offline:
             writes.append((snapshot_path, json_bytes(snapshot)))

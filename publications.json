@@ -1093,46 +1093,6 @@
       }
     },
     {
-      "key": "bibcode:2025AAS...24542104R",
-      "section": "advising_supervision",
-      "aliases": [
-        "bibcode:2025AAS...24542104R"
-      ],
-      "metadata": {
-        "bibcode": "2025AAS...24542104R",
-        "author": [
-          "Roy, Sandip",
-          "Shen, Xuejian",
-          "Barron, Jared",
-          "Lisanti, Mariangela",
-          "Curtin, David",
-          "Murray, Norman",
-          "Hopkins, Philip"
-        ],
-        "doctype": "abstract",
-        "eid": "421.04",
-        "identifier": [
-          "2025AAS...24542104R"
-        ],
-        "page": [
-          "421.04"
-        ],
-        "pub": "American Astronomical Society Meeting Abstracts #245",
-        "pubdate": "2025-01-00",
-        "title": [
-          "Aggressively Dissipative Dark Sectors: Simulating and Modeling the Effects of Atomic Dark Matter on the Inner Densities of Dwarf Galaxies"
-        ],
-        "volume": "245",
-        "year": "2025",
-        "property": [
-          "ESOURCE",
-          "NONARTICLE",
-          "NOT REFEREED"
-        ],
-        "citation_count": 0
-      }
-    },
-    {
       "key": "arxiv:2406.15548",
       "section": "first_author",
       "aliases": [

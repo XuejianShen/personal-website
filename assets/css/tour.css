@@ -144,6 +144,11 @@ html[lang^="zh"] .simulations #main-content :is(.room, .ending) h2 { font-size: 
 .simulations .tour .pulls-ways p { font-size: .9em; line-height: 1.58; }
 .simulations .tour .pulls-ways p + p { margin-top: .5em; }
 
+/* Move the lens: the same frame, with a cluster to drag (lens.js) */
+.bend .pulls-stage canvas { visibility: hidden; cursor: grab; }
+.bend.is-ready .pulls-stage canvas { visibility: visible; }
+.bend .pulls-stage canvas:active { cursor: grabbing; }
+
 /* The early simulations, year by year */
 .simulations .tour .milestones { list-style: none; margin: 1.8em 0 0; padding: 0; }
 .milestones li { display: grid; grid-template-columns: 4.2em minmax(0, 1fr); align-items: baseline; padding: .75em 0; border-top: 1px solid var(--line); }

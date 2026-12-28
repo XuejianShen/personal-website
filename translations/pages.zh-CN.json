@@ -1063,5 +1063,19 @@
   "THESAN-ZOOM team": "THESAN-ZOOM 团队",
   "The stars of a round galaxy fly apart into a long golden stream with blue branches as time runs backwards": "时间倒流，一个圆形星系中的恒星散开，形成一条带有蓝色分支的金色长流",
   "Where the stars were born": "恒星诞生的地方",
-  "Time runs backwards, and the stars of one galaxy in THESAN-ZOOM return to their birthplaces. Gold stars were born in the main galaxy. Blue ones were born in smaller galaxies that fell in later. Each point stands for a group of stars, about 12,000 suns in all": "时间倒流，THESAN-ZOOM 中一个星系的恒星回到各自诞生的地方。金色恒星诞生于主星系，蓝色恒星诞生于后来并入的较小星系。每个点代表一群恒星，总质量约为 1.2 万个太阳"
+  "Time runs backwards, and the stars of one galaxy in THESAN-ZOOM return to their birthplaces. Gold stars were born in the main galaxy. Blue ones were born in smaller galaxies that fell in later. Each point stands for a group of stars, about 12,000 suns in all": "时间倒流，THESAN-ZOOM 中一个星系的恒星回到各自诞生的地方。金色恒星诞生于主星系，蓝色恒星诞生于后来并入的较小星系。每个点代表一群恒星，总质量约为 1.2 万个太阳",
+  "Move the lens": "移动透镜",
+  "Now the cluster is yours to move. Drag it and watch the galaxies behind it stretch, split and multiply. How many times can you make the circled one appear?": "现在轮到你来移动这个星系团。拖动它，看后方的星系如何被拉长、分裂、变成好几个。你能让圈出的那个星系出现几次？",
+  "Pale galaxies of a cluster on black, with orange arcs between them": "黑色背景上星系团中的浅色星系，其间有橙色的弧",
+  "A cluster of galaxies in front of small orange galaxies, whose light it bends into arcs. The arrow keys move the cluster": "一个星系团位于许多橙色小星系之前，把它们的光弯成弧形。可用方向键移动星系团",
+  "With gravity": "有引力",
+  "Light that passes close to the cluster is bent the most. Long arcs form where a galaxy sits almost exactly behind the mass.": "从星系团近旁经过的光弯得最厉害。当一个星系几乎正好位于这些质量的后方时，就会形成长长的弧。",
+  "Without gravity": "没有引力",
+  "The same sky if the cluster did not bend light. Each galaxy appears once, at its true place and size.": "假如星系团不弯曲光线，同一片天空就是这样。每个星系只出现一次，位置和大小都是真实的。",
+  "Show the mass": "显示质量",
+  "Blue marks the mass that does the bending. Most of it is dark matter, which no telescope can see. The arcs give it away.": "蓝色标出使光线弯曲的质量。其中大部分是暗物质，没有望远镜能看见它，但这些弧暴露了它的存在。",
+  "A lens to move": "可以移动的透镜",
+  "The cluster, its painted galaxies and Lumina’s galaxies are those of the picture above. Your browser bends the light as you watch. To keep this fast, all of Lumina’s galaxies are placed at one distance. Quasars and the blur of a telescope are left out, and copies too faint to notice are not counted": "星系团、画上去的星系团成员和 Lumina 的星系都与上图相同。光线的弯曲由你的浏览器实时计算。为了保证速度，Lumina 的所有星系都放在同一距离上。图中略去了类星体和望远镜造成的模糊，暗得难以察觉的像也不计入次数",
+  "Why are they orange and the cluster pale? Their light has been on the way for longer. The cluster’s light traveled for five billion years, and the growth of space stretched its waves to one and a half times their length. Light from Lumina’s galaxies traveled for more than eleven billion years and was stretched at least fourfold. More of it reaches Webb at the longest waves, which this picture shows in red. Dust in the brightest of these galaxies also takes away some of the blue.": "为什么它们是橙色的，而星系团颜色很浅？因为它们的光在路上走了更久。星系团的光走了五十亿年，空间的膨胀把光波拉长到原来的一倍半。Lumina 星系的光走了一百一十多亿年，至少被拉长到四倍。因此，到达韦布望远镜时，它们有更多的光落在波长最长的波段，而这张图用红色表示这些波段。其中最亮的星系里还有尘埃，又挡掉了一部分蓝光。",
+  "The exact shades are our choice. Here we set the colors so that the old stars of the cluster look almost white. In the deep picture above, the colors are set to suit distant galaxies, so galaxies like these look paler there.": "具体的色调是我们选定的。在这张图里，我们让星系团中的年老恒星看起来接近白色。上面那张深空图的颜色则是为遥远的星系设定的，所以这类星系在那里显得更浅。"
 }

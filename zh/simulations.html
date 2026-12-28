@@ -570,9 +570,49 @@
 						<h2>让引力<wbr/>充当透镜</h2>
 						<div class="room-text">
 							<p>质量会弯折光的路径。大型星系团的质量极大，能起到透镜的作用。它背后遥远的星系中，有些看起来更大、更亮，少数还被拉成长<span class="keep">长的光弧。</span></p>
+							<p>为什么它们是橙色的，而星系团颜色很浅？因为它们的光在路上走了更久。星系团的光走了五十亿年，空间的膨胀把光波拉长到原来的一倍半。Lumina 星系的光走了一百一十多亿年，至少被拉长到四倍。因此，到达韦布望远镜时，它们有更多的光落在波长最长的波段，而这张图用红色表示这些波段。其中最亮的星系里还有尘埃，又挡掉了一<span class="keep">部分蓝光。</span></p>
+							<p>具体的色调是我们选定的。在这张图里，我们让星系团中的年老恒星看起来接近白色。上面那张深空图的颜色则是为遥远的星系设定的，所以这类星系在那里<span class="keep">显得更浅。</span></p>
 							<p>有些星系还会出现不止一次。请看靠近顶部的那个断开的圆环，找一块旁边带着红点的亮斑：圆环顶端有一块，右侧有一块，环内左侧还有一块。这三块其实是同一个星系，它的光沿着几条不同的路径到达我们这里。那个红点是它<span class="keep">的类星体。</span></p>
 							<p>真实的星系团也是如此。天文学家根据光弧称出星系团的质量，暗物质也包括在内，还借助它们寻找原本连韦布望远镜也看不到的暗弱星系。这趟参观的终点就是这样一<span class="keep">个星系团。</span></p>
 						</div>
+					</div>
+					<div class="container">
+						<div class="room-head">
+							<h2>移动透镜</h2>
+							<p>现在轮到你来移动这个星系团。拖动它，看后方的星系如何被拉长、分裂、变成好几个。你能让圈出的那个星系<span class="keep">出现几次？</span></p>
+						</div>
+						<figure class="pulls bend">
+							<div class="pulls-stage" data-src="../assets/data/lens">
+								<img src="../images/tour/bend.webp" width="1920" height="1080" alt="黑色背景上星系团中的浅色星系，其间有橙色的弧" loading="lazy" decoding="async">
+								<canvas aria-hidden="true"></canvas>
+								<canvas tabindex="0" role="img" aria-label="一个星系团位于许多橙色小星系之前，把它们的光弯成弧形。可用方向键移动星系团"></canvas>
+							</div>
+							<p class="film-clock pulls-count"></p>
+							<div class="pulls-ways">
+								<section>
+									<h3><button type="button" data-way="on" disabled>有引力</button></h3>
+									<div>
+										<p>从星系团近旁经过的光弯得最厉害。当一个星系几乎正好位于这些质量的后方时，就会形成<span class="keep">长长的弧。</span></p>
+									</div>
+								</section>
+								<section>
+									<h3><button type="button" data-way="off" disabled>没有引力</button></h3>
+									<div>
+										<p>假如星系团不弯曲光线，同一片天空就是这样。每个星系只出现一次，位置和大小都<span class="keep">是真实的。</span></p>
+									</div>
+								</section>
+								<section>
+									<h3><button type="button" data-way="dark" disabled>显示质量</button></h3>
+									<div>
+										<p>蓝色标出使光线弯曲的质量。其中大部分是暗物质，没有望远镜能看见它，但这些弧暴露了<span class="keep">它的存在。</span></p>
+									</div>
+								</section>
+							</div>
+							<figcaption class="wall-label">
+								<p><cite>可以移动的透镜</cite>星系团、画上去的星系团成员和 Lumina 的星系都与上图相同。光线的弯曲由你的浏览器实时计算。为了保证速度，Lumina 的所有星系都放在同一距离上。图中略去了类星体和望远镜造成的模糊，暗得难以察觉的像也不<span class="keep">计入次数</span></p>
+								<p>互动图：Xuejian Shen 与 <a href="https://lumina-simulation.com/"><span class="keep">Lumina 合作组</span></a></p>
+							</figcaption>
+						</figure>
 					</div>
 				</section>
 
@@ -1137,6 +1177,7 @@
 		<script src="../assets/js/main.js"></script>
 		<script src="../assets/js/tour.js"></script>
 		<script src="../assets/js/pulls.js"></script>
+		<script src="../assets/js/lens.js"></script>
 
 	</body>
 </html>

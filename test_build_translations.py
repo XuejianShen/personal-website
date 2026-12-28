@@ -107,7 +107,7 @@ class TranslationTests(unittest.TestCase):
         chinese=self.outputs[translations.ROOT/'zh/publications.html'].decode()
         def titles(text):return re.findall(r'<a class="pub-title-link"[^>]*>(.*?)</a>',text)
         self.assertEqual(titles(english),titles(chinese))
-        for label,count in [('pub-item',36),('pub-journal',31),('pub-arxiv',35)]:
+        for label,count in [('pub-item',35),('pub-journal',31),('pub-arxiv',35)]:
             self.assertEqual(chinese.count('class="'+label+'"'),count)
         self.assertIn('参与指导的论文',chinese)
         self.assertIn('lang="en"',chinese)

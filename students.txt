@@ -1,0 +1,144 @@
+# The students on the Mentoring page (https://shenxuejian.com/pages/group.html).
+# Edit this file, then run:  python3 build_students.py
+#
+# One block per student, in the order they appear on the page. Lines starting with # are ignored.
+#   level    Graduate student, Undergraduate student, Master's student, or Postdoc
+#   where    institution
+#   years    2025–present, or 2023–2025
+#   before   optional: what they did earlier
+#   about    optional: what they work on. It may run over several lines.
+#   website  optional: their personal page
+#   note     optional: for your records. Not shown on the page, but visible in its source code
+# To move a student to the alumni, move the block down. Alumni show only name, level, where and years.
+# The numbers of students are counted for you.
+
+=== Current students, as of November 2026 ===
+
+[Rongrong Liu]
+level: Graduate student
+where: Harvard
+years: 2025–present
+about: Rongrong uses cosmological simulations to study galaxy formation, focusing on how halo angular momentum and assembly history shape galaxy disks.
+about in Chinese: Rongrong 利用宇宙学模拟研究星系形成，重点关注暗物质晕的角动量及形成历史如何影响星系盘。
+note: Research summary sources: https://en.westlake.edu.cn/news_events/EventCalendars/science/202610/t20261023_70626.html
+
+[Darkhan Shadykul]
+level: Graduate student
+where: MIT
+years: 2026–present
+about: Darkhan works with me on numerical simulations of dissipative self-interacting dark matter (SIDM).
+about in Chinese: Darkhan 与我合作，开展耗散型自相互作用暗物质（SIDM）的数值模拟研究。
+note: Current research topic confirmed by Xuejian Shen, 18 November 2026.
+
+[Vinh Tran]
+level: Graduate student
+where: Caltech
+years: 2026–present
+before: Previously: MIT undergraduate, 2023–2026
+before in Chinese: 此前：MIT 本科生，2023–2026 年
+about: Vinh studies self-interacting dark matter (SIDM) through simulations of halo evolution and core collapse. He also investigates transient events as probes of black hole masses in Little Red Dots.
+about in Chinese: Vinh 利用数值模拟研究自相互作用暗物质（SIDM）晕的演化及核心坍缩。他还研究如何通过暂现事件探测小红点中的黑洞质量。
+note: Research summary sources: https://doi.org/10.1103/2p8b-qcys ; https://arxiv.org/abs/2609.00113
+
+[Zihao Wang]
+level: Graduate student
+where: Peking University
+years: 2025–present
+before: Previously: undergraduate summer researcher under my supervision; visiting research student at MIT in 2024.
+before in Chinese: 此前：曾在我的指导下开展本科生暑期科研，并于 2024 年赴 MIT 访问研究。
+about: Zihao studies star formation and structure in early galaxies using THESAN-ZOOM simulations, connecting giant molecular clouds, stellar feedback, and bursty star formation.
+about in Chinese: Zihao 利用 THESAN-ZOOM 模拟研究早期星系的恒星形成与结构，探索巨分子云、恒星反馈及爆发式恒星形成之间的联系。
+website: https://zihaowang-kiaa.github.io/personal-homepage/
+note: Education timeline: https://zihaowang-kiaa.github.io/personal-homepage/docs/cv/Zihao_2026.pdf (PKU PhD from September 2025; MIT visit June-December 2024). Earlier undergraduate summer research per Xuejian Shen.
+note: Research summary sources: https://zihaowang-kiaa.github.io/personal-homepage/ ; https://arxiv.org/abs/2505.05554 ; https://arxiv.org/abs/2608.19308
+
+[Chuiyang Kong]
+level: Graduate student
+where: University of Connecticut
+years: 2026–present
+about: Chuiyang studies the accretion of dark and baryonic matter onto early halos using the Lumina simulation.
+about in Chinese: Chuiyang 利用 Lumina 模拟研究早期暗物质晕如何吸积暗物质与重子物质。
+
+[Evan Erickson]
+level: Undergraduate student
+where: MIT
+years: 2023–present
+about: Evan has worked on early-galaxy sizes and structure in the THESAN simulations, comparing simulated galaxy populations with observations during the epoch of reionization.
+about in Chinese: Evan 参与了 THESAN 模拟中的早期星系大小与结构研究，将模拟星系族群与再电离时期的观测进行比较。
+note: Research summary sources: https://arxiv.org/abs/2402.08717
+
+[Hyun Song]
+level: Undergraduate student
+where: SNU/Harvard
+years: 2026–present
+about: Hyun studies the evolution of supermassive black hole binaries and triplets in the Lumina simulation.
+about in Chinese: Hyun 利用 Lumina 模拟研究超大质量黑洞双体与三体系统的演化。
+
+[Ye He]
+level: Undergraduate student
+where: Nanjing University
+years: 2026–present
+about: Ye studies the formation of galaxy protoclusters in the Lumina and Lumina-EDE simulations.
+about in Chinese: Ye 利用 Lumina 与 Lumina-EDE 模拟研究原星系团的形成。
+
+[Jiahui Xie]
+level: Undergraduate student
+where: Caltech/Harvard
+years: 2026–present
+about: Jiahui studies the cosmic variance at cosmic dawn using the Lumina and Lumina-EDE simulations. She is exploring this new way of constraining galaxy formation and cosmological models.
+about in Chinese: Jiahui 利用 Lumina 与 Lumina-EDE 模拟研究宇宙黎明时期的宇宙方差，并探索如何借助这一新途径约束星系形成与宇宙学模型。
+website: https://jiahuix7.github.io/
+
+[Zihan Wang]
+level: Undergraduate student
+where: Oxford/Harvard
+years: 2026–present
+about: Zihan is interested in the interplay between massive black holes and self-interacting dark matter.
+about in Chinese: Zihan 关注大质量黑洞与自相互作用暗物质之间的相互影响。
+
+=== Alumni ===
+
+[Charline Shen]
+level: Master's student
+where: Harvard
+years: 2023–2025
+
+[Gabriel Aguiar]
+level: Undergraduate student
+where: Caltech
+years: 2021–2022
+
+[Eitan Rapaport]
+level: Undergraduate student
+where: Caltech
+years: 2022–2023
+
+[Yongao Hu]
+level: Undergraduate student
+where: MIT
+years: 2024
+
+[Hui Wang]
+level: Undergraduate student
+where: MIT
+years: 2023–2024
+
+[Aidan Leonard]
+level: Undergraduate student
+where: MIT
+years: 2023–2024
+
+[Qiaorong Yu]
+level: Undergraduate student
+where: Oxford
+years: 2025
+
+[Xiaoqing Sun]
+level: Undergraduate student
+where: MIT
+years: 2024
+
+[Aliaksandr Melnichenka]
+level: Undergraduate student
+where: Berea College
+years: 2025

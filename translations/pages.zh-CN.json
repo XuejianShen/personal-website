@@ -392,7 +392,6 @@
   "Xiaoqing Sun": "Xiaoqing Sun",
   "Aliaksandr Melnichenka": "Aliaksandr Melnichenka",
   "Berea College": "Berea College",
-  "Vinh studies self-interacting dark matter through simulations of halo evolution and core collapse. He also investigates transient events as probes of black hole masses in Little Red Dots.": "Vinh 利用数值模拟研究自相互作用暗物质晕的演化及核心坍缩。他还研究如何通过暂现事件探测小红点中的黑洞质量。",
   "Dark matter paper": "暗物质论文",
   "Little Red Dots paper": "小红点论文",
   "Rongrong uses cosmological simulations to study galaxy formation, focusing on how halo angular momentum and assembly history shape galaxy disks.": "Rongrong 利用宇宙学模拟研究星系形成，重点关注暗物质晕的角动量及形成历史如何影响星系盘。",
@@ -1044,5 +1043,15 @@
   "a later paper": "一篇后来的论文",
   ". Last picture:": "。最后一张图片：",
   "NASA, ESA, CSA, and STScI": "NASA、ESA、CSA 和 STScI",
-  "Database Contents License": "数据库内容许可协议"
+  "Database Contents License": "数据库内容许可协议",
+  "Nanjing University": "南京大学",
+  "University of Connecticut": "康涅狄格大学",
+  "Vinh studies self-interacting dark matter (SIDM) through simulations of halo evolution and core collapse. He also investigates transient events as probes of black hole masses in Little Red Dots.": "Vinh 利用数值模拟研究自相互作用暗物质（SIDM）晕的演化及核心坍缩。他还研究如何通过暂现事件探测小红点中的黑洞质量。",
+  "Hyun studies the evolution of supermassive black hole binaries and triplets in the Lumina simulation.": "Hyun 利用 Lumina 模拟研究超大质量黑洞双体与三体系统的演化。",
+  "SNU/Harvard": "SNU/Harvard",
+  "Jiahui studies the cosmic variance at cosmic dawn using the Lumina and Lumina-EDE simulations. She is exploring this new way of constraining galaxy formation and cosmological models.": "Jiahui 利用 Lumina 与 Lumina-EDE 模拟研究宇宙黎明时期的宇宙方差，并探索如何借助这一新途径约束星系形成与宇宙学模型。",
+  "Zihan is interested in the interplay between massive black holes and self-interacting dark matter.": "Zihan 关注大质量黑洞与自相互作用暗物质之间的相互影响。",
+  "Oxford/Harvard": "Oxford/Harvard",
+  "Chuiyang studies the accretion of dark and baryonic matter onto early halos using the Lumina simulation.": "Chuiyang 利用 Lumina 模拟研究早期暗物质晕如何吸积暗物质与重子物质。",
+  "Ye studies the formation of galaxy protoclusters in the Lumina and Lumina-EDE simulations.": "Ye 利用 Lumina 与 Lumina-EDE 模拟研究原星系团的形成。"
 }

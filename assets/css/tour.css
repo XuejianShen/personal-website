@@ -92,6 +92,7 @@ html[lang^="zh"] .simulations #main-content :is(.room, .ending) h2 { font-size: 
 .simulations .tour .wall-label p + p { margin-top: .4em; }
 .simulations .tour .wall-label a { color: #774613; text-underline-offset: 2px; }
 .simulations .tour .wall-label a:hover { color: #161e2b; }
+.simulations .tour .wall-label a[href$="_2160p.mp4"] { white-space: nowrap; }
 .simulations .tour .wall-label :focus-visible { outline-color: #774613; }
 .span .wall-label { position: absolute; right: 7vw; bottom: 0; transform: translateY(50%); max-width: 27em; margin: 0; }
 /* On the left, clear of the long arcs that the text points to */

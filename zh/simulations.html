@@ -160,6 +160,43 @@
 					</div>
 					<div class="container">
 						<div class="room-head">
+							<h2>亲手长出一个宇宙</h2>
+							<p>您的浏览器也能运行一个小小的模拟。它从大爆炸后五千万年时微弱的涟漪开始，让引力一直作用到今天。改变配方，看看会<span class="keep">长出什么。</span></p>
+						</div>
+						<figure class="pulls grow">
+							<div class="pulls-stage" data-src="../assets/data/universe">
+								<img src="../images/tour/universe.webp" width="1920" height="1080" alt="蓝色的物质细丝环绕着黑暗的空旷区域，细丝交汇处有明亮的团块" loading="lazy" decoding="async">
+								<canvas role="img" aria-label="由微弱涟漪长成的物质细丝与团块"></canvas>
+							</div>
+							<p class="film-clock pulls-count"></p>
+							<div class="pulls-ways">
+								<section>
+									<h3><label for="grow-dark">暗物质</label> <output for="grow-dark" data-for="dark">和我们的一样</output></h3>
+									<input type="range" id="grow-dark" data-dial="dark" min="0" max="2" step="0.05" value="1" data-ours="1" disabled>
+									<p>宇宙中的物质大部分是暗物质。它远早于普通物质开始聚集。去掉它，涟漪就一直很微弱，长不<span class="keep">出宇宙网。</span></p>
+								</section>
+								<section>
+									<h3><label for="grow-energy">暗能量</label> <output for="grow-energy" data-for="energy">和我们的一样</output></h3>
+									<input type="range" id="grow-energy" data-dial="energy" min="0" max="2" step="0.05" value="1" data-ours="1" disabled>
+									<p>它让空间越来越快地膨胀，引力因而更难把物质聚到一起。若有十倍之多，宇宙网的生长大多发生在早期，此后<span class="keep">一直稀疏。</span></p>
+								</section>
+								<section>
+									<h3><label for="grow-warmth">暗物质的速度</label> <output for="grow-warmth" data-for="warmth">冷</output></h3>
+									<input type="range" id="grow-warmth" data-dial="warmth" min="0" max="24" step="1" value="0" data-ours="0" disabled>
+									<p>冷暗物质从一开始就运动得很慢。热暗物质四处飞奔，抹平了小的涟漪，细小的丝状结构因此<span class="keep">无法形成。</span></p>
+								</section>
+							</div>
+							<p class="grow-do"><button type="button" data-do="ours" disabled>回到我们的配方</button> <button type="button" data-do="ripples" disabled>换一组涟漪</button></p>
+							<figcaption class="wall-label">
+								<p><cite>浏览器里的宇宙</cite> 131,072 份物质，放在一个宽约 5.2 亿光年的平面盒子里。画面略去了空间本身的膨胀。每种配方都从同样的最初涟漪出发，普通物质的量也相同。普通物质在这里只受引力作用，所以不会形成恒星。真实的宇宙是三维的，宇宙网的细节会有所不同。小于约两百万光年的细节<span class="keep">并不可靠</span></p>
+								<p>五千万年时涟漪的强度由 CAMB 计算（<a href="https://arxiv.org/abs/astro-ph/9911177">Lewis、Challinor 与 Lasenby 2000</a>、<a href="https://arxiv.org/abs/2607.14854">Lewis 2026</a>），我们宇宙的参数取自<a href="https://arxiv.org/abs/1807.06209">普朗克合作组（2020）</a>。快速暗物质的影响采用近似拟合公式：<a href="https://arxiv.org/abs/astro-ph/0010389">Bode、Ostriker 与 Turok（2001）</a>、<a href="https://arxiv.org/abs/astro-ph/0501562">Viel 等（2005）</a></p>
+								<p>各份物质最初的推动：<a href="https://ui.adsabs.harvard.edu/abs/1970A%26A.....5...84Z/abstract">Zel’dovich（1970）</a>。用网格计算引力：<a href="https://ui.adsabs.harvard.edu/abs/1983MNRAS.204..891K/abstract">Klypin 与 Shandarin（1983）</a>、<a href="https://doi.org/10.1201/9781439822050">Hockney 与 Eastwood（1988）</a>。把物质画成折叠的薄片：<a href="https://arxiv.org/abs/1111.3944">Abel、Hahn 与 Kaehler（2012）</a>、<a href="https://arxiv.org/abs/1111.2366">Shandarin、Habib 与 Heitmann（2012）</a></p>
+								<p>图：Xuejian Shen</p>
+							</figcaption>
+						</figure>
+					</div>
+					<div class="container">
+						<div class="room-head">
 							<h2>引力怎么加总</h2>
 							<p>白点是 24,000 个粒子中的一个。它受到多大的引力，朝哪个方向？移动白点，看看每种方法需要加<span class="keep">总些什么。</span></p>
 						</div>
@@ -593,7 +630,7 @@
 						<img src="../images/tour/deep.webp" srcset="../images/tour/deep-1000.webp 1000w, ../images/tour/deep.webp 1920w, ../images/tour/deep-3840.webp 3840w" sizes="100vw" width="1920" height="1080" alt="黑色背景上散布着数百个白色、米色和蓝色的小星系，还有几个带六道长芒的红色光点" loading="lazy" decoding="async">
 						<figcaption class="wall-label">
 							<p><cite>Lumina 的深空</cite>模仿一台镜面宽度为三倍的韦布望远镜所拍的图像。图中有一千多个星系，全都来自宇宙最初的 22 亿年。这片天区的宽度约为满月的十四分之一。真实照片中占据大片画面的较近星系没有包括在内，类星体的光只是<span class="keep">粗略估计</span></p>
-							<p>图像：Xuejian Shen 与 <a href="https://lumina-simulation.com/"><span class="keep">Lumina 合作组</span></a>，制作使用 <a href="https://arxiv.org/abs/2508.03888">Synthesizer</a>、BPASS、Cloudy 和 STPSF。<a href="../images/tour/deep-full.webp" target="_blank" rel="noopener"><span class="keep">打开原尺寸图像</span></a></p>
+							<p>图像：Xuejian Shen 与 <a href="https://lumina-simulation.com/"><span class="keep">Lumina 合作组</span></a>，制作使用 <a href="https://arxiv.org/abs/2508.03888">Synthesizer</a>、<a href="https://arxiv.org/abs/1805.08784">BPASS</a>、<a href="https://arxiv.org/abs/2311.10163">Cloudy</a> 和 <a href="https://doi.org/10.1117/12.2056689">STPSF</a>。<a href="../images/tour/deep-full.webp" target="_blank" rel="noopener"><span class="keep">打开原尺寸图像</span></a></p>
 						</figcaption>
 					</figure>
 					<div class="container columns">
@@ -608,7 +645,7 @@
 						<img src="../images/tour/lens.webp" srcset="../images/tour/lens-1000.webp 1000w, ../images/tour/lens.webp 1920w, ../images/tour/lens-3840.webp 3840w" sizes="100vw" width="1920" height="1080" alt="黑色背景上星系团的浅色星系，周围弯着长长的橙色光弧" loading="lazy" decoding="async">
 						<figcaption class="wall-label">
 							<p><cite>透过宇宙透镜<wbr/>看 Lumina</cite> 模仿一台镜面宽一倍的韦布望远镜所拍的图像。橙色的光弧和小点是 Lumina 中处于宇宙最初 22 亿年的星系。第 2 站中最重的星系团在五十亿年前的样子就在前方，它的暗物质弯折了这些星系的光。那次模拟没有恒星，所以浅色星系和它们之间的微光都是画上去的，其中大多数位于模拟中的暗物质团块里。观看角度和背景天区经过挑选，以便形成长长的光弧。光弧中最细的纹理是随机的，两者之间的星系没有包括在内，类星体的光只是<span class="keep">粗略估计</span></p>
-							<p>图像：Xuejian Shen 与 <a href="https://lumina-simulation.com/"><span class="keep">Lumina 合作组</span></a>，制作使用 <a href="https://arxiv.org/abs/2508.03888">Synthesizer</a>、BPASS、Cloudy 和 STPSF。<a href="../images/tour/lens-full.webp" target="_blank" rel="noopener"><span class="keep">打开原尺寸图像</span></a></p>
+							<p>图像：Xuejian Shen 与 <a href="https://lumina-simulation.com/"><span class="keep">Lumina 合作组</span></a>，制作使用 <a href="https://arxiv.org/abs/2508.03888">Synthesizer</a>、<a href="https://arxiv.org/abs/1805.08784">BPASS</a>、<a href="https://arxiv.org/abs/2311.10163">Cloudy</a> 和 <a href="https://doi.org/10.1117/12.2056689">STPSF</a>。<a href="../images/tour/lens-full.webp" target="_blank" rel="noopener"><span class="keep">打开原尺寸图像</span></a></p>
 						</figcaption>
 					</figure>
 					<div class="container columns">
@@ -1221,6 +1258,7 @@
 			<script src="../assets/js/util.js"></script>
 		<script src="../assets/js/main.js"></script>
 		<script src="../assets/js/tour.js"></script>
+		<script src="../assets/js/universe.js"></script>
 		<script src="../assets/js/pulls.js"></script>
 		<script src="../assets/js/neighbors.js"></script>
 		<script src="../assets/js/lens.js"></script>

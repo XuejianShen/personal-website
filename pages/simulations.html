@@ -157,6 +157,43 @@
 					</div>
 					<div class="container">
 						<div class="room-head">
+							<h2>Grow a universe</h2>
+							<p>Your browser can run a small simulation of its own. It begins with faint ripples 50 million years after the Big Bang and lets gravity pull until today. Change the ingredients and see what grows.</p>
+						</div>
+						<figure class="pulls grow">
+							<div class="pulls-stage" data-src="../assets/data/universe">
+								<img src="../images/tour/universe.webp" width="1920" height="1080" alt="Blue threads of matter around dark empty regions, with bright clumps where the threads meet" loading="lazy" decoding="async">
+								<canvas role="img" aria-label="Threads and clumps of matter that grow out of faint ripples"></canvas>
+							</div>
+							<p class="film-clock pulls-count"></p>
+							<div class="pulls-ways">
+								<section>
+									<h3><label for="grow-dark">Dark matter</label> <output for="grow-dark" data-for="dark">same as ours</output></h3>
+									<input type="range" id="grow-dark" data-dial="dark" min="0" max="2" step="0.05" value="1" data-ours="1" disabled>
+									<p>Most of the matter there is. It began to gather long before ordinary matter could. Take it away and the ripples stay so faint that no web forms.</p>
+								</section>
+								<section>
+									<h3><label for="grow-energy">Dark energy</label> <output for="grow-energy" data-for="energy">same as ours</output></h3>
+									<input type="range" id="grow-energy" data-dial="energy" min="0" max="2" step="0.05" value="1" data-ours="1" disabled>
+									<p>It makes space grow faster and faster, so gravity has a harder time gathering matter. With ten times as much, the web does most of its growing early and stays thin.</p>
+								</section>
+								<section>
+									<h3><label for="grow-warmth">Speed of the dark matter</label> <output for="grow-warmth" data-for="warmth">cold</output></h3>
+									<input type="range" id="grow-warmth" data-dial="warmth" min="0" max="24" step="1" value="0" data-ours="0" disabled>
+									<p>Cold dark matter moved slowly from the start. Hot dark matter raced about and smoothed out the small ripples, so the fine threads never form.</p>
+								</section>
+							</div>
+							<p class="grow-do"><button type="button" data-do="ours" disabled>Back to our recipe</button> <button type="button" data-do="ripples" disabled>Draw new ripples</button></p>
+							<figcaption class="wall-label">
+								<p><cite>A universe in your browser</cite> 131,072 pieces of matter in a flat box about 520 million light-years wide. The picture leaves out the stretching of space. Every recipe starts from the same first ripples and has the same ordinary matter, which feels only gravity here, so no stars form. The real Universe has three dimensions, so its web looks different in detail. Anything smaller than about two million light-years is not reliable</p>
+								<p>The strength of the ripples after 50 million years comes from CAMB (<a href="https://arxiv.org/abs/astro-ph/9911177">Lewis, Challinor and Lasenby 2000</a>, <a href="https://arxiv.org/abs/2607.14854">Lewis 2026</a>), with the values for our Universe from <a href="https://arxiv.org/abs/1807.06209">Planck Collaboration (2020)</a>. The effect of fast dark matter is an approximate fit: <a href="https://arxiv.org/abs/astro-ph/0010389">Bode, Ostriker and Turok (2001)</a>, <a href="https://arxiv.org/abs/astro-ph/0501562">Viel et al. (2005)</a></p>
+								<p>The first push for the pieces: <a href="https://ui.adsabs.harvard.edu/abs/1970A%26A.....5...84Z/abstract">Zel’dovich (1970)</a>. Gravity on a grid: <a href="https://ui.adsabs.harvard.edu/abs/1983MNRAS.204..891K/abstract">Klypin and Shandarin (1983)</a>, <a href="https://doi.org/10.1201/9781439822050">Hockney and Eastwood (1988)</a>. Drawing matter as a folded sheet: <a href="https://arxiv.org/abs/1111.3944">Abel, Hahn and Kaehler (2012)</a>, <a href="https://arxiv.org/abs/1111.2366">Shandarin, Habib and Heitmann (2012)</a></p>
+								<p>Figure: Xuejian Shen</p>
+							</figcaption>
+						</figure>
+					</div>
+					<div class="container">
+						<div class="room-head">
 							<h2>How to add up gravity</h2>
 							<p>The white dot is one particle among 24,000. How hard is it pulled, and which way? Move the dot and watch what each method has to add up.</p>
 						</div>
@@ -590,7 +627,7 @@
 						<img src="../images/tour/deep.webp" srcset="../images/tour/deep-1000.webp 1000w, ../images/tour/deep.webp 1920w, ../images/tour/deep-3840.webp 3840w" sizes="100vw" width="1920" height="1080" alt="Hundreds of small white, cream and blue galaxies scattered over black, and red points of light with six long spikes" loading="lazy" decoding="async">
 						<figcaption class="wall-label">
 							<p><cite>Lumina’s deep sky</cite> An imitation of a picture by a Webb with a mirror three times as wide. It holds more than a thousand galaxies, all from the first 2.2 billion years. The patch is about one fourteenth as wide as the full Moon. Nearer galaxies, which fill much of a real picture, are left out, and quasar light is a rough estimate</p>
-							<p>Image: Xuejian Shen and the <a href="https://lumina-simulation.com/">Lumina collaboration</a>, made with <a href="https://arxiv.org/abs/2508.03888">Synthesizer</a>, BPASS, Cloudy and STPSF. <a href="../images/tour/deep-full.webp" target="_blank" rel="noopener">Open it at full size</a></p>
+							<p>Image: Xuejian Shen and the <a href="https://lumina-simulation.com/">Lumina collaboration</a>, made with <a href="https://arxiv.org/abs/2508.03888">Synthesizer</a>, <a href="https://arxiv.org/abs/1805.08784">BPASS</a>, <a href="https://arxiv.org/abs/2311.10163">Cloudy</a> and <a href="https://doi.org/10.1117/12.2056689">STPSF</a>. <a href="../images/tour/deep-full.webp" target="_blank" rel="noopener">Open it at full size</a></p>
 						</figcaption>
 					</figure>
 					<div class="container columns">
@@ -605,7 +642,7 @@
 						<img src="../images/tour/lens.webp" srcset="../images/tour/lens-1000.webp 1000w, ../images/tour/lens.webp 1920w, ../images/tour/lens-3840.webp 3840w" sizes="100vw" width="1920" height="1080" alt="Pale galaxies of a cluster on black, with long orange arcs curving around them" loading="lazy" decoding="async">
 						<figcaption class="wall-label">
 							<p><cite>Lumina through a cosmic lens</cite> An imitation of a picture by a Webb with a mirror twice as wide. The orange arcs and specks are Lumina’s galaxies in the first 2.2 billion years. Their light is bent by the dark matter of the heaviest cluster of stop 2, as it was five billion years ago. That run has no stars, so the pale galaxies and the glow between them are painted, most of them on its clumps of dark matter. We picked the viewing angle and the patch of sky behind to give long arcs. The finest texture in the arcs is random, galaxies in between are left out, and quasar light is a rough estimate</p>
-							<p>Image: Xuejian Shen and the <a href="https://lumina-simulation.com/">Lumina collaboration</a>, made with <a href="https://arxiv.org/abs/2508.03888">Synthesizer</a>, BPASS, Cloudy and STPSF. <a href="../images/tour/lens-full.webp" target="_blank" rel="noopener">Open it at full size</a></p>
+							<p>Image: Xuejian Shen and the <a href="https://lumina-simulation.com/">Lumina collaboration</a>, made with <a href="https://arxiv.org/abs/2508.03888">Synthesizer</a>, <a href="https://arxiv.org/abs/1805.08784">BPASS</a>, <a href="https://arxiv.org/abs/2311.10163">Cloudy</a> and <a href="https://doi.org/10.1117/12.2056689">STPSF</a>. <a href="../images/tour/lens-full.webp" target="_blank" rel="noopener">Open it at full size</a></p>
 						</figcaption>
 					</figure>
 					<div class="container columns">
@@ -1218,6 +1255,7 @@
 			<script src="../assets/js/util.js"></script>
 		<script src="../assets/js/main.js"></script>
 		<script src="../assets/js/tour.js"></script>
+		<script src="../assets/js/universe.js"></script>
 		<script src="../assets/js/pulls.js"></script>
 		<script src="../assets/js/neighbors.js"></script>
 		<script src="../assets/js/lens.js"></script>

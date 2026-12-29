@@ -6,7 +6,7 @@
    Without this script the figure is a plain picture. */
 (function () {
 	'use strict';
-	const figure = document.querySelector('.pulls');
+	const figure = document.querySelector('.pulls:not(.grow, .near, .bend)');
 	if (!figure || !window.fetch) return;
 	const zh = document.documentElement.lang.startsWith('zh');
 	const reduce = matchMedia('(prefers-reduced-motion: reduce)');

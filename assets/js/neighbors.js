@@ -23,8 +23,9 @@
 	const MANY = { particles: 19.3, meshfree: 12.2 };      // neighbors in the plane: 64 and 32 in space, to the power 2/3 and rescaled
 	let way = 'mesh', n = 0, px, py, ink, gas;             // the pieces, their colors, the picture
 	let bins, NX, NY, BIN;                                 // pieces sorted into squares, for quick searches
-	let cells, leaves, tree, reach = {}, volume;           // what each method needs
+	let cells, leaves, tree, reach = {}, inked = false;         // what each method needs
 	let base = null, old = null, fade = 1;                 // the galaxy as the method sees it
+	let bases = {}, jobs = {};                             // the same for every method, and the work still to do for it
 	let view = { x: 0, y: 0, w: 1 }, k = 1;                // the part of the galaxy on show, and pixels per unit
 	let at = { x: .4, y: .25 }, goal = null, clock = 0, last = 0;
 	let visible = false, wanted = !reduce.matches, touched = false, frame = 0;
@@ -47,9 +48,12 @@
 
 	/* The gas makes room for the piece: the others step back just enough to leave it one piece's share of space. */
 	let moved = [], slack = 0, fresh = new Map(), span = 0;
-	function makeRoom(x, y) {
+	function settle() {                                    // everything back in its place
 		for (const [i, u, v] of moved) { px[i] = u; py[i] = v; }
 		moved = []; slack = 0; fresh.clear();
+	}
+	function makeRoom(x, y) {
+		settle();
 		span = reachAt(x, y, MANY.particles);
 		if (way === 'grid') return;
 		const room = span * span / MANY.particles, far = 1.5 * span;
@@ -173,16 +177,39 @@
 		return m ? s.map(v => v / m) : null;
 	}
 	const pixel = (x, y) => { const o = (Math.min(Math.floor(y * gas.width), gas.height - 1) * gas.width + Math.min(Math.floor(x * gas.width), gas.width - 1)) * 4; return [gas.data[o], gas.data[o + 1], gas.data[o + 2]]; };
-	function prepare() {
-		cells = Array.from({ length: n }, (_, i) => cell(px[i], py[i], i));
-		ink = cells.map((shape, i) => {
-			const xs = shape.map(p => p.x), ys = shape.map(p => p.y);
+	/* Long sums are done in short turns, so that the page never stands still for long: what the first view needs in quick
+	   succession, the rest when the browser has time. now() does what is left of one at once. */
+	function now(job) { let turn; do turn = job.next(); while (!turn.done); return turn.value; }
+	const soon = f => setTimeout(f, 0), rest = window.requestIdleCallback ? f => requestIdleCallback(f, { timeout: 150 }) : f => setTimeout(f, 8);
+	const inTurns = (job, wait) => new Promise((yes, no) => wait(function turn() {
+		try {
+			settle();
+			for (const end = performance.now() + 12; performance.now() < end;) { const { done, value } = job.next(); if (done) return yes(value); }
+			wait(turn);
+		} catch (error) { no(error); }
+	}));
+	function* prepare() {                                   // what the first view needs
+		cells = []; ink = [];
+		for (let i = 0; i < n; i++) {
+			const shape = cells[i] = cell(px[i], py[i], i), xs = shape.map(p => p.x), ys = shape.map(p => p.y);
 			const inside = (x, y) => shape.every((a, j) => { const b = shape[(j + 1) % shape.length]; return (b.x - a.x) * (y - a.y) - (b.y - a.y) * (x - a.x) >= 0; });
-			return average(inside, Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)) || pixel(px[i], py[i]);
-		});
-		buildGrid();
-		for (const c of leaves) c.ink = average(null, c.x / FINE, c.y / FINE, (c.x + c.s) / FINE, (c.y + c.s) / FINE) || pixel((c.x + c.s / 2) / FINE, (c.y + c.s / 2) / FINE);
-		for (const name of ['particles', 'meshfree']) reach[name] = Float32Array.from({ length: n }, (_, i) => reachAt(px[i], py[i], MANY[name]));
+			ink[i] = average(inside, Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)) || pixel(px[i], py[i]);
+			if (i % 10 === 9) yield;
+		}
+		reach.particles = yield* reaches('particles');
+	}
+	function* reaches(name) {
+		const out = new Float32Array(n);
+		for (let i = 0; i < n; i++) { out[i] = reachAt(px[i], py[i], MANY[name]); if (i % 20 === 19) yield; }
+		return out;
+	}
+	function* paintLeaves() {
+		buildGrid(); yield;
+		for (const [i, c] of leaves.entries()) {
+			c.ink = average(null, c.x / FINE, c.y / FINE, (c.x + c.s) / FINE, (c.y + c.s) / FINE) || pixel((c.x + c.s / 2) / FINE, (c.y + c.s / 2) / FINE);
+			if (i % 20 === 19) yield;
+		}
+		inked = true;
 	}
 	function outline(c, shape) { shape.forEach((p, i) => i ? c.lineTo(X(p.x), Y(p.y)) : c.moveTo(X(p.x), Y(p.y))); c.closePath(); }
 	function trace(c, shape) { c.beginPath(); outline(c, shape); }
@@ -191,18 +218,17 @@
 	let hs = null;
 	const sheet = document.createElement('canvas'), pen = sheet.getContext('2d', { willReadFrequently: true });
 	function develop(picture) { sheet.width = picture.width; sheet.height = picture.height; pen.putImageData(picture, 0, 0); return sheet; }
-	function reachField() {                                 // the reach at any place, from a coarse table
+	function* reachField() {                                // the reach at any place, from a coarse table
 		const w = 97, h = 55, t = new Float32Array(w * h);
-		for (let q = 0; q < h; q++) for (let p = 0; p < w; p++) t[q * w + p] = reachAt(p / 96, q / 96, MANY.meshfree);
+		for (let q = 0; q < h; q++) { for (let p = 0; p < w; p++) t[q * w + p] = reachAt(p / 96, q / 96, MANY.meshfree); yield; }
 		return (x, y) => {
 			const u = Math.min(Math.max(x * 96, 0), 95.999), v = Math.min(Math.max(y * 96, 0), 53.999), p = Math.floor(u), q = Math.floor(v), a = u - p, b = v - q, o = q * w + p;
 			return (t[o] * (1 - a) + t[o + 1] * a) * (1 - b) + (t[o + w] * (1 - a) + t[o + w + 1] * a) * b;
 		};
 	}
-	function soft(x0, y0, step, w, h, dot) {
-		if (!hs) hs = reachField();
+	function* soft(x0, y0, step, w, h, dot) {
 		const picture = new ImageData(w, h), mine = dot && pixel(dot.x, dot.y);
-		for (let q = 0; q < h; q++) for (let p = 0; p < w; p++) {
+		for (let q = 0; q < h; q++, yield) for (let p = 0; p < w; p++) {
 			const x = x0 + (p + .5) * step, y = y0 + (q + .5) * step, r = hs(x, y), o = (q * w + p) * 4;
 			let own = dot ? spline(Math.hypot(dot.x - x, dot.y - y) / r) : 0;
 			let sum = own, one = own, two = 0, a = 0, b = 0, c = 0;
@@ -219,11 +245,12 @@
 			const even = (one - two) / (one + two), line = 1 - .42 * Math.exp(-even * even * 55), g = Math.min(own / sum * 2.1, .95);     // darker where two pieces share a place evenly
 			picture.data[o] = (a / sum * (1 - g) + 244 * g) * line; picture.data[o + 1] = (b / sum * (1 - g) + 190 * g) * line; picture.data[o + 2] = (c / sum * (1 - g) + 98 * g) * line; picture.data[o + 3] = 255;
 		}
-		return develop(picture);
+		return picture;
 	}
-	function smooth(w, h) {
+	function* smooth(w, h) {
 		const step = view.w / w, sum = new Float32Array(w * h), rgb = new Float32Array(w * h * 3), picture = new ImageData(w, h);
 		for (let i = 0; i < n; i++) {
+			if (i % 20 === 19) yield;
 			const r = reach.particles[i], x = (px[i] - view.x) / step, y = (py[i] - view.y) / step, s = r / step, t = ink[i], m = 1 / (s * s);
 			if (x + s < 0 || y + s < 0 || x - s > w || y - s > h) continue;
 			for (let q = Math.max(Math.ceil(y - s), 0); q < Math.min(y + s, h); q++) for (let p = Math.max(Math.ceil(x - s), 0); p < Math.min(x + s, w); p++) {
@@ -233,11 +260,12 @@
 			}
 		}
 		for (let o = 0; o < w * h; o++) { const s = sum[o] || 1; for (let c = 0; c < 3; c++) picture.data[o * 4 + c] = rgb[o * 3 + c] / s; picture.data[o * 4 + 3] = 255; }
-		return develop(picture);
+		return picture;
 	}
 	const seen = (x, y, r) => X(x + r) > 0 && X(x - r) < wide && Y(y + r) > 0 && Y(y - r) < high;
 	function dots(c, size, alpha) { c.fillStyle = 'rgba(235, 240, 255, ' + alpha + ')'; c.beginPath(); for (let i = 0; i < n; i++) if (seen(px[i], py[i], .005)) { c.moveTo(X(px[i]) + size, Y(py[i])); c.arc(X(px[i]), Y(py[i]), size, 0, 2 * Math.PI); } c.fill(); }
-	function paint(c, close, here) {                        // the galaxy in the current view
+	const fineness = () => Math.min(Math.round(wide), 760), tallness = w => Math.max(Math.round(w * high / wide), 2);
+	function paint(c, close, here, picture) {               // the galaxy in the current view; picture: a soft picture made before
 		const thick = close ? 1.6 * fat : thin;
 		c.lineWidth = thick;
 		if (way === 'mesh') {
@@ -255,22 +283,26 @@
 			for (const o of some) c.rect(...box(o));
 			c.stroke();
 		}
-		const w = Math.max(here ? Math.round(way === 'particles' ? Math.min(wide / 2, 60) : Math.min(close ? wide / 2 : wide, 120)) : Math.min(Math.round(wide), 760), 2), h = Math.max(Math.round(w * high / wide), 2);
+		const w = Math.max(here ? Math.round(way === 'particles' ? Math.min(wide / 2, 60) : Math.min(close ? wide / 2 : wide, 120)) : fineness(), 2), h = tallness(w);
 		if (way === 'particles') {
-			c.drawImage(smooth(w, h), 0, 0, wide, high);
+			c.drawImage(develop(picture || now(smooth(w, h))), 0, 0, wide, high);
 			if (!close) { c.strokeStyle = 'rgba(235, 240, 255, .16)'; for (let i = 0; i < n; i += 23) { if (!seen(px[i], py[i], reach.particles[i])) continue; c.beginPath(); c.arc(X(px[i]), Y(py[i]), reach.particles[i] * k, 0, 2 * Math.PI); c.stroke(); } }
 			dots(c, close ? 2.6 * fat : 1.5 * thick, .8);
 		}
-		if (way === 'meshfree') { c.drawImage(soft(view.x, view.y, view.w / w, w, h, here && at), 0, 0, wide, high); dots(c, close ? 2.2 * fat : 1.2 * thick, close ? .7 : .45); }
+		if (way === 'meshfree') { c.drawImage(develop(picture || now(soft(view.x, view.y, view.w / w, w, h, here && at))), 0, 0, wide, high); dots(c, close ? 2.2 * fat : 1.2 * thick, close ? .7 : .45); }
 	}
-	function buildBase() {
-		const out = document.createElement('canvas'); out.width = canvas.width; out.height = canvas.height;
-		const c = out.getContext('2d'); c.setTransform(scale, 0, 0, scale, 0, 0); paint(c, false, false);
-		return out;
+	function* build(name, into) {                           // the whole galaxy as one method sees it, kept until the size changes
+		if (name === 'grid' && !inked) yield* paintLeaves();
+		if (name === 'meshfree') { reach.meshfree = reach.meshfree || (yield* reaches(name)); hs = hs || (yield* reachField()); }
+		const w = Math.max(fineness(), 2), h = tallness(w), picture = name === 'particles' ? yield* smooth(w, h) : name === 'meshfree' ? yield* soft(view.x, view.y, view.w / w, w, h) : null;
+		const out = document.createElement('canvas'), was = way; out.width = canvas.width; out.height = canvas.height;
+		const c = out.getContext('2d'); c.setTransform(scale, 0, 0, scale, 0, 0); way = name; paint(c, false, false, picture); way = was;
+		into[name] = out;
 	}
+	function baseOf(name) { settle(); if (!bases[name]) now(jobs[name]); return bases[name]; }
+	function* others(mine) { for (const name in mine) if (mine === jobs && !bases[name]) yield* mine[name]; }
 
 	/* A magnifying glass: the surroundings of the piece, drawn again at a larger size in the corner away from it. */
-	const still = () => { const w = way; way = 'grid'; makeRoom(at.x, at.y); way = w; };         // everything back in its place
 	/* A round window on the piece's surroundings. It is drawn as a square out of sight and cut round in one go: a round edge
 	   around every small cell would be far too slow without a graphics chip. */
 	const panes = [0, 1].map(() => document.createElement('canvas').getContext('2d', { willReadFrequently: true }));
@@ -313,7 +345,9 @@
 		canvas.width = Math.round(wide * scale); canvas.height = Math.round(high * scale);
 		thin = Math.max(Math.min(wide / 1200, 1.2), .6);
 		if (!wide) return;
-		still(); old = null; fade = 1; base = buildBase();
+		bases = {}; jobs = {}; for (const name of ['mesh', 'particles', 'grid', 'meshfree']) jobs[name] = build(name, bases);
+		old = null; fade = 1; base = baseOf(way);
+		inTurns(others(jobs), rest).catch(error => console.warn('neighbors', error));
 	}
 
 	/* ---- the piece of gas and its neighbors ---- */
@@ -391,11 +425,10 @@
 	}
 	function wake() { if (!base || !wide || frame) return; last = performance.now(); frame = requestAnimationFrame(tick); }
 
+	function mark() { buttons.forEach(button => button.setAttribute('aria-pressed', button.dataset.way === way)); figure.dataset.now = way; }
 	function choose(next) {
-		way = next;
-		buttons.forEach(button => button.setAttribute('aria-pressed', button.dataset.way === way));
-		figure.dataset.now = way;
-		still(); old = base; base = buildBase(); fade = reduce.matches || !old ? 1 : 0;
+		way = next; mark();
+		old = base; base = baseOf(way); fade = reduce.matches ? 1 : 0;
 		wake();
 	}
 	const inside = (x, y) => ({ x: Math.min(Math.max(x, view.x + .004), view.x + view.w - .004), y: Math.min(Math.max(y, view.y + .004), view.y + TALL * view.w - .004) });
@@ -410,13 +443,13 @@
 		toggle.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + (running ? 'M9 5v14m6-14v14' : 'M7 4L19 12 7 20Z') + '"/></svg>';
 		toggle.setAttribute('aria-label', running ? (zh ? '停止移动' : 'Stop the moving piece') : (zh ? '让它自己移动' : 'Let the piece move by itself'));
 	}
-	function start([points, image]) {
+	async function start([points, image]) {
 		const raw = new Uint16Array(points);
 		n = raw.length / 2; px = new Float64Array(n); py = new Float64Array(n);
 		for (let i = 0; i < n; i++) { px[i] = (raw[2 * i] + .5) / 65536; py[i] = (raw[2 * i + 1] + .5) / 65536 * TALL; }
 		const c = document.createElement('canvas'); c.width = 960; c.height = 540;
 		const d = c.getContext('2d'); d.drawImage(image, 0, 0, 960, 540); gas = d.getImageData(0, 0, 960, 540);
-		sortPieces(); prepare(); size();
+		sortPieces(); await inTurns(prepare(), soon); size();
 		toggle.type = 'button'; toggle.className = 'film-toggle';
 		toggle.addEventListener('click', () => { const running = wanted && !touched; wanted = !running; touched = running; goal = null; update(); wake(); });
 		stage.append(toggle); update();
@@ -434,7 +467,7 @@
 		new IntersectionObserver(entries => { visible = entries[entries.length - 1].isIntersecting; if (visible) wake(); }, { threshold: .1 }).observe(stage);
 		document.addEventListener('visibilitychange', wake);
 		figure.classList.add('is-ready');
-		at = inside(at.x, at.y); choose(way); draw(1);
+		at = inside(at.x, at.y); mark(); draw(1); wake();
 	}
 	const picture = src => new Promise((yes, no) => { const i = new Image(); i.onload = () => yes(i); i.onerror = no; i.src = src; });
 	const watcher = new IntersectionObserver(entries => {
@@ -442,6 +475,6 @@
 		watcher.disconnect();
 		const from = stage.dataset.src + '/';
 		Promise.all([fetch(from + 'points.bin').then(a => { if (!a.ok) throw new Error(a.status); return a.arrayBuffer(); }), picture(from + 'gas.webp')]).then(start).catch(error => console.warn('neighbors', error));
-	}, { rootMargin: '600px' });
+	}, { rootMargin: '2400px' });
 	watcher.observe(stage);
 }());

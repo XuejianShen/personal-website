@@ -82,7 +82,7 @@ html[lang^="zh"] .simulations #main-content :is(.room, .ending) h2 { font-size: 
 .simulations .tour .span :is(img, video) { height: clamp(300px, 78vh, 900px); object-fit: cover; }
 .span + .container { margin-top: clamp(120px, 9vw, 150px); }
 :is(#deep, #lens) + .container { margin-top: clamp(205px, 15vw, 240px); }
-@media (min-width: 737px) { #next .span + .container { margin-top: clamp(142px, 10vw, 168px); } }
+@media (min-width: 737px) { #next .span + .container { margin-top: clamp(154px, 11vw, 180px); } }
 /* The Millennium film is shown no larger than its own pixels, so it stays sharp. */
 .native { max-width: 1024px; }
 #machine img { filter: brightness(.88); }
@@ -143,6 +143,9 @@ html[lang^="zh"] .simulations #main-content :is(.room, .ending) h2 { font-size: 
 .simulations .pulls-ways button:is(:hover:enabled, [aria-pressed="true"]) { color: var(--gold); background: none; }
 .simulations .tour .pulls-ways p { font-size: .9em; line-height: 1.58; }
 .simulations .tour .pulls-ways p + p { margin-top: .5em; }
+
+/* Who are my neighbors: the same frame, with four methods to choose from (neighbors.js) */
+.near .pulls-ways { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 
 /* Move the lens: the same frame, with a cluster to drag (lens.js) */
 .bend .pulls-stage canvas { visibility: hidden; cursor: grab; }
@@ -285,6 +288,7 @@ html[lang^="zh"] .simulations #main-content :is(.questions, .room-text) h3 { fon
 	.simulations .pulls.is-ready .pulls-ways button { font-size: 18px; }
 	.pulls.is-ready .pulls-ways section > div { order: 1; grid-column: 1 / -1; display: none; }
 	.pulls.is-ready .pulls-ways section:has([aria-pressed="true"]) > div { display: block; }
+	.near.is-ready .pulls-ways { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 	.pulls:not(.is-ready) .pulls-ways { grid-template-columns: 100%; }
 	.questions, .questions--three { grid-template-columns: 100%; }
 	.simulations .tour .swipe { display: block; }

@@ -301,7 +301,52 @@
 							<p><cite>One galaxy, four ways</cite> An illustration made for this page from a picture of one simulated galaxy. It shows how each method divides space</p>
 							<p>Film: Xuejian Shen</p>
 						</div>
-						<div class="pair pair--wide pair--next">
+					</div>
+					<div class="container">
+						<div class="room-head">
+							<h2>Who are my neighbors?</h2>
+							<p>Gas moves because each piece of it pushes on the pieces around it. So the computer must first decide which pieces count as neighbors. Pick a method, then move the dot through the galaxy. The dot is one piece of gas, and gold marks the neighbors it pushes on.</p>
+						</div>
+						<figure class="pulls near">
+							<div class="pulls-stage" data-src="../assets/data/neighbors">
+								<img src="../images/tour/neighbors.webp" width="1920" height="1080" alt="Gas of a spiral galaxy in blue and white, divided into many small cells, with one golden cell and its neighbors enlarged in a round window" loading="lazy" decoding="async">
+								<canvas tabindex="0" role="img" aria-label="A white dot in the gas of a spiral galaxy, with the neighbors it pushes on in gold. The arrow keys move the dot"></canvas>
+							</div>
+							<p class="film-clock pulls-count"></p>
+							<div class="pulls-ways">
+								<section>
+									<h3><button type="button" data-way="particles" disabled>Smoothed particles</button></h3>
+									<div>
+										<p>Every piece that the blur reaches counts as a neighbor. So does every piece whose own blur reaches the dot.</p>
+									</div>
+								</section>
+								<section>
+									<h3><button type="button" data-way="grid" disabled>Adaptive grid</button></h3>
+									<div>
+										<p>Cells are neighbors when they share an edge. The cells stay where they are, so the dot passes from one cell into the next.</p>
+									</div>
+								</section>
+								<section>
+									<h3><button type="button" data-way="mesh" disabled>Moving mesh</button></h3>
+									<div>
+										<p>Here too, cells are neighbors when they share an edge. Move the dot and watch its cell trade old neighbors for new ones. Lumina itself works this way.</p>
+									</div>
+								</section>
+								<section>
+									<h3><button type="button" data-way="meshfree" disabled>Mesh-free</button></h3>
+									<div>
+										<p>The bright bars are the soft borders to its neighbors. The longer a bar, the more of the push goes across it.</p>
+									</div>
+								</section>
+							</div>
+							<figcaption class="wall-label">
+								<p><cite>One spiral, four ways</cite> The gas of one Lumina galaxy, 2.2 billion years after the Big Bang. Blue gas is cool and red-brown gas is hot. The pieces are placed to follow this gas. There are about 1,300 of them, while the simulation has about 5,600 cells in this view. Your browser finds the neighbors by each method’s own rule, and the gas steps aside to make room for the dot. The picture is flat. In three dimensions there are more neighbors, often 60 or more for smoothed particles</p>
+								<p>Figure: Xuejian Shen and the <a href="https://lumina-simulation.com/">Lumina collaboration</a></p>
+							</figcaption>
+						</figure>
+					</div>
+					<div class="container">
+						<div class="pair pair--wide">
 							<figure>
 								<img src="../images/tour/horizon.webp" width="1950" height="1125" alt="Red and orange bubbles of heated gas, with green patches, strung along a web of thin gray threads on black" loading="lazy" decoding="async">
 								<figcaption class="wall-label">
@@ -1174,6 +1219,7 @@
 		<script src="../assets/js/main.js"></script>
 		<script src="../assets/js/tour.js"></script>
 		<script src="../assets/js/pulls.js"></script>
+		<script src="../assets/js/neighbors.js"></script>
 		<script src="../assets/js/lens.js"></script>
 
 	</body>

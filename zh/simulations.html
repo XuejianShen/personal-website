@@ -304,7 +304,52 @@
 							<p><cite>同一个星系，四种切法</cite>为本页制作的示意影片，底图来自一个模拟星系。它展示各种方法如何<span class="keep">划分空间</span></p>
 							<p>影片：Xuejian Shen</p>
 						</div>
-						<div class="pair pair--wide pair--next">
+					</div>
+					<div class="container">
+						<div class="room-head">
+							<h2>谁是我的邻居？</h2>
+							<p>气体之所以运动，是因为每一团气体都在推挤周围的气体。所以计算机首先要确定，哪些气体算作邻居。选一种方法，然后在星系中移动白点。白点是一团气体，金色标出它推<span class="keep">挤的邻居。</span></p>
+						</div>
+						<figure class="pulls near">
+							<div class="pulls-stage" data-src="../assets/data/neighbors">
+								<img src="../images/tour/neighbors.webp" width="1920" height="1080" alt="蓝白色的旋涡星系气体被分成许多小单元，圆形窗口中放大显示一个金色单元和它的邻居" loading="lazy" decoding="async">
+								<canvas tabindex="0" role="img" aria-label="旋涡星系气体中的一个白点，它推挤的邻居用金色标出。可用方向键移动白点"></canvas>
+							</div>
+							<p class="film-clock pulls-count"></p>
+							<div class="pulls-ways">
+								<section>
+									<h3><button type="button" data-way="particles" disabled>光滑粒子</button></h3>
+									<div>
+										<p>晕开的范围所及的每一团气体都算邻居。如果另一团气体自己的晕开范围触及白点，它<span class="keep">也算邻居。</span></p>
+									</div>
+								</section>
+								<section>
+									<h3><button type="button" data-way="grid" disabled>自适应网格</button></h3>
+									<div>
+										<p>有共同边的单元就是邻居。单元固定不动，所以白点会从一个单元进入下<span class="keep">一个单元。</span></p>
+									</div>
+								</section>
+								<section>
+									<h3><button type="button" data-way="mesh" disabled>移动网格</button></h3>
+									<div>
+										<p>这里同样是有共同边的单元互为邻居。移动白点，看它的单元如何告别旧邻居，换上新邻居。Lumina 用的就是<span class="keep">这种方法。</span></p>
+									</div>
+								</section>
+								<section>
+									<h3><button type="button" data-way="meshfree" disabled>无网格</button></h3>
+									<div>
+										<p>明亮的短线就是它与邻居之间柔和的边界。线越长，通过这条边界的推<span class="keep">力就越多。</span></p>
+									</div>
+								</section>
+							</div>
+							<figcaption class="wall-label">
+								<p><cite>一个旋涡星系，四种方法</cite> Lumina 中一个星系的气体，时间是大爆炸后 22 亿年。蓝色的气体较冷，红棕色的气体较热。这些小团是按照气体的分布放置的，约有 1300 个，而模拟在这个范围内约有 5600 个单元。邻居由你的浏览器按每种方法自己的规则找出，气体会稍稍让开，给白点留出位置。这张图是平面的。在三维空间里邻居更多，光滑粒子往往有 60<span class="keep"> 个以上</span></p>
+								<p>互动图：Xuejian Shen 与 <a href="https://lumina-simulation.com/"><span class="keep">Lumina 合作组</span></a></p>
+							</figcaption>
+						</figure>
+					</div>
+					<div class="container">
+						<div class="pair pair--wide">
 							<figure>
 								<img src="../images/tour/horizon.webp" width="1950" height="1125" alt="黑色背景上，红色和橙色的受热气体泡夹杂着绿色斑块，沿着灰色细丝组成的网络分布" loading="lazy" decoding="async">
 								<figcaption class="wall-label">
@@ -1177,6 +1222,7 @@
 		<script src="../assets/js/main.js"></script>
 		<script src="../assets/js/tour.js"></script>
 		<script src="../assets/js/pulls.js"></script>
+		<script src="../assets/js/neighbors.js"></script>
 		<script src="../assets/js/lens.js"></script>
 
 	</body>

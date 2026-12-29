@@ -6,10 +6,10 @@
 -->
 <html lang="en">
 	<head>
-		<title>A Tour of Cosmological Simulations | Xuejian (Jacob) Shen</title>
+		<title>How Do You Build a Universe in a Computer? An Interactive Tour of Cosmological Simulations</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="description" content="See how astronomers build a universe in a computer, in eight stops, with films and images from Millennium, Extreme Horizon, IllustrisTNG, STARFORGE and COLIBRE." />
+		<meta name="description" content="See how astronomers simulate the universe, from its first ripples to today’s galaxies. Grow a universe of your own, move a lens that bends light, and watch films from Lumina, THESAN-ZOOM, Millennium, IllustrisTNG, STARFORGE and COLIBRE." />
 		<link rel="canonical" href="https://shenxuejian.com/pages/simulations.html" />
 		<!-- LANGUAGES:START -->
 		<link rel="alternate" hreflang="en" href="https://shenxuejian.com/pages/simulations.html" />
@@ -20,19 +20,19 @@
 		<!-- LANGUAGES:END -->
 		<meta property="og:type" content="website" />
 		<meta property="og:site_name" content="Xuejian (Jacob) Shen" />
-		<meta property="og:title" content="A Tour of Cosmological Simulations | Xuejian (Jacob) Shen" />
-		<meta property="og:description" content="See how astronomers build a universe in a computer, in eight stops, with films and images from Millennium, Extreme Horizon, IllustrisTNG, STARFORGE and COLIBRE." />
+		<meta property="og:title" content="How Do You Build a Universe in a Computer? An Interactive Tour of Cosmological Simulations" />
+		<meta property="og:description" content="See how astronomers simulate the universe, from its first ripples to today’s galaxies. Grow a universe of your own, move a lens that bends light, and watch films from Lumina, THESAN-ZOOM, Millennium, IllustrisTNG, STARFORGE and COLIBRE." />
 		<meta property="og:url" content="https://shenxuejian.com/pages/simulations.html" />
 		<meta property="og:image" content="https://shenxuejian.com/images/lumina_200cMpc_hero.jpg" />
 		<meta property="og:image:width" content="2400" />
 		<meta property="og:image:height" content="2400" />
 		<meta property="og:image:alt" content="Cosmic structure in the Lumina simulation" />
 		<meta name="twitter:card" content="summary_large_image" />
-		<meta name="twitter:title" content="A Tour of Cosmological Simulations | Xuejian (Jacob) Shen" />
-		<meta name="twitter:description" content="See how astronomers build a universe in a computer, in eight stops, with films and images from Millennium, Extreme Horizon, IllustrisTNG, STARFORGE and COLIBRE." />
+		<meta name="twitter:title" content="How Do You Build a Universe in a Computer? An Interactive Tour of Cosmological Simulations" />
+		<meta name="twitter:description" content="See how astronomers simulate the universe, from its first ripples to today’s galaxies. Grow a universe of your own, move a lens that bends light, and watch films from Lumina, THESAN-ZOOM, Millennium, IllustrisTNG, STARFORGE and COLIBRE." />
 		<meta name="twitter:image" content="https://shenxuejian.com/images/lumina_200cMpc_hero.jpg" />
 		<meta name="twitter:image:alt" content="Cosmic structure in the Lumina simulation" />
-		<link rel="license" href="../LICENSE.txt" />
+		<link rel="license" href="credits.html#pictures" />
 		<script src="../assets/js/theme.js"></script>
 		<link rel="stylesheet" href="../assets/css/main.css" />
 		<link rel="stylesheet" href="../assets/css/night.css" />
@@ -63,7 +63,7 @@
 								<li><a href="publications.html">Publications</a></li>
 								<li><a href="data.html">Data</a></li>
 								<li><a href="press.html">Press</a></li>
-								<li class="current"><a aria-current="page" href="simulations.html">Tour</a></li>
+								<li class="current"><a aria-current="page" href="simulations.html">Simulation tour</a></li>
 								<li class="language-item"><span class="language-choices" role="group" aria-label="Language" translate="no"><a class="language-option is-active" data-language-option data-language-switch translate="no" href="simulations.html" hreflang="en" lang="en" aria-label="English" aria-current="true">English</a><a class="language-option" data-language-option data-language-switch translate="no" href="../zh/simulations.html" hreflang="zh-CN" lang="zh-CN" aria-label="中文（AI 翻译）">中文</a></span><button type="button" class="theme-toggle" aria-label="Dark mode" aria-pressed="false"></button></li>
 							</ul>
 						</nav>
@@ -252,7 +252,7 @@
 							<p>The clumps matter. Each one that is heavy enough can hold a galaxy.</p>
 						</div>
 					</div>
-					<figure class="span wall">
+					<figure class="span wall" id="assembly">
 						<div class="film" data-clock="0.00:270 0.97:461 1.93:699 2.93:993 3.93:1333 4.97:1731 6.17:2252 7.60:2950 9.37:3914 11.63:5293 15.10:7617 23.97:13809 28.97:13809" data-credits="29.5">
 							<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/assembly.webp" aria-label="Dark matter clumps stream together and merge into one giant cluster">
 								<source data-src="../videos/tour/phone/assembly.mp4" media="(max-width: 736px), (max-height: 480px)" type="video/mp4">
@@ -1132,7 +1132,7 @@
 							</details>
 						</figure>
 					</div>
-					<figure class="span wall">
+					<figure class="span wall" id="hydrogen">
 						<div class="film" data-clock="0.00:172 1.50:254 3.00:346 4.50:427 6.00:525 7.50:645 9.04:746 10.54:827 12.04:917 13.54:1017 15.04:1127 16.58:1252" data-credits="18.12">
 							<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/reionization.webp" aria-label="Bubbles of glowing gas grow, meet and fill a slice of the Lumina simulation">
 								<source data-src="../videos/tour/phone/reionization.mp4" media="(max-width: 736px), (max-height: 480px)" type="video/mp4">
@@ -1171,7 +1171,7 @@
 							<p>A tenth of this slice was clear about 610 million years after the Big Bang, and half of it by 810 million. The last valleys filled at about 1.1 billion.</p>
 						</div>
 					</div>
-					<figure class="span wall">
+					<figure class="span wall" id="helium">
 						<div class="film" data-clock="0.00:869 1.54:966 3.08:1073 4.62:1193 6.17:1326 7.71:1473 9.25:1637 10.79:1748 12.33:1842 13.88:1944 15.42:2049 17.00:2162" data-credits="18.54">
 							<video controls muted loop playsinline preload="none" width="1920" height="1080" poster="../images/tour/helium.webp" aria-label="Glowing patches of ionized helium spread around quasars until they fill the slice">
 								<source data-src="../videos/tour/phone/helium.mp4" media="(max-width: 736px), (max-height: 480px)" type="video/mp4">

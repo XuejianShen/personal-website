@@ -40,6 +40,17 @@
 	}
 
 	applyTheme();
+
+	// Only the J of Baskerville reaches back under the bracket before it, so only Baskerville needs room there (.name-open).
+	var pen = document.createElement('canvas').getContext('2d');
+	function nameWidth(font) {
+		pen.font = '40px ' + font;
+		return pen.measureText('Xuejian(Jacob) Shen').width;
+	}
+	if (pen && nameWidth('Baskerville, monospace') !== nameWidth('monospace')) {
+		root.classList.add('has-baskerville');
+	}
+
 	document.addEventListener('DOMContentLoaded', function () {
 		buttons = document.querySelectorAll('button.theme-toggle');
 		buttons.forEach(function (button) {

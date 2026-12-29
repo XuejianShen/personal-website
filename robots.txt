@@ -1,4 +1,19 @@
+# Search engines, and assistants that send readers here, are welcome everywhere.
 User-agent: *
 Allow: /
+
+# Please do not collect the pictures, films and figure data to train machine-learning models.
+# Terms of use: https://shenxuejian.com/pages/credits.html#pictures
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: Amazonbot
+Disallow: /images/
+Disallow: /videos/
+Disallow: /assets/data/
 
 Sitemap: https://shenxuejian.com/sitemap.xml

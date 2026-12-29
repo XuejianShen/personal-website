@@ -79,6 +79,7 @@ html[lang^="zh"] .inner #main-content :is(h1,h2,.press-story-title,.student h3,.
 	color: #e0e4ec; font-size: clamp(16px,1.25vw,19px); line-height: 1.68;
 }
 .inner .page-band-intro p { margin-top: 1.12em; max-width: 44em; }
+.inner .page-band-intro .whole { white-space: nowrap; }
 .inner .page-band-intro a, .inner .page-hero-text a {
 	color: var(--gold); text-underline-offset: 4px; text-decoration: underline;
 }

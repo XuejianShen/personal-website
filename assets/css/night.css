@@ -23,8 +23,8 @@
 	--detail: var(--gold);
 	--line: #fff6ec38;
 }
-/* Leave room for the curved foot of the J in Baskerville. */
-.night .name-open { letter-spacing: max(.2em, 4px); }
+/* Leave room for the curved foot of the J in Baskerville. theme.js looks for that typeface. */
+.has-baskerville .name-open { letter-spacing: max(.2em, 4px); }
 .night :focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
 .night [hidden] { display:none; }
 .night .skip-link:focus { z-index: 11000; }
@@ -117,8 +117,11 @@
 .night #footer ul.links li, .night #footer p { line-height: 1.9; margin-bottom: 0; }
 .night #footer .copyright { padding: 26px 0 0; margin: 0; }
 .night #footer .copyright ul { margin: 0; }
-@media (max-width: 1100px) {
+/* Between these widths the menu moves aside for the language choices. */
+@media (max-width: 1200px) {
 	.night #nav > ul { padding-right: 11%; gap: 1.85vw; }
+}
+@media (max-width: 1100px) {
 	.night #nav .translation-badge { margin-right: 5px; }
 	.night #nav > ul > li.language-item { gap: .1em; }
 	.night #nav .language-choices .language-option { padding: 0 7px; }
@@ -126,7 +129,8 @@
 	.night #footer .row { gap: 22px; grid-template-columns: .92fr 1fr 1.2fr; }
 }
 @media (min-width: 841px) and (max-width: 940px) {
-	.night #nav > ul { padding-right: 13%; gap: 1.5vw; }
+	.night #nav > ul { padding-right: 13%; gap: 1.4vw; }
+	.night #nav > ul > li > a { font-size: 13px; }
 	.night #nav .language-choices .language-option { font-size: 12px; }
 }
 @media (max-width: 840px) {

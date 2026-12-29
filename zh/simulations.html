@@ -597,6 +597,43 @@
 							</figcaption>
 						</figure>
 					</div>
+					<div class="container">
+						<div class="room-head">
+							<h2>星光之外</h2>
+							<p>这个星系刚刚经历了最猛烈的一次恒星诞生潮，气体被吹出一个空洞。这里用三种视角展示同一时刻。拖动分界线，或点按名称单独查看<span class="keep">一种视角。</span></p>
+						</div>
+						<figure class="views">
+							<div class="views-stage">
+								<div class="views-layer"><img src="../images/tour/view-visible.webp" srcset="../images/tour/view-visible-1000.webp 1000w, ../images/tour/view-visible.webp 1920w, ../images/tour/view-visible-3840.webp 3840w" sizes="(max-width: 736px) 100vw, 1400px" width="1920" height="1080" alt="淡蓝与乳白色星光中的星系，点缀着深褐色的尘埃团块" loading="lazy" decoding="async" draggable="false"><span>星光</span></div>
+								<div class="views-layer"><img src="../images/tour/view-infrared.webp" srcset="../images/tour/view-infrared-1000.webp 1000w, ../images/tour/view-infrared.webp 1920w, ../images/tour/view-infrared-3840.webp 3840w" sizes="(max-width: 736px) 100vw, 1400px" width="1920" height="1080" alt="同一个星系，呈现为红橙色发光尘埃构成的不规则圆环" loading="lazy" decoding="async" draggable="false"><span>温热的尘埃</span></div>
+								<div class="views-layer"><img src="../images/tour/view-neutral.webp" srcset="../images/tour/view-neutral-1000.webp 1000w, ../images/tour/view-neutral.webp 1920w, ../images/tour/view-neutral-3840.webp 3840w" sizes="(max-width: 736px) 100vw, 1400px" width="1920" height="1080" alt="同一个星系，青色与金色的气体云环绕着紫色的辉光" loading="lazy" decoding="async" draggable="false"><span>中性气体</span></div>
+							</div>
+							<div class="pulls-ways">
+								<section class="view-visible">
+									<h3><button type="button" data-view="visible" disabled>星光</button></h3>
+									<div>
+										<p>从近处看到的可见光。尘埃使后方的恒星变<span class="keep">暗、变红。</span></p>
+									</div>
+								</section>
+								<section class="view-infrared">
+									<h3><button type="button" data-view="infrared" disabled>温热的尘埃</button></h3>
+									<div>
+										<p>尘埃吸收星光，再以红外光的形式把能量放出来。这里的亮度由尘埃的质量和温度<span class="keep">估算得出。</span></p>
+									</div>
+								</section>
+								<section class="view-neutral">
+									<h3><button type="button" data-view="neutral" disabled>中性气体</button></h3>
+									<div>
+										<p>新恒星的燃料。稀薄的气体为青色，稠密的气体为金色。紫色是年轻恒星发出的高能光，它能剥离原子<span class="keep">中的电子。</span></p>
+									</div>
+								</section>
+							</div>
+							<figcaption class="wall-label">
+								<p><cite>星暴之后</cite> THESAN-ZOOM 中的一个星系，时间是大爆炸后二十亿年，画面宽约 7 万光年。恒星的光由模型计算，尘埃造成的减光只是近似。尘埃和气体的颜色是为了便于区分<span class="keep">而选定的</span></p>
+								<p>Images: Xuejian Shen and the <a href="https://www.thesan-project.com/thesan-zoom/"><span class="keep">THESAN-ZOOM 团队</span></a>，制作使用 <a href="https://arxiv.org/abs/2508.03888">Synthesizer</a>、<a href="https://arxiv.org/abs/1805.08784">BPASS</a> 和 <a href="https://arxiv.org/abs/2311.10163">Cloudy</a></p>
+							</figcaption>
+						</figure>
+					</div>
 					<figure class="span wall">
 						<img src="../images/tour/galaxy-wall.webp" srcset="../images/tour/galaxy-wall-1000.webp 1000w, ../images/tour/galaxy-wall.webp 2000w" sizes="100vw" width="2000" height="888" alt="由数百个模拟星系排成的图，有的呈圆形，有的是旋涡星系，有的侧对我们" loading="lazy" decoding="async">
 						<figcaption class="wall-label">
@@ -1262,6 +1299,7 @@
 		<script src="../assets/js/pulls.js"></script>
 		<script src="../assets/js/neighbors.js"></script>
 		<script src="../assets/js/lens.js"></script>
+		<script src="../assets/js/views.js"></script>
 
 	</body>
 </html>

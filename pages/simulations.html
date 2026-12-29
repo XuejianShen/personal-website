@@ -594,6 +594,43 @@
 							</figcaption>
 						</figure>
 					</div>
+					<div class="container">
+						<div class="room-head">
+							<h2>Beyond starlight</h2>
+							<p>The strongest burst of star birth in this galaxy has just blown a hole in its gas. Here is that one moment in three views. Drag the lines, or press a name to see one view alone.</p>
+						</div>
+						<figure class="views">
+							<div class="views-stage">
+								<div class="views-layer"><img src="../images/tour/view-visible.webp" srcset="../images/tour/view-visible-1000.webp 1000w, ../images/tour/view-visible.webp 1920w, ../images/tour/view-visible-3840.webp 3840w" sizes="(max-width: 736px) 100vw, 1400px" width="1920" height="1080" alt="A galaxy in pale blue and cream starlight with dark brown knots of dust" loading="lazy" decoding="async" draggable="false"><span>Starlight</span></div>
+								<div class="views-layer"><img src="../images/tour/view-infrared.webp" srcset="../images/tour/view-infrared-1000.webp 1000w, ../images/tour/view-infrared.webp 1920w, ../images/tour/view-infrared-3840.webp 3840w" sizes="(max-width: 736px) 100vw, 1400px" width="1920" height="1080" alt="The same galaxy as a ragged ring of glowing red and orange dust" loading="lazy" decoding="async" draggable="false"><span>Warm dust</span></div>
+								<div class="views-layer"><img src="../images/tour/view-neutral.webp" srcset="../images/tour/view-neutral-1000.webp 1000w, ../images/tour/view-neutral.webp 1920w, ../images/tour/view-neutral-3840.webp 3840w" sizes="(max-width: 736px) 100vw, 1400px" width="1920" height="1080" alt="The same galaxy as teal and gold clouds of gas around a violet glow" loading="lazy" decoding="async" draggable="false"><span>Neutral gas</span></div>
+							</div>
+							<div class="pulls-ways">
+								<section class="view-visible">
+									<h3><button type="button" data-view="visible" disabled>Starlight</button></h3>
+									<div>
+										<p>Visible light, as it would look from nearby. Dust dims the stars behind it and turns their light red.</p>
+									</div>
+								</section>
+								<section class="view-infrared">
+									<h3><button type="button" data-view="infrared" disabled>Warm dust</button></h3>
+									<div>
+										<p>Dust takes in starlight and gives the energy back as an infrared glow. The glow is estimated from the mass and temperature of the dust.</p>
+									</div>
+								</section>
+								<section class="view-neutral">
+									<h3><button type="button" data-view="neutral" disabled>Neutral gas</button></h3>
+									<div>
+										<p>The fuel for new stars. Thin gas is teal and dense gas is gold. Violet is the harsh light of young stars, which strips atoms of their electrons.</p>
+									</div>
+								</section>
+							</div>
+							<figcaption class="wall-label">
+								<p><cite>After the burst</cite> One galaxy from THESAN-ZOOM, 2 billion years after the Big Bang, in a view about 70,000 light-years wide. The light of the stars comes from models, and its dimming by dust is approximate. The colors of the dust and the gas are chosen to tell them apart</p>
+								<p>Images: Xuejian Shen and the <a href="https://www.thesan-project.com/thesan-zoom/">THESAN-ZOOM team</a>, made with <a href="https://arxiv.org/abs/2508.03888">Synthesizer</a>, <a href="https://arxiv.org/abs/1805.08784">BPASS</a> and <a href="https://arxiv.org/abs/2311.10163">Cloudy</a></p>
+							</figcaption>
+						</figure>
+					</div>
 					<figure class="span wall">
 						<img src="../images/tour/galaxy-wall.webp" srcset="../images/tour/galaxy-wall-1000.webp 1000w, ../images/tour/galaxy-wall.webp 2000w" sizes="100vw" width="2000" height="888" alt="A grid of hundreds of simulated galaxies, some round, some spiral, some seen edge-on" loading="lazy" decoding="async">
 						<figcaption class="wall-label">
@@ -1259,6 +1296,7 @@
 		<script src="../assets/js/pulls.js"></script>
 		<script src="../assets/js/neighbors.js"></script>
 		<script src="../assets/js/lens.js"></script>
+		<script src="../assets/js/views.js"></script>
 
 	</body>
 </html>

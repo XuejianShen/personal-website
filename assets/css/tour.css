@@ -214,6 +214,25 @@ html[lang^="zh"] .simulations #main-content :is(.room, .ending) h2 { font-size: 
 .simulations .tour .compare-slider:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 .compare-names { display: flex; justify-content: space-between; gap: 1em; margin-bottom: 10px; color: var(--ink); }
 
+/* One galaxy in three views that share one picture, with two lines to drag (views.js) */
+.views-stage { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #000; cursor: ew-resize; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.views-layer { position: absolute; inset: 0; transform: translateZ(0); will-change: clip-path; }
+.views-layer:nth-child(2) { clip-path: polygon(51% 0, 101% 0, 101% 100%, 44% 100%); }
+.views-layer:nth-child(3) { clip-path: polygon(75.3% 0, 101% 0, 101% 100%, 68.7% 100%); }
+.simulations .tour .views-layer img { display: block; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+.views-layer span { position: absolute; top: clamp(12px, 1.9vw, 26px); left: 0; margin-left: clamp(12px, 1.7vw, 26px); font: 400 clamp(17px, 1.9vw, 30px)/1.1 var(--serif); color: #fff; white-space: nowrap; text-shadow: 0 1px 4px #000, 0 0 2px #000; pointer-events: none; }
+.views-layer:nth-child(2) span { left: 50.4%; } .views-layer:nth-child(3) span { left: 74.8%; }
+.views-seam { position: absolute; top: 0; left: 0; width: 0; height: 100%; outline: none; will-change: transform; }
+.views-seam i { position: absolute; top: 50%; left: 0; width: 1.5px; height: var(--long, 100%); background: #fff; transform: translate(-50%, -50%) rotate(var(--turn, 0)); opacity: .9; }
+.views-seam b { position: absolute; top: 50%; left: 0; width: 7px; height: 58px; border-radius: 4px; background: #fff; box-shadow: 0 0 0 5px #0408154d; transform: translate(-50%, -50%) rotate(var(--turn, 0)); transition: height .25s, background .25s; }
+.views-stage:hover .views-seam b { height: 72px; }
+.views-stage.is-held .views-seam b, .views-seam:focus-visible b { background: var(--gold); }
+.views-seam.is-edge i { opacity: 0; }
+.views .pulls-ways section { border-color: var(--own); opacity: 1; }
+.view-visible { --own: #dfe4f2; } .view-infrared { --own: #e2622a; } .view-neutral { --own: #57b9b0; }
+.views .pulls-ways section { transition: opacity .3s; }
+.views.is-alone .pulls-ways section:not(:has([aria-pressed="true"])) { opacity: .55; }
+
 /* The field on one chart: colour gives the physics, shape tells a box from a zoom, a ring marks the author's own runs. The table below it holds the same numbers. */
 .simulations .keys { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 32px; margin: 0 0 1.6em; padding: 0; color: var(--ink); font-size: .92em; }
 .simulations .keys li { display: flex; align-items: center; gap: .7em; padding: 0; }
@@ -315,6 +334,12 @@ html[lang^="zh"] .simulations #main-content :is(.questions, .room-text) h3 { fon
 	.pulls.is-ready .pulls-ways section:has([aria-pressed="true"]) > div { display: block; }
 	.near.is-ready .pulls-ways { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 	.pulls:not(.is-ready) .pulls-ways, .grow .pulls-ways { grid-template-columns: 100%; }
+	.views-stage { margin-inline: calc(50% - 50vw); }
+	.views.is-ready .pulls-ways { gap: 0 10px; } .views.is-ready .pulls-ways section { display: contents; }
+	.views.is-ready .pulls-ways h3 { border-top: 3px solid var(--own); } .views.is-ready .pulls-ways section > div { order: 1; grid-column: 1 / -1; }
+	.simulations .views.is-ready .pulls-ways button { font-size: 18px; } .views.is-ready .pulls-ways section > div { display: none; } .views.is-ready .pulls-ways section:has([aria-pressed="true"]) > div { display: block; } .views.is-ready:not(.is-alone) .pulls-ways section:first-child > div { display: block; }
+	.views-seam b { height: 44px; }
+	.views:not(.is-ready) .pulls-ways { grid-template-columns: 100%; }
 	.grow.is-ready .pulls-ways section { display: contents; }                /* all sliders in reach of the picture, then the words for the one in use */
 	.grow.is-ready .pulls-ways h3 { border-top: 3px solid var(--line); }
 	.grow.is-ready .pulls-ways p { order: 1; display: none; min-height: 7.9em; }

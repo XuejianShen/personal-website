@@ -143,7 +143,7 @@
 	.night #titleBar .toggle { height: var(--bar); }
 	.night #titleBar .toggle:before { line-height: var(--bar); left: 0; width: 100%; top: 0; color: var(--gold); background: none; }
 	.night #titleBar .mobile-language-choices { background:none; }
-	.night #titleBar .title { font: 400 clamp(14px,4.2vw,18px)/1.2 var(--serif); }
+	.night #titleBar .title { font: 400 clamp(14px,4.2vw,18px)/1.6 var(--serif); } /* tall enough for Chinese characters: the box cuts off what sticks out */
 	.night #navPanel { background: #080f1d; }
 	.night #navPanel .link { color: white; }
 	.night .translation-notice .container { justify-content: start; }
